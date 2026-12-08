@@ -60,6 +60,14 @@ See [ARCHITECTURE.md](ARCHITECTURE.md) for design choices and [PLAN.md](PLAN.md)
 
 **Condition ranking: DDXPlus**, 200 test patients, 49 conditions (`python scripts/run_ddx_eval.py --n 200`)
 
+> **What is DDXPlus?** A public benchmark for automatic medical diagnosis (Fansi Tchango et al., NeurIPS 2022
+> Datasets & Benchmarks), released under CC-BY 4.0. It contains about 1.3 million **synthetic** patients covering 49
+> conditions, mostly respiratory, cardiac and infectious, plus 223 evidence items (symptoms, history and risk
+> factors; some yes/no, some scales, some multiple choice). Each patient has an age, a sex, an initial complaint,
+> the full list of their evidence, the true condition and a ranked differential diagnosis. The patients were sampled
+> from a knowledge base that doctors built, so the data is free of privacy issues. It was designed for agents that
+> start from a complaint, ask follow-up questions and rank possible conditions, which is exactly what is evaluated here.
+
 | Ranker · evidence | Top-1 | Top-3 | Top-5 |
 |---|---|---|---|
 | bayes · initial complaint only | 30.0% | 49.5% | 68.0% |
