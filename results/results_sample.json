@@ -1,0 +1,32 @@
+{
+  "runs": {
+    "bm25": {
+      "nDCG@10": 0.9719437399704395,
+      "P@10": 0.1,
+      "Recall@100": 1.0,
+      "MRR": 0.9
+    },
+    "hybrid": {
+      "nDCG@10": 0.9719437399704395,
+      "P@10": 0.1,
+      "Recall@100": 1.0,
+      "MRR": 0.9
+    },
+    "hybrid+checker": {
+      "nDCG@10": 1.0,
+      "P@10": 0.1,
+      "Recall@100": 1.0,
+      "MRR": 1.0
+    }
+  },
+  "label_accuracy": 0.9411764705882353,
+  "labeled_pairs_checked": 17,
+  "citation_faithfulness": 1.0,
+  "seconds_per_patient": 0.0009105682373046875,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "offline_mode": true,
+  "source": "sample",
+  "patients": 5
+}

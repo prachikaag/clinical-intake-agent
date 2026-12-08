@@ -1,0 +1,36 @@
+{
+  "source": "DDXPlus test split (49 conditions)",
+  "patients": 200,
+  "rows": [
+    {
+      "setting": "bayes \u00b7 initial",
+      "top1": 0.3,
+      "top3": 0.495,
+      "top5": 0.68
+    },
+    {
+      "setting": "bayes \u00b7 adaptive x1",
+      "top1": 0.73,
+      "top3": 0.825,
+      "top5": 0.9
+    },
+    {
+      "setting": "bayes \u00b7 adaptive x2",
+      "top1": 0.91,
+      "top3": 0.98,
+      "top5": 0.995
+    },
+    {
+      "setting": "bayes \u00b7 full",
+      "top1": 0.955,
+      "top3": 0.99,
+      "top5": 0.995
+    }
+  ],
+  "avg_question_items_asked": 27.52,
+  "llm_model": null,
+  "llm_calls": 0,
+  "input_tokens": 0,
+  "output_tokens": 0,
+  "seconds": 0.4
+}

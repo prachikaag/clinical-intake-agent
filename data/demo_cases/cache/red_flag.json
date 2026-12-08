@@ -1,0 +1,21 @@
+{
+ "case": "red_flag",
+ "intake": {
+  "mode": "offline",
+  "redaction": {
+   "text": "I'm 61 and for the last 30 minutes I've had crushing chest pain going down my left arm, and I'm sweating and nauseous.",
+   "engine": "presidio+regex",
+   "entities": []
+  },
+  "stage": "stopped",
+  "red_flags": [
+   {
+    "name": "Possible heart attack",
+    "message": "These symptoms can be signs of a medical emergency. Call your local emergency number (911 in the US) or go to the nearest emergency department now. Do not wait for an online tool.",
+    "matched": "crushing chest pain going down my left arm, and I'm sweating and nause"
+   }
+  ]
+ },
+ "answers": {},
+ "results": null
+}

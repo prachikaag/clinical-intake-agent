@@ -1,0 +1,1865 @@
+{
+ "case": "wheeze",
+ "intake": {
+  "mode": "offline",
+  "redaction": {
+   "text": "I'm a 27-year-old woman with hay fever. Over the last 2 weeks I've been wheezing and short of breath, especially at night and after climbing stairs. My chest feels tight and I have a dry cough. I used an inhaler as a child.",
+   "engine": "presidio+regex",
+   "entities": []
+  },
+  "stage": "questions",
+  "red_flags": [],
+  "symptoms": {
+   "age": 27,
+   "sex": "female",
+   "chief_complaint": "I'm a 27-year-old woman with hay fever.",
+   "groups": [
+    {
+     "system": "general",
+     "symptoms": [
+      "fever"
+     ],
+     "severity": null,
+     "duration": "2 weeks",
+     "outlier": false
+    },
+    {
+     "system": "respiratory",
+     "symptoms": [
+      "shortness of breath",
+      "cough",
+      "wheezing"
+     ],
+     "severity": null,
+     "duration": "2 weeks",
+     "outlier": false
+    }
+   ],
+   "evidence": {
+    "E_66": true,
+    "E_201": true,
+    "E_214": true,
+    "E_91": true,
+    "E_124": true
+   }
+  },
+  "questions": [
+   {
+    "id": "symptoms",
+    "kind": "multi",
+    "prompt": "Do you also have any of these? Select all that apply.",
+    "options": [
+     [
+      "E_181",
+      "Do you have nasal congestion or a clear runny nose?"
+     ],
+     [
+      "E_77",
+      "Do you have a cough that produces colored or more abundant sputum than usual?"
+     ],
+     [
+      "E_219",
+      "Are your symptoms more prominent at night?"
+     ],
+     [
+      "E_45",
+      "Have you been coughing up blood?"
+     ],
+     [
+      "E_97",
+      "Do you have a sore throat?"
+     ],
+     [
+      "E_144",
+      "Do you have diffuse (widespread) muscle pain?"
+     ]
+    ],
+    "code": "",
+    "help": "Leave unticked anything you don't have."
+   },
+   {
+    "id": "history",
+    "kind": "multi",
+    "prompt": "Do any of these apply to you or your history? Select all that apply.",
+    "options": [
+     [
+      "E_209",
+      "Are your vaccinations up to date?"
+     ],
+     [
+      "E_123",
+      "Do you have a chronic obstructive pulmonary disease (COPD)?"
+     ],
+     [
+      "E_79",
+      "Do you smoke cigarettes?"
+     ],
+     [
+      "E_78",
+      "Do you drink alcohol excessively or do you have an addiction to alcohol?"
+     ],
+     [
+      "E_208",
+      "Is your BMI less than 18.5, or are you underweight?"
+     ]
+    ],
+    "code": "",
+    "help": ""
+   },
+   {
+    "id": "travel",
+    "kind": "values",
+    "prompt": "Have you travelled out of the country in the last 4 weeks? Where?",
+    "options": [
+     [
+      "V_0",
+      "North Africa"
+     ],
+     [
+      "V_1",
+      "West Africa"
+     ],
+     [
+      "V_2",
+      "South Africa"
+     ],
+     [
+      "V_3",
+      "Central America"
+     ],
+     [
+      "V_4",
+      "North America"
+     ],
+     [
+      "V_5",
+      "South America"
+     ],
+     [
+      "V_6",
+      "Asia"
+     ],
+     [
+      "V_7",
+      "South East Asia"
+     ],
+     [
+      "V_8",
+      "Caribbean"
+     ],
+     [
+      "V_9",
+      "Europe"
+     ],
+     [
+      "V_13",
+      "Oceania"
+     ]
+    ],
+    "code": "E_204",
+    "help": ""
+   }
+  ],
+  "seconds": 0.0
+ },
+ "answers": {
+  "E_181": false,
+  "E_77": false,
+  "E_219": true,
+  "E_45": false,
+  "E_97": false,
+  "E_144": false,
+  "E_209": false,
+  "E_123": false,
+  "E_79": false,
+  "E_78": false,
+  "E_208": false
+ },
+ "results": {
+  "mode": "offline",
+  "answers": {
+   "E_181": false,
+   "E_77": false,
+   "E_219": true,
+   "E_45": false,
+   "E_97": false,
+   "E_144": false,
+   "E_209": false,
+   "E_123": false,
+   "E_79": false,
+   "E_78": false,
+   "E_208": false
+  },
+  "stage": "done",
+  "red_flags": [],
+  "conditions": [
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "likelihood": 0.097,
+    "reasons": [
+     "Reported: Are you experiencing shortness of breath or difficulty breathing in a significant way",
+     "Reported: Do you have a cough",
+     "Reported: Have you noticed a wheezing sound when you exhale"
+    ],
+    "icd10": "J45",
+    "search_term": "asthma",
+    "source": "bayes"
+   },
+   {
+    "condition": "Bronchitis",
+    "likelihood": 0.085,
+    "reasons": [
+     "Reported: Are you experiencing shortness of breath or difficulty breathing in a significant way",
+     "Reported: Do you have a cough",
+     "Reported: Have you noticed a wheezing sound when you exhale",
+     "Not reported: Do you have nasal congestion or a clear runny nose"
+    ],
+    "icd10": "j40",
+    "search_term": "Bronchitis",
+    "source": "bayes"
+   },
+   {
+    "condition": "Bronchiolitis",
+    "likelihood": 0.08,
+    "reasons": [
+     "Reported: Are you experiencing shortness of breath or difficulty breathing in a significant way",
+     "Reported: Do you have a cough",
+     "Reported: Have you noticed a wheezing sound when you exhale",
+     "Not reported: Do you have nasal congestion or a clear runny nose"
+    ],
+    "icd10": "j21",
+    "search_term": "Bronchiolitis",
+    "source": "bayes"
+   },
+   {
+    "condition": "Pneumonia",
+    "likelihood": 0.046,
+    "reasons": [
+     "Reported: Are you experiencing shortness of breath or difficulty breathing in a significant way",
+     "Reported: Do you have a cough",
+     "Reported: Do you have a fever (either felt or measured with a thermometer)",
+     "Not reported: Do you have nasal congestion or a clear runny nose"
+    ],
+    "icd10": "j17, j18",
+    "search_term": "Pneumonia",
+    "source": "bayes"
+   },
+   {
+    "condition": "Croup",
+    "likelihood": 0.037,
+    "reasons": [
+     "Reported: Are you experiencing shortness of breath or difficulty breathing in a significant way",
+     "Reported: Do you have a fever (either felt or measured with a thermometer)",
+     "Reported: Are your symptoms more prominent at night",
+     "Not reported: Do you have nasal congestion or a clear runny nose"
+    ],
+    "icd10": "J05.0",
+    "search_term": "Croup",
+    "source": "bayes"
+   }
+  ],
+  "trials": [
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT07196436",
+    "title": "Asthma Intervention With Residential Ventilation and Air Cleaner (AIRVAC) Study",
+    "summary": "The primary goal of this study is to investigate the comparative long-term (i.e., 1-year) effectiveness of energy recovery ventilators (ERVs) and portable air cleaners (PACs) in reducing indoor air pollutants and mold levels and improving asthma-related health outcomes in inner-city children and adults with asthma in low-income households in the Dallas-Fort Worth (DFW) metropolitan area, TX. Secondary goals include: (1) examining associations among asthma outcomes, exposure to indoor air pollutants and mold, and housing-related factors, (2) conducting a cost-benefit analysis of ERV and PAC interventions for improving IAQ, mold control, and health outcomes, and (3) evaluating the utility of cost-effective methods and protocols for measuring IAQ and mold for indoor air pollution epidemiology studies and for providing practical information to patients and their physicians. Using a double-blind, placebo-controlled randomized controlled trial, 80 households will be assigned to receive active or placebo versions of ERVs or PACs. Environmental exposures and housing conditions will be monitored alongside comprehensive health assessments, including lung function tests and validated surveys on asthma control, quality of life, stress, and sleep quality.",
+    "conditions": "Asthma Control, Pulmonary Function, Quality of Life, Stress, Sleep Quality",
+    "meta": {
+     "nct_id": "NCT07196436",
+     "url": "https://clinicaltrials.gov/study/NCT07196436",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "5 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "The University of Texas at Arlington",
+     "locations": [
+      "Arlington, Texas",
+      "Plano, Texas"
+     ],
+     "n_locations": 2
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Individuals with physician-diagnosed asthma, including both adults and children aged 5-17",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Homeowners living in the DFW metropolitan area, TX",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Participants living in homes with any smokers",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 3
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT06935084",
+    "title": "ASTHMAXcel Voice Study",
+    "summary": "The objective of this study is to conduct a randomized controlled trial (RCT) to compare the adapted and refined ASTHMAXcel Voice platform to usual care (UC). It is hypothesized by the investigator team that ASTHMAXcel Voice will be associated with improved clinical and process outcomes, asthma quality of life (QOL), medication adherence, and self-efficacy as compared to UC.",
+    "conditions": "Asthma",
+    "meta": {
+     "nct_id": "NCT06935084",
+     "url": "https://clinicaltrials.gov/study/NCT06935084",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Montefiore Medical Center",
+     "locations": [
+      "The Bronx, New York"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "English speaking",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Persistent asthma (diagnosed by a healthcare provider) on a daily controller medication",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Able to provide informed consent",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Smartphone access (iOS or Android) with data plan",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnancy",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Severe psychiatric or cognitive problems that would prohibit completion of protocol",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 6
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT06858748",
+    "title": "Canadian Consortium on Airway Mucus Occlusions in Asthma, COPD and Chronic Cough",
+    "summary": "Chronic lung diseases affect one in five Canadians, causing symptoms such as cough, breathlessness, and wheeze. Despite advancements in medical care, these conditions not only impact individuals and their close circles but also present substantial clinical and economic challenges at a national level. This grant is dedicated to addressing three prevalent lung diseases: asthma, chronic obstructive pulmonary disease (COPD), and chronic cough. An alliance of clinicians, scientists, knowledge users, and patient partners from across Canada have come together to establish the Canadian Consortium for Understanding the Role of Airway Mucus Occlusions in Asthma, COPD, and Chronic Cough - \"CANMuc.\" Mucus plays a pivotal role in the symptoms and severity of lung diseases, but its clinical assessment has been challenging. Fortunately, recent medical advances, particularly chest computed tomography (CT), facilitate visualizing and quantifying mucus in patients with lung diseases. Our goal is to initially assess mucus plugging in a diverse group of Canadians without lung disease and then compare these findings to those with asthma, COPD, and chronic cough. The investigators will recruit 100 healthy volunteers for comprehensive clinical and research evaluations, including sputum analyses, breathing tests, quality of life assessments, cough monitoring, and CT scans. In addition, testing will be conducted twice, two years apart, in 240 adult and 50 pediatric participants. This approach will enable the investigators to understand the burden of mucus and how it changes over time, explore proteins or chemicals in mucus that predict mucus persistence, and identify biomarkers that can help guide physicians to prescribe targeted treatments that might work better than others. The CANMuc team's findings will guide strategies for identifying and treating mucus plugging, inform policymakers, and share knowledge with Canadians living with asthma, COPD, and chronic cough.",
+    "conditions": "Asthma, Chronic Obstructive Pulmonary Disease (COPD), Chronic Cough (CC)",
+    "meta": {
+     "nct_id": "NCT06858748",
+     "url": "https://clinicaltrials.gov/study/NCT06858748",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "McMaster University",
+     "locations": [
+      "Vancouver, British Columbia",
+      "Hamilton, Ontario",
+      "London, Ontario",
+      "Ottawa, Ontario",
+      "Montreal, Quebec"
+     ],
+     "n_locations": 7
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Males and females (\u226518 years old)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Asthma: Respiratory physician confirmed diagnosis of moderate-to-severe asthma and Historical objective evidence of asthma and/or specialist/respirologist confirmation (post-bronchodilator reversibility and/or methacholine bronchoprovocation test \\<8 mg/mL)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "COPD: Respiratory physician confirmed diagnosis of COPD that is moderate-to-severe according to GOLD criteria (post-bronchodilator FEV1/FVC\\<LLN and FEV1\\< 80%pred) and CAT score \u226510 or mMRC score \u2265 2",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Chronic cough: Refractory Chronic Cough (RCC) and Unexplained Chronic Cough (UCC) lasting \\>1 year with Normal chest radiograph and no airflow obstruction (FEV1/FVC \\>Lower Limit of Normal)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Healthy participants: No history of respiratory disease or other pulmonary disorders and no use of inhaled medications or corticosteroids with normal spirometry and Modified Medical Research Council (mMRC) Dyspnea Scale =\\<1",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnant or breastfeeding",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current smoker or \\>10 yr pack history or smoked within the last 6 months",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exacerbation within 4 weeks of recruitment",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Preterm birth (\u226436 weeks gestation) or perinatal complications",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of other pulmonary disorders",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Specialist/Respirologist suspects primary ciliary dyskinesia (PCD)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current use of mucolytic medications",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Memory, cognitive, or psychiatric limitations that may prevent optimal participation",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Treatment with current biologic therapy: anti-IgE mAb within 130 days, anti-IL-4/4R, IL-5/5R, IL-13, or TSLP within 2 months or 5 half-lives whichever is longer prior to visit 1",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 14
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT07426458",
+    "title": "Ventilation and Perfusion in Asthmatics",
+    "summary": "Assess regional changes to perfusion and ventilation from inhaled corticosteroid (ICS) and Fast-acting beta-antagonist (FABA) among adult asthmatics using radiographically derived estimates of regional ventilation (V-distribution), ventilation defect percentage (VDP), and ventilation heterogeneity (VH).",
+    "conditions": "Asthma",
+    "meta": {
+     "nct_id": "NCT07426458",
+     "url": "https://clinicaltrials.gov/study/NCT07426458",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE4"
+     ],
+     "min_age": "18 Years",
+     "max_age": "75 Years",
+     "sex": "ALL",
+     "sponsor": "University of Miami",
+     "locations": [
+      "Miami, Florida"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Physician diagnosis of asthma",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Baseline Forced Expiratory Volume in 1 Second (FEV1) \\< 80% of predicted, with reversibility (10%) on post-bronchodilator spirometry",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Adults, 18-75 years of age",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Long-term inhaled controller medication consisting of or including an Inhaled corticosteroids (ICS) at a steady dose for at least 3 months before enrollment",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current cigarette smoking or a past history of \\>10 pack-year smoking",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current nicotine vaping",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnant and breast-feeding women",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Respiratory infection within 4 weeks of proposed study date",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Forced Expiratory Volume in 1 Second (FEV1) \\< 50%",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Inhaled corticosteroids (ICS)/fast-acting beta agonist (FABA) intolerance",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Use of beta-blockers",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Use of systemic glucocorticosteroids or oral methyl-xanthines within 30 days of planned study visit.",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 12
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT05708300",
+    "title": "Biomarkers of Response to Mepolizumab Treatment in Patients With Nasal Polyps With or Without Bronchial Asthma",
+    "summary": "Mepolizumab is a biologic agent already approved for severe asthma. Recently, there is increasing evidence concerning the benefit of anti-IL5 treatments upon patients with nasal polyposis with or without severe asthma.\n\nThe novelty of this project is that no biologic agent has yet been fully investigated to identify any biomarkers of response for patients with nasal polyps with or without asthma including sinonasal tissue remodeling a key element in the resultant histopathological changes of the inflammation. The investigation of airway remodeling of various locations (nose and bronchus) under mepolizumab treatment will be our primary objective on the long-term basis of 156 weeks of treatment.\n\nEndobronchial and nasal biopsies will be performed as routine care for tissue evauation and disease investigation for every patient.\n\nBesides, the united airways will provide better guidance for medical treatment of chronic rhinosinusitis (CRS) patients with nasal polyps (CRSwNP) and asthma.\n\nThe initial idea is based on investigating the characteristics that could predict the effectiveness of mepolizumab on patients with nasal polyposis with or without asthma. Patients will receive 39 doses of mepolizumab for 156 weeks. An additional aim of this study is to identify characteristics of non-responders and responders to mepolizumab. Responders will be identified based on airway remodeling status, biomarkers in tissue and secretion samples and on the reduction of the need of surgery through Lund-Kennedy endoscopic score, Lund-Mackay score and patient's clinical status in the 6th, 12th and 36th month after the initiation of treatment.\n\nRegarding the unified airway system, nose and pharyngeal microbiome will be evaluated before and after 52 weeks of mepolizumab treatment in patients with nasal polyps whereas in patients with nasal polyps and asthma bronchus microbiome will also be evaluated. Lung samples will help gain information about the inflammatory profile and local microbiome of CRSwNP patients with asthma through molecular and cellular assays. The human Pharyngeal Microbiome might play a protective role in Respiratory Tract Infections and it has been reported that the microbiome provides critical signals to promote maturation of immune cells and differentiation of the tissue. Thus, we will make an effort to correlate microbiome of various locations with clinical and laboratory characteristics of responders and non-responders to mepolizumab treatment.",
+    "conditions": "Chronic Rhinosinusitis With Nasal Polyps, Asthma",
+    "meta": {
+     "nct_id": "NCT05708300",
+     "url": "https://clinicaltrials.gov/study/NCT05708300",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Aristotle University Of Thessaloniki",
+     "locations": [
+      "Thessaloniki, Exochi",
+      "Thessaloniki, Greece"
+     ],
+     "n_locations": 2
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT07904195",
+    "title": "Specific Immunotherapy With Mannan-Conjugated Allergoids for HDM-Allergic Rhinitis/Rhinoconjunctivitis_MM09-SIT-069.",
+    "summary": "The goal of this clinical trial is to learn whether EP-088\\_MM09 works to treat house dust mite allergy. It will also assess the treatment's safety. EP-088\\_MM09 contains modified house dust mite allergens called mannan-conjugated allergoids.\n\nThe study plans to include 250 participants aged 12 to 65 years. They will have persistent, moderate to severe nasal allergy symptoms, with or without eye symptoms. Participants may also have mild or moderate allergic asthma, provided it is controlled.\n\nThe main questions are:\n\n* Does the treatment lower allergy symptoms and the need for symptom-relief medicines compared with a placebo?\n* What medical problems or reactions occur during treatment?\n\nResearchers will assess how well the treatment works using a score combining symptoms and medication use. The main assessment will cover four weeks after the treatment course.\n\nParticipants will be assigned by chance to receive either EP-088\\_MM09 or a placebo. They will have an equal chance of receiving either treatment. The placebo looks like EP-088\\_MM09 but contains no active ingredients. Neither participants nor study doctors will know which treatment each participant receives.\n\nEach participant will be in the study for approximately 14 to 21 months.\n\nParticipants will:\n\n* Attend one or two visits before starting treatment to check whether they can take part.\n* Attend 12 treatment visits, approximately once a month, to receive injections under the skin. They will receive two injections at the first treatment visit and one at each later visit.\n* Stay at the clinic for at least 30 minutes after each injection.\n* Record symptoms and medication use daily during specified periods.\n* Complete questionnaires about their symptoms and quality of life, and provide blood samples.\n* Attend a final visit about one month after the last treatment visit.\n\nParticipants who are also sensitive to pollen may need a second visit before starting treatment. This is needed if their first visit falls during the relevant pollen season or within one month before or after it.",
+    "conditions": "Allergic Rhinitis, Allergic Rhinoconjunctivitis, Allergic Asthma",
+    "meta": {
+     "nct_id": "NCT07904195",
+     "url": "https://clinicaltrials.gov/study/NCT07904195",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE3"
+     ],
+     "min_age": "12 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "Inmunotek S.L.",
+     "locations": [
+      "Covilha, Castelo Branco District",
+      "Portim\u00e3o, Faro District",
+      "Ponta Delgada, Ilha de S\u00e3o Miguel",
+      "Amadora, Lisbon District",
+      "Braga, Portugal"
+     ],
+     "n_locations": 14
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT07145632",
+    "title": "APP-based Medical Device for Education and Training of Inhalation Technique",
+    "summary": "Primary aim: To investigate if app-based education and training of inhalation technique improves the rate of successful inhalation techniques compared with control group at 6-12 weeks follow-up visit.\n\nSecondary aims: To evaluate the feasibility, usability, and safety of the investigational during the study period.\n\nStudy design: Two-armed, parallel-designed, individual single-blinded stratified randomisation by inhaler (DPI/MDI/both DPI and MDI) controlled trial with assignment (1:1) to (1) standard care and app-based education and training of inhalation technique or (2) standard education of inhalation technique over 6-12 weeks.\n\nSubjects: Subjects from the age of 16 years with documented diagnosis of asthma and/or COPD, daily treated with dry powder inhaler (DPI) or metered dose inhaler (MDI), or both, will be invited to voluntarily participate. Exclusion criteria is age \\<16 years, no access to use BankID or similar electronic personal identification service, not using smartphone of type Android or iPhone, plan to stop use DPI and/or MDI the following 6-12 weeks from inclusion. No able to independently handle and inhale through DPI or MDI device.\n\nTotal sample size: Eighty subjects (females and males) with daily treatment for COPD or asthma will be sufficient, based on the assumption of 25% percentage improvement in success rate of correct inhalation technique in the interventional group compared with control group (75% versus 50%) with 80% power at 5% significance level, including dropouts at 6-12 weeks follow-up visit.\n\nIntervention: At the baseline visit patients will be randomised to app-based intervention consisting of education and training of inhalation technique of all inhalers used on daily basis (the inhalation app-module). Stratified randomisation based on type of inhaler(s); MDI, DPI or both MDI and DPI will be applied. The intervention is the inhalation app-module, which is a medical device that is embedded the AsthmaTuner app. The AsthmaTuner app is a CE-marked cloud-based system (MDR Class 2b), provided by MediTuner AB, Stockholm, Sweden. The intervention group will be instructed to use the inhalation app-module on daily basis to improve their inhalation technique.\n\nControl group: Standard education of inhalation technique using list of standardised criteria and non-app-based education of inhaler technique.\n\nEndpoints: Primary endpoint is the rate of subjects with successful inhalation techniques based on subjective critical endpoints (CIP Table 2) and the following objective endpoints at the 6-12 weeks follow up visit:\n\n* DPI: PIF \\> 30 L/Min, time to PIF \\<0.5 seconds measured with the investigational device.\n* MDI: inspiration time (\\> 3 seconds) and PIF less than 60 L/Min measured with the investigational device.\n\nProcedures: At baseline, a trained respiratory nurse will subjectively assess and train each patient's inhalation technique according to defined criteria of device handling (standard education). The AsthmaTuner app is downloaded to a smartphone or tablet computer (Ipad) that is wirelessly (Bluetooth) connected to a home spirometer. In this study the Bluetooth spirometer AsthmaTuner from MIR will be used. Education and training of inhalation technique will include measurement of inhalation flow with an adjustable resistance mounted on the spirometer, Airflow Trainer (MIR). The app gives instruction to set the resistance, so it corresponds to the selected inhaler. Questionnaires and interviews will collect information about the feasibility, safety and experienced usability of the investigational device.\n\nAnalysis: The rate of subjects with successful inhalation technique at 6-12-week visit determined by fulfilling objective and subjective critical endpoints in intention-to-treat approach. The effect of using the inhalation app-module will be analysed with logistic regression analysis across randomisation groups. The secondary analysis of feasibility and the experienced benefit of using the inhalation app-module in clinical practice and for patient's education and training of inhalation technique is estimated on a Likert scale from 1 (not at all) to 5 (strongly agree) and presented as mean and median scores.",
+    "conditions": "Asthma (Part 1), COPD",
+    "meta": {
+     "nct_id": "NCT07145632",
+     "url": "https://clinicaltrials.gov/study/NCT07145632",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "16 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Karolinska Institutet",
+     "locations": [
+      "Uppsala, Uppsala County",
+      "Styrs\u00f6, V\u00e4stra G\u00f6taland County",
+      "Boxholm, \u00d6sterg\u00f6tland County"
+     ],
+     "n_locations": 3
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT07530770",
+    "title": "Real-World Effectiveness of Benralizumab in Allergic Bronchopulmonary Aspergillosis",
+    "summary": "An open-label study will evaluate effects of Benralizumab in the treatment of severe asthma in patients with allergic bronchopulmonary aspergillosis",
+    "conditions": "Allergic Bronchopulmonary Aspergillosis, Severe Asthma, ABPA",
+    "meta": {
+     "nct_id": "NCT07530770",
+     "url": "https://clinicaltrials.gov/study/NCT07530770",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "75 Years",
+     "sex": "ALL",
+     "sponsor": "Qianfoshan Hospital",
+     "locations": [
+      "Jinan, Shandong"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchospasm / acute asthma exacerbation",
+    "nct_id": "NCT03762395",
+    "title": "Anti Inflammatory Lipid Mediators in Asthma Lipid Anti-Inflammtory Mediators in Asthma",
+    "summary": "The main purpose of this Phase 2 double blind, placebo controlled crossover clinical study is to demonstrate the efficacy and safety of CXA-10 in obese adult asthmatics. Obesity induces a chronic systemic inflammatory state characterized by impaired adipokine signaling, pro-inflammatory cytokine responses, inflammatory cell activation and enhanced generation of oxidative inflammatory mediators. This impacts the lung, increasing the severity of asthma and its exacerbations. This research will evaluate how a synthetic nitro-fatty acid (CXA-10, 10-nitro-octadec-9-enoic acid) suppresses the systemic and airway inflammation that contributes to the obese asthmatic phenotype. Current data support the pleiotropic signaling actions of CXA-10 to induce adaptive signaling actions that beneficially modulate adipokine and cytokine expression and inhibit systemic and pulmonary inflammation. The investigators hypothesize that CXA-10 induced signaling responses will alleviate obesity-related airway hyperreactivity in obese adult asthmatics.",
+    "conditions": "Asthma, Obesity",
+    "meta": {
+     "nct_id": "NCT03762395",
+     "url": "https://clinicaltrials.gov/study/NCT03762395",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "18 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "University of Colorado, Denver",
+     "locations": [
+      "Aurora, Colorado"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT02803242",
+    "title": "COPD Patient-Powered Research Network",
+    "summary": "The COPD Patient-Powered Research Network (COPD PPRN) is a patient research registry with the goal of enrolling 75,000 or more COPD patients and those at risk who are willing to share their heath information over several years and participate in research. The COPD PPRN has built an online platform to allow volunteers to enroll electronically, complete surveys, be contacted about studies they qualify for and become connected to COPD resources. The goal of the registry is to speed research to find better treatments for COPD and ultimately a cure.",
+    "conditions": "Chronic Obstructive Pulmonary Disorder, Chronic Obstructive Lung Disease, Emphysema, Chronic Bronchitis",
+    "meta": {
+     "nct_id": "NCT02803242",
+     "url": "https://clinicaltrials.gov/study/NCT02803242",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "COPD Foundation",
+     "locations": [
+      "Washington D.C., District of Columbia"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "18 years or older that says yes to one of the following:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "COPD diagnosis",
+       "status": "not_met",
+       "evidence": "Follow-up answers:\n- YES: Are your symptoms more prominent at night\n- NO: Do you have nasal congestion or a clear runny nose\n- NO: Do you have a cough that produces colored or more abundant sputum than usual\n- NO: Have you been coughing up blood\n- NO: Do you have a sore throat\n- NO: Do you have diffuse (widespread) muscle pain\n- NO: Are your vaccinations up to date\n- NO: Do you have a chronic obstructive pulmonary disease (COPD)\n- NO: Do you smoke cigarettes\n- NO: Do you drink alcohol excessively or do you have an addiction to alcohol\n- NO: Is your BMI less than 18.5, or are you underweight"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Current or former smoker",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Family history of respiratory disease",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Symptomatic of respiratory disease",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Non-English speaking",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 1,
+      "unknown": 5
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT07131293",
+    "title": "European Registry Study on Lymphatic Interventions",
+    "summary": "This European multicentre observational registry describes the use, timing and outcomes of lymphatic interventions in patients with central lymphatic disorders related to congenital heart disease or primary lymphatic disease. The primary outcome is duration of remission after the first lymphatic intervention, defined by disorder-specific criteria for protein-losing enteropathy, plastic bronchitis and chylothorax. Secondary outcomes include initial response, changes in symptoms and biomarkers, repeat interventions, complications, readmissions, transplant-free survival and functional status, as well as the types and timing of diagnostic imaging and interventions used across centres. Data are collected retrospectively and prospectively from participating centres and will be used to characterize the distribution of lymphatic disorders, explore factors associated with remission and inform standardized diagnostic and treatment pathways across Europe.",
+    "conditions": "Lymphatic Disorders, Plastic Bronchitis, Protein Losing Enteropathy, Chylothorax, Lymphatic Abnormalities",
+    "meta": {
+     "nct_id": "NCT07131293",
+     "url": "https://clinicaltrials.gov/study/NCT07131293",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Copenhagen University Hospital, Rigshospitalet",
+     "locations": [
+      "Copenhagen, Denmark"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Patients of any age with a confirmed central lymphatic disorder, either in the context of CHD or as a primary lymphatic disorder, verified through lymphatic diagnostics (e.g. lymphatic imaging or relevant biomarkers).",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patients who have undergone, or are undergoing, diagnostic lymphatic imaging and/or interventional procedures for their lymphatic disorder.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patients who are receiving, or have received, conservative (non-interventional) management for their lymphatic disorder.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with isolated peripheral lymphatic disorders not involving the central lymphatic system.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with acute postoperative iatrogenic chylothorax (\\<3-4 weeks duration and not requiring intervention).",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients without sufficient clinical documentation to confirm diagnosis, treatment, or follow-up.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients who decline, or whose legal guardians decline, to provide informed consent (for prospective inclusion).",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 7
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT05164744",
+    "title": "Cardiac Magnetic Resonance Tissue Characterization in COVID-19 Survivors",
+    "summary": "The purpose of this study is to test if visualizing the heart with cardiac MRI/echo will be important in the understanding cardiac function and prediction of cardiopulmonary symptoms, physical effort tolerance, and outcomes in COVID-19 survivors. If successful, the research will allow us to identify the causes of lasting cardiopulmonary symptoms and begin developing cardiac and lung directed therapies accordingly.",
+    "conditions": "COVID-19 Pneumonia, COVID-19, COVID-19 Respiratory Infection, COVID-19 Acute Respiratory Distress Syndrome, COVID-19 Lower Respiratory Infection, COVID-19 Acute Bronchitis, Coronavirus Disease 2019",
+    "meta": {
+     "nct_id": "NCT05164744",
+     "url": "https://clinicaltrials.gov/study/NCT05164744",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Weill Medical College of Cornell University",
+     "locations": [
+      "Brooklyn, New York",
+      "New York, New York"
+     ],
+     "n_locations": 2
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Emergency room presentation and/or hospitalization with COVID-19 infection defined in accordance with established criteria as follows: SAR-CoV2 RT-PCR+ (severe acute respiratory syndrome coronavirus 2 reverse transcription polymerase chain reaction) and at least one of the following symptoms: dyspnea, cough, dysphagia, rhinorrhea, diarrhea, nausea/vomiting, myalgias, fever, syncope/presyncope.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Contraindication to CMR (i.e. non-compatible pacemaker/defibrillator) or gadolinium (known hypersensitivity, eGFR (estimated globular filtration rate) \\<30 ml/min/1.73m2).",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Inability to provide informed consent (e.g. cognitive impairment).",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unrelated condition (e.g. neoplasm) with life expectancy \\<12 months prohibiting follow-up.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with contraindications to gadolinium (known or suspected hypersensitivity, glomerular filtration rate \\< 30 ml/min/1.73m2) will undergo non-contrast MRI but will not be excluded from this study.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with known or suspected pregnancy based on Weill Cornell Radiology intake surveys (reviewed by a clinical RN (registered nurse), as well as research personnel) will be excluded from the protocol.",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 6
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT07774494",
+    "title": "Effect of AI-Assisted Discharge Education on Parents of Children With Bronchitis/Bronchiolitis",
+    "summary": "This randomized controlled trial aims to evaluate the effects of artificial intelligence-assisted discharge education on mothers of children hospitalized with bronchitis/bronchiolitis. A total of 162 mothers will be randomly assigned to one of three groups: AI-assisted written discharge education, AI-assisted video discharge education, or routine discharge education. The primary outcome will be mothers' knowledge of home care after discharge. Secondary outcomes will include anxiety, readiness for hospital discharge, and satisfaction with discharge education. The study hypothesizes that AI-assisted written and video discharge education will improve mothers' knowledge and readiness for discharge, reduce anxiety, and increase satisfaction compared with routine discharge education.",
+    "conditions": "Bronchiolitis, Bronchitis",
+    "meta": {
+     "nct_id": "NCT07774494",
+     "url": "https://clinicaltrials.gov/study/NCT07774494",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "",
+     "max_age": "",
+     "sex": "FEMALE",
+     "sponsor": "Osmaniye Korkut Ata University",
+     "locations": [
+      "Osmaniye, Osmaniye"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Mother of a child hospitalized with a diagnosis of bronchitis/bronchiolitis",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Child hospitalized for at least 3 days",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Willing to participate and provide informed consent",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Able to read and understand Turkish and communicate sufficiently to complete the study forms",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Owns a smartphone",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unable to read/view the educational materials or complete the study forms",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Child requiring intensive care, experiencing severe clinical deterioration, or having a condition preventing completion of the study",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Child with an additional chronic disease or special care needs",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Mother who is a healthcare professional",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 9
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT00307281",
+    "title": "Emphysema Research Registry and Biosample Repository",
+    "summary": "The Comprehensive Lung Center (CLC) at the University of Pittsburgh Medical Center (UPMC Health System) provides patients with any type of breathing or lung disorder a full range of diagnostic and therapeutic services. The Emphysema/COPD Research Center (ECRC) is a specialty clinic, within this center, that attempts to advance the understanding of emphysema and to evaluate new therapies for patients with emphysema. The Emphysema Research Registry will enable pulmonary research physicians to: 1) gather information and create a research registry of people who have been diagnosed with emphysema; 2) utilize this research registry with the purpose of conducting research that attempts to advance the understanding of emphysema and to evaluate new therapies; and, 3) use the research registry to identify potential candidates for future research programs. These aims will be achieved by the collection of DNA (genetic material)for analysis and storage in addition to pulmonary function tests and other medical information.",
+    "conditions": "Emphysema, Chronic Obstructive Pulmonary Disease, Chronic Bronchitis",
+    "meta": {
+     "nct_id": "NCT00307281",
+     "url": "https://clinicaltrials.gov/study/NCT00307281",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "21 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "University of Pittsburgh",
+     "locations": [
+      "Pittsburgh, Pennsylvania"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT07359287",
+    "title": "Impact of a Multimodal Intervention on Antibiotic Prescribing for Respiratory Infections in Primary Care",
+    "summary": "Antimicrobial resistance (AMR), considered one of the greatest global threats by the WHO, justifies the development of initiatives to promote appropriate antibiotic use-especially in primary care, where most antibiotics in France are prescribed and where misuse remains common.\n\nWe are proposing a cluster-randomized controlled trial to evaluate the effectiveness of a bimodal intervention combining: (1) improved communication about the circulation of respiratory viruses, and (2) strengthened collaborative practices between general practitioners and pharmacists through a multidisciplinary protocol aimed at verifying that prescribed treatment durations comply with guidelines.\n\nThe study will include six primary care practices (24 physicians), with three practices in each study arm.\n\nThe aim of this project is to assess whether the bimodal intervention can reduce the duration of antibiotic treatments for upper and lower respiratory tract infections. The first component (a \"viral infection prescription\" tool) focuses on reducing unnecessary treatment initiation, while the second (pharmacist-led review) aims to shorten excessive prescription durations.",
+    "conditions": "Angina, Acute Bronchiolitis, Acute Bronchitis, COPD Exacerbation (AECOPD), Laryngitis, Acute Otitis Media (AOM), Serous or Congestive Otitis, Viral Respiratory Infection (e.g., Influenza), Community-Acquired Pneumonia (CAP), Rhinitis / Nasopharyngitis, Acute Sinusitis",
+    "meta": {
+     "nct_id": "NCT07359287",
+     "url": "https://clinicaltrials.gov/study/NCT07359287",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "University Hospital, Caen",
+     "locations": [
+      "Caen, France"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT06646991",
+    "title": "Comparison of Several Oxygenation Targets With Different Oxygen Interfaces - Impact on Oxygen Flow Rates",
+    "summary": "Oxygen therapy is at the heart of the healthcare system. Oxygen flow rates depend on a number of confounding factors confounding factors (target used, skin pigmentation, pulse oximeter used, etc.) The investigators have recently have recently demonstrated that the combination of these factors (different peripheral oxygen saturation (SpO2) targets and different oximeters) can have a significant impact on oxygen flows rates. The effect on oxygen flow was not simply additive .\n\nThe aim of this study is to evaluate the impact of the interface used on oxygen flow rates in different patient populations (main objective). The investigatoers also evaluate the impact of the interface on carbon dioxide (PaCO2), in particular with closed oxygen masks, with which rebreathing is theoretically possible (secondary objective).\n\nsecondary objective).",
+    "conditions": "Oxygen Toxicity, COPD Bronchitis, Respiratory Failure",
+    "meta": {
+     "nct_id": "NCT06646991",
+     "url": "https://clinicaltrials.gov/study/NCT06646991",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Laval University",
+     "locations": [
+      "Qu\u00e9bec, Quebec"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT07650227",
+    "title": "Clinical Trial of the Efficacy and Safety of Raphamin in the Treatment of Acute Bronchitis in Adult Patients",
+    "summary": "The goal of this clinical trial is to learn if Raphamin works to treat acute bronchitis in adults. It will also learn about the efficacy and the safety of Raphamin. The main questions it aims to answer are:\n\nWill treatment with Rafamine contribute to a faster resolution of acute bronchitis symptoms, reduce the severity of the disease, and prevent the development of complications requiring antibacterial therapy compared to placebo therapy? Investigators will compare Raphamin to a placebo (a look-alike substance that contains no drug) to see if Raphamin works to treat acute bronchitis.\n\nParticipants will:\n\nTake Raphamin or a placebo for 5 days. On the first day of treatment 8 tablets of Raphamin or a placebo should be taken using the following regimen: 1 tablet every 30 minutes for the first 2 hours (5 tablets in total for 2 hours), then 1 more tablet 3 times at equal intervals during the same day. On day 2 and onwards, 1 tablet should be taken 3 times a day.\n\nFace-to-face visits are planned in the trial: Visit 1 (Day 1), Visit 2 (Day 4\u00b11), Visit 3 (Day 7\u00b11), and a phone Visit 4 (day 14\u00b11). The study uses an electronic patient diary (EPD) in which symptoms of acute bronchitis (cough, sputum, chest pain during coughing) are assessed daily.",
+    "conditions": "Bronchitis, Acute Bronchitis",
+    "meta": {
+     "nct_id": "NCT07650227",
+     "url": "https://clinicaltrials.gov/study/NCT07650227",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE3"
+     ],
+     "min_age": "18 Years",
+     "max_age": "64 Years",
+     "sex": "ALL",
+     "sponsor": "Materia Medica Holding",
+     "locations": [
+      "Aramil, Russia",
+      "Gatchina, Russia",
+      "Izhevsk, Russia",
+      "Kazan', Russia",
+      "Moscow, Russia"
+     ],
+     "n_locations": 17
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchitis",
+    "nct_id": "NCT06752720",
+    "title": "Intracerebral Autologous Stem Cell Therapy for Chronic Stroke Patients",
+    "summary": "The goal of this clinical trial is to evaluate if autologous mesenchymal stem cell (HUNS001-01) transplantation therapy can provide neurological recovery in patients with chronic stage of stroke resulting in moderate to severe neurological sequelae. The main questions it aims to answer are:\n\nCan HUNS001-01 intracerebral transplantation demonstrate improvement in the mRS of disability for 1 year after intervention? Can HUNS001-01 intracerebral transplantation can be performed without any adverse events for 1 year after intervention?\n\nParticipants will receive the below interventions.\n\n* Screening for the eligibility to enroll the clinical trial (interview, blood test, imaging)\n* Harvest of platelet concentrates (PC)\n* Harvest of bone marrows (BM)\n* Receive intracerebral transplantation surgery of HUNS001-01\n* Post-operative rehabilitation\n* Follow-up studies (until 1 year or termination of the trial)",
+    "conditions": "Stroke, Stroke, Ischemic, Stroke; Sequelae",
+    "meta": {
+     "nct_id": "NCT06752720",
+     "url": "https://clinicaltrials.gov/study/NCT06752720",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "20 Years",
+     "max_age": "70 Years",
+     "sex": "ALL",
+     "sponsor": "Hokkaido University Hospital",
+     "locations": [
+      "Sapporo, Hokkaido"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT03035097",
+    "title": "Deployment-Related Lung Disease Research Database and Biorepository",
+    "summary": "The purpose of this research study is to establish a research database and biorepository for patients at National Jewish Health (NJH) who served in Operation Iraqi Freedom (OIF) or Operation Enduring Freedom (OEF). This study will also include civilian contractors who worked as part of these military operations in Iraq or Afghanistan. The biorepository would store blood samples obtained from these patients during a clinic visit. The research database would store prospectively and retrospectively collected clinical and exposure data that would enable us to comprehensively characterize each case.",
+    "conditions": "Bronchiolitis",
+    "meta": {
+     "nct_id": "NCT03035097",
+     "url": "https://clinicaltrials.gov/study/NCT03035097",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "National Jewish Health",
+     "locations": [
+      "Denver, Colorado"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Served in the southwest Asia wars",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Did not served in the southwest Asia wars",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 2
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT07771855",
+    "title": "Efficacy of an Anti-TSLP Monoclonal Antibody in the Management of Chronic Bronchial Disease Induced by Bronchiolitis Obliterans Syndrome in Allogeneic Hematopoietic Stem Cells Transplantation Recipients",
+    "summary": "Allogeneic hematopoietic stem cell transplantation (HSCT) is burdened with a high morbidity and mortality rates. Graft versus host disease (GVHD) is the clinical manifestation of an immune conflict. The expression of GVHD in the bronchioles is responsible for bronchiolitis obliterans syndrome (BOS), defined by the appearance of an obstructive ventilatory disorder. BOS may affect up to 10% of allogeneic transplant recipients. Repeated aggression-repair phenomena of the bronchial epithelium lead to an irreversible fibrous remodeling. The management of BOS remains a therapeutic challenge. A number of patients worsen their ventilatory disorder despite the available treatments and progress to obstructive respiratory failure complicated by repeated bronchial exacerbations. When the patient is far from the allograft and in the absence of any sign of active extrathoracic GVHD, the mechanisms of aggravation of the ventilatory disorder are equivocal. It seems more likely that the bronchial disease evolves on its own due to a persistent local inflammation without any immunological conflict. In this case, it would be reasonable to model the management on that of severe bronchial diseases for which the logic of cortisone sparing is now permitted by the arrival of targeted biotherapies.\n\nSince 2006, the therapeutic arsenal of bronchial inflammatory pathologies, mainly asthma, has been enriched with the class of targeted biotherapies. These therapies, targeting IgE (omalizumab), Th2 cytokines IL-5, IL-4, IL-13 (mepolizumab, benralizumab, dupilumab) and more recently the cytokine derived from the bronchial epithelium TSLP (tezepelumab), have shown effectiveness in reducing bronchial exacerbations, improving quality of life and reducing dependence on corticosteroids. TSLP is an alarmin that reflects bronchial epithelial involvement.\n\nThe objective of this study is to test the performance of an anti-TSLP biotherapy (tezepelumab) in the reduction of bronchial exacerbations in alloHSCT recipients suffering from obstructive bronchial disorders not supposed to be still related to an active GVHD.",
+    "conditions": "Bronchiolitis Obliterans Syndrome (BOS), HSCT, Bronchial Disease",
+    "meta": {
+     "nct_id": "NCT07771855",
+     "url": "https://clinicaltrials.gov/study/NCT07771855",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Hopital Foch",
+     "locations": [
+      "Besan\u00e7on, France",
+      "Bordeaux, France",
+      "Caen, France",
+      "Lille, France",
+      "Paris, France"
+     ],
+     "n_locations": 6
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Adult recipients, minimum age 18",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Recipient of an allogeneic bone marrow or haematopoietic stem cell transplant",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "At more than 3 years after the date of the transplantation",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "BOS defined by the occurrence of a new fixed obstructive ventilatory disorder after the allograft (accepted criteria: FEV1/FVC \u226470% and FEV1 \\< 75% pred value and decline of more than 10% over less than 2 years OR FEV1/FVC \\> 70% and FEV1 \\< 75% pred value and decline of FEV1 more than 10% over less than 2 years and Normal TLC \\> 80% OR decline of FEV1 more than 10% over less than 2 years and TLC \\> 120% and/or RV/TLC \\> 40%)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Presenting an exacerbation profile: 2 or more moderate to severe bronchial exacerbations in the previous 12 months",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "On optimal inhaled therapy comprising at least one long-acting bronchodilator and one inhaled corticosteroid for at least three months.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Stable dose of systemic immunosuppressive regimen for the last 4 weeks",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Being covered by a national health insurance",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Signed consent form",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with an indication to increase their immunosuppressive treatment, in particular due to active GVH",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "FEV1\\< 20% theorical value",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Being deprived of liberty or under guardianship",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Absence of signed consent",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Hypersensitivity (allergy) to tezelumab or to any of the excipients of TEZPIRE",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "A helminth parasitic infection diagnosed within 6 months prior to Visit 1 that has not been treated with, or has failed to respond to, standard of care therapy",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Respiratory infection in the course of treatement (including acute bacterial and viral infection, long term treatment for fungal or non-tuberculosis mycobacteria)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of documented immune complex disease (Type III hypersensitivity reactions) following any biologic therapy",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Severe GVHD scleroderma-like manifestations of skin making subcutaneous injections of the investigational treatment impossible or overly difficult",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnant, breastfeeding or lactating women",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 19
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT04604522",
+    "title": "Evaluating Clonogenic Epithelial Cell Populations in Patients With Bronchiolitis Obliterans Syndrome",
+    "summary": "This study investigates a type of cell, called abnormal clonogenic epithelial cells, in patients with bronchiolitis obliterans syndrome who have had an donor stem cell transplant or a lung transplant. Learning more about clonogenic cells in these patients may help doctors to detect signs of bronchiolitis obliterans syndrome earlier in future patients.",
+    "conditions": "Bronchiolitis Obliterans",
+    "meta": {
+     "nct_id": "NCT04604522",
+     "url": "https://clinicaltrials.gov/study/NCT04604522",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "M.D. Anderson Cancer Center",
+     "locations": [
+      "Houston, Texas"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Allo-HCT recipients undergoing a bronchoscopy at MDACC who consent to undergoing study airway brushings in addition to clinically indicated bronchoscopic procedures (e.g. bronchoalveolar lavage)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "5 patients with advanced BOS - forced expiratory volume in one second (FEV1) =\\< 75% predicted and meeting other National Institutes of Health (NIH) criteria (FEV1/forced vital capacity \\[FVC\\] ratio 0.7, presence of air trapping or graft versus host disease \\[GVHD\\] of another organ)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "5 patient with early BOS - at least 10% decline in FEV1 from baseline values, with FEV1 \\>= 75% predicted, and 1 high-risk feature:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Active systemic chronic GVHD with new early airflow obstruction OR",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Respiratory viral infection in last three months with resolution of viral symptoms but new airflow obstruction",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "3 patients with no pulmonary impairment (FEV1 within 5% of baseline values)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Lung allograft recipients undergoing a bronchoscopy at Houston Methodist who consent to undergoing study airway brushing sin addition to clinically indicated bronchoscopy procedures",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "5 patients with BOS Stage 2 or higher (\\>= 35% decline in FEV1 from baseline values)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "5 patient with BOS Stage 0p or 1 (10-35% decline in FEV1 from baseline values)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "3 patients undergoing screening bronchoscopy without decline in FEV1",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "patients with undiagnosed lung cancer and chronic obstructive pulmonary disease diagnosed by pulmonary function testing (FEV1/FVC less than the lower limit of normal with \\>20 pack-year history of smoking)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Bronchoscopy performed on emergency basis for life-threatening issues as opposed to routine diagnostic testing",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patient unwilling to give consent for study airway brushings",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 13
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT05327023",
+    "title": "Donor Lymphocyte Infusion After Allogeneic Hematopoietic Cell Transplantation for High-Risk Hematologic Malignancies",
+    "summary": "Background:\n\nPeople with blood cancers often receive blood or bone marrow transplants. But even with these treatments, the risk of relapse is high. Researchers want to see if giving the transplant recipient an infusion of lymphocytes (a type of white blood cell) from their transplant donor early after the transplant can reduce that risk.\n\nObjective:\n\nTo learn if giving donor lymphocytes early after a transplant will help reduce the risk of relapse for people with certain blood cancers.\n\nEligibility:\n\nAdults aged 18-65 with high-risk leukemia, lymphoma, myelodysplastic syndrome, or multiple myeloma that does not respond well to standard treatments and/or has a high risk of relapse. Healthy potential bone marrow and lymphocyte donor relatives aged 12 and older are also needed.\n\nDesign:\n\nParticipants will be screened with:\n\nPhysical exam\n\nBlood and urine tests\n\nSpinal tap\n\nEye exam\n\nDental exam\n\nHeart and lung tests\n\nImaging scans. A radioactive substance may be injected in their arm if a PET scan is needed.\n\nBone marrow aspiration and biopsy\n\nSome screening tests will be repeated during the study.\n\nParticipants will stay at the NIH hospital for about 4 weeks. They will receive a central venous catheter. They will get chemotherapy and other drugs starting 6 days before transplant. Then they will have their transplant. They will receive donor white blood cells 7 days later. They will give blood, bone marrow, urine, and stool samples for research. They must stay near NIH for at least 100 days after transplant.\n\nParticipants will have periodic follow-up visits for 5 years.\n\nHealthy donors will have 2-3 visits. They will give blood, bone marrow, white blood cells, and stool samples for research.\n\nParticipation will last for 5 years....",
+    "conditions": "Hematologic Neoplasms",
+    "meta": {
+     "nct_id": "NCT05327023",
+     "url": "https://clinicaltrials.gov/study/NCT05327023",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "min_age": "12 Years",
+     "max_age": "120 Years",
+     "sex": "ALL",
+     "sponsor": "National Cancer Institute (NCI)",
+     "locations": [
+      "Bethesda, Maryland"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 0,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "INCLUSION CRITERIA:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Inclusion Criteria - Recipient:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Histologically or cytologically confirmed hematologic malignancy classified as high or very high disease risk by the Refined Disease Risk Index for HCT including one of the following:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Acute myeloid leukemia (AML) with favorable cytogenetics (t(8;21), inv(16), t(15,17)) with induction failure (persistent disease without first achieving remission of any type) or active relapse",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "AML with intermediate cytogenetics (not classified as favorable or adverse) with induction failure or active relapse (AML with intermediate cytogenetics in morphologic complete remission \\[CR\\] with minimal residual disease detectable by any modality also will be eligible)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "AML with adverse cytogenetics (complex karyotype with \\>= 4 abnormalities) regardless of remission status",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Low risk myelodysplastic syndrome (MDS) (\\<= 5% blasts, including chronic myelomonocytic leukemia) with adverse cytogenetics (abnormal chromosome 7 or \\>= 4 abnormalities) with induction failure or active relapse",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "High risk MDS (RAEB-1 or RAEB-2) with intermediate-risk cytogenetics (no abnormal chromosome 7 or \\< 4 abnormalities) with induction failure or active relapse",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "High risk MDS (RAEB-1 or RAEB-2) with adverse cytogenetics (abnormal chromosome 7 or \\< 4 abnormalities) regardless of remission status",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Acute lymphoblastic leukemia (ALL) in CR \\>= 2 or with induction failure or active relapse (ALL in CR1 with minimal residual disease detected also will be eligible)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Chronic myelocytic leukemia (CML) in blast crisis phase",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Hodgkin lymphoma with stable or progressive disease",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Mantle cell lymphoma with stable or progressive disease",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Relapsed Burkitt lymphoma in CR or partial remission (PR)",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Aggressive B-cell Non-Hodgkin Lymphoma (NHL) (e.g., diffuse large B-cell lymphoma, transformed indolent B-cell lymphoma) with stable or progressive disease",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "T-cell NHL with stable or progressive disease",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Multiple myeloma (MM) with induction failure as defined by failure to achieve minimal response (CR, Very Good Partial Response \\[VGPR\\], or PR) or the development of progressive disease on primary therapy, or MM with active relapse as defined by previously treated myeloma that achieved a molecular response or better that then progressed",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Age 18-65 years.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "At least one potentially suitable HLA-haploidentical or HLA-matched donor",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Karnofsky performance score \\>60%, see Appendix A",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Recipient participants must have adequate organ function as defined below:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Cardiac ejection fraction \\>=45% by 2D ECHO;",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Forced expiratory volume-1 (FEV-1), forced vital capacity (FVC), and diffusing capacity of the lung for carbon monoxide (DLCO) (corrected for hemoglobin) all of \\>=50% predicted;",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Estimated serum creatinine clearance of \\>=60 ml/minute/1.73m\\^2 calculated using eGFR in the clinical lab;",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Total bilirubin \\<=2X the upper limit of normal;",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Alanine aminotransferase (ALT) and aspartate aminotransferase (AST) \\<=3X the upper limit of normal.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Myeloablative conditioning is toxic to the developing human fetus and is teratogenic. For this reason, the following measures apply:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "-Women of child-bearing potential (WOCBP) and men must agree to use effective contraception (hormonal, surgical, IUD or barrier method of birth control; abstinence) from the start of conditioning regimen through at least one-year posttransplant. For the HLA haploidentical cohort the requirements are the same, however while taking sirolimus and for 12 weeks after the last dose, the birth control must be highly effective (hormonal, surgical, IUD, abstinence).",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "WOCBP must have a negative serum or urine pregnancy test within 7 days prior to enrollment.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Inclusion Criteria - Donor:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "inclusion",
+       "text": "Related donor (age \\>=12) deemed suitable, eligible, and willing to donate, per clinical evaluations, who are additionally willing to donate blood, bone marrow, and stool for research. Related donors will be evaluated in accordance with existing Standard Policies and Procedures for determination of eligibility and suitability for clinical donation.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exclusion Criteria - Recipient:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Subjects who are receiving any other investigational agents. Prior experimental therapies must have been completed at least 3 weeks prior to the date of beginning conditioning.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Prior myeloablative conditioning for autologous or allogeneic HCT.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active breastfeeding.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active malignancy of non-hematopoietic type (excluding non-melanoma skin cancers) which is metastatic, relapsed/refractory to treatment, or locally advanced and not amenable to curative treatment. This excludes non-melanoma skin cancers.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Uncontrolled intercurrent illness (e.g. severe endocrinopathy, disseminated intravascular coagulation, profound electrolyte disturbance, active hepatitis, uncontrolled dental infection) that in the opinion of the PI would make it unsafe to proceed with transplantation.",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exclusion Criteria - Donor:",
+       "status": "unknown",
+       "evidence": ""
+      },
+      {
+       "kind": "exclusion",
+       "text": "None.",
+       "status": "unknown",
+       "evidence": ""
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 0,
+      "unknown": 39
+     },
+     "met_fraction": 0.0
+    }
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT06619561",
+    "title": "A Study to Evaluate Vimseltinib in Adults With Active Chronic Graft-Versus-Host Disease (cGVHD)",
+    "summary": "The purpose of this study is to determine if vimseltinib is safe, tolerable and works effectively to treat adults with active moderate to severe cGVHD. Participants will be treated with vimseltinib in 28-day treatment cycles for approximately 2 years.",
+    "conditions": "Chronic Graft-Versus-Host Disease (cGVHD)",
+    "meta": {
+     "nct_id": "NCT06619561",
+     "url": "https://clinicaltrials.gov/study/NCT06619561",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Deciphera Pharmaceuticals, LLC",
+     "locations": [
+      "Duarte, California",
+      "Los Angeles, California",
+      "Orange, California",
+      "Orlando, Florida",
+      "Tampa, Florida"
+     ],
+     "n_locations": 25
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT02918188",
+    "title": "Therapeutic Effects of Hydrogen on Steroid-refractory/or Steroid-dependent cGVHD",
+    "summary": "This study suggested that hydrogen has a potential as an effective and safe therapeutic agent on cGVHD.",
+    "conditions": "Chronic Graft-versus-host Disease",
+    "meta": {
+     "nct_id": "NCT02918188",
+     "url": "https://clinicaltrials.gov/study/NCT02918188",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "Navy General Hospital, Beijing",
+     "locations": [
+      "Beijing, Beijing Municipality"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT06696300",
+    "title": "Effects of Foundation and Functional Inspiratory Muscle Training in Non-Specific Chronic Low Back Pain",
+    "summary": "This study was planned to examine the effects of basic and functional respiratory muscle training on pain, disability level, and functionality. In this study, participants will be randomly divided into 3 groups. The first group will be treated with physical therapy applications applied in state hospitals for 10 weeks. The second group will receive basic respiratory muscle training treatment in addition to physical therapy in state hospitals. The third group will receive respiratory muscle training with exercise in addition to physical therapy in state hospitals. Evaluations will be made before the first session, after the 30th session, in the 3rd month, in the 6th month, and in the 1st year. There is no interventional method in the evaluations. Pain intensity, disability level, physical activity status, quality of life, fear of movement, pain catastrophizing, anxiety and depression levels will be questioned with scales. In physical measurements, participant's aerobic capacity will be measured with the 2-Minute Walk Test, participants's flexibility with the sit-and-long test, participants's respiratory muscle strength with the MIP/MEP device, participants's core endurance with the trunk flexor muscle endurance test, participants's lower and upper extremity muscle strength with a handheld dynamometer, participants's postural control with the Biodex balance device, and participants's muscle thickness with an ultrasound.",
+    "conditions": "Low Back Pain, Mechanical, Low Back Pain, Chronic, Non Specific Chronic Low Back Pain",
+    "meta": {
+     "nct_id": "NCT06696300",
+     "url": "https://clinicaltrials.gov/study/NCT06696300",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "Kirsehir Ahi Evran Universitesi",
+     "locations": [
+      "K\u0131r\u015fehir, Center"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT06920199",
+    "title": "Treatment of Refractory cGVHD by Donor-derived Treg Cell Injection Combined With Recombinant Human Interleukin-2",
+    "summary": "This study is a single-arm, open-label, dose-escalation clinical trial to evaluate the safety, tolerability, changes and persistence of peripheral blood Treg cells, and pharmacodynamic characteristics of donor-derived Treg cell injection combined with recombinant human interleukin-2 in treating subjects with refractory cGVHD\uff0cand to preliminarily observe the efficacy of the study drugs in subjects with refractory cGVHD.",
+    "conditions": "cGVHD",
+    "meta": {
+     "nct_id": "NCT06920199",
+     "url": "https://clinicaltrials.gov/study/NCT06920199",
+     "status": "RECRUITING",
+     "phases": [
+      "EARLY_PHASE1"
+     ],
+     "min_age": "18 Years",
+     "max_age": "70 Years",
+     "sex": "ALL",
+     "sponsor": "Shanghai General Hospital, Shanghai Jiao Tong University School of Medicine",
+     "locations": [
+      "Shanghai, China"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Bronchiolitis",
+    "nct_id": "NCT06663722",
+    "title": "Axatilimab in Combination With Extracorporeal Photopheresis (ECP) in Chronic Graft-versus-Host Disease",
+    "summary": "The purpose of this study is to see whether giving participants a combination treatment of Axatilimab and Extracorporeal Photopheresis (ECP) is effective against chronic Graft-versus-Host Disease (cGVHD).",
+    "conditions": "Chronic Graft Versus Host Disease, cGVHD",
+    "meta": {
+     "nct_id": "NCT06663722",
+     "url": "https://clinicaltrials.gov/study/NCT06663722",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "12 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "University of Miami",
+     "locations": [
+      "San Francisco, California",
+      "Miami, Florida",
+      "Chicago, Illinois"
+     ],
+     "n_locations": 3
+    },
+    "decision": null
+   }
+  ],
+  "trial_errors": [],
+  "usage": {
+   "calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  },
+  "seconds": 0.2
+ }
+}

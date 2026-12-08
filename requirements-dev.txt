@@ -1,0 +1,5 @@
+# Eval-only (laptop): TREC loader, tests, optional dense retrieval
+-r requirements.txt
+ir_datasets>=0.5.6
+pytest>=8.0
+# chromadb>=0.5   # optional: embeddings for hybrid retrieval in run_trec_eval.py (~1 GB on disk)

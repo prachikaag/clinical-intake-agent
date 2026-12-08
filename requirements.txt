@@ -1,0 +1,8 @@
+# Lean: what Streamlit Community Cloud installs (~1 GB RAM budget)
+anthropic>=2.0
+streamlit>=1.40
+requests>=2.31
+pandas>=2.0
+rank_bm25>=0.2.2
+presidio-analyzer>=2.2
+https://github.com/explosion/spacy-models/releases/download/en_core_web_sm-3.8.0/en_core_web_sm-3.8.0-py3-none-any.whl
