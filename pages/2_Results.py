@@ -7,6 +7,7 @@ import ui_common
 
 ui_common.bootstrap()
 
+from ctm.config import MATCH_THRESHOLD  # noqa: E402
 from ctm.diagnosis.kb import render_answers  # noqa: E402
 
 ui_common.page_setup("Results")
@@ -36,7 +37,8 @@ usage = results.get("usage", {})
 m1, m2, m3, m4 = st.columns(4)
 m1.metric("Possible conditions", len(conditions))
 m2.metric("Trials found", len(trials))
-m3.metric("Trials screened", len(screened))
+m3.metric("Likely matches", sum(ui_common.trial_match(t)["tier"] == "likely" for t in screened),
+          help=f"{len(screened)} trials screened criterion by criterion")
 m4.metric("AI calls", usage.get("calls", 0),
           help=f"{usage.get('input_tokens', 0):,} input / {usage.get('output_tokens', 0):,} output tokens · "
                f"{results.get('seconds', 0)}s · engine: {results.get('mode')}")
@@ -44,6 +46,10 @@ m4.metric("AI calls", usage.get("calls", 0),
 tab_c, tab_t, tab_i = st.tabs(["📋 Possible conditions", "🔬 Clinical trials", "🧾 What you told us"])
 
 with tab_c:
+    known = intake.get("symptoms", {}).get("known_conditions") or []
+    if known:
+        st.success("**Diagnosis you reported:** " + "; ".join(k[:1].upper() + k[1:] for k in known)
+                   + ". Trials are searched for this first.")
     st.caption("Ranked by how well they fit what you reported. These are conditions to discuss with a doctor, not a diagnosis.")
     for i, c in enumerate(conditions, 1):
         with st.container(border=True):
@@ -66,27 +72,57 @@ with tab_t:
         st.caption("Recruiting studies from ClinicalTrials.gov, filtered by your age and sex. The top studies for each "
                    "condition are screened criterion by criterion against what you told us. ❔ means the study team "
                    "would need to confirm. Contact the study team to ask about joining.")
-        by_cond: dict[str, list] = {}
+        with st.expander("👤 Your profile used for matching (age, sex, ethnicity, conditions)", expanded=False):
+            ui_common.render_profile(intake.get("symptoms", {}))
+            st.caption("Each trial's criteria are checked against these. Missing details show as ❔ and can't count "
+                       "towards a match. Add them in *About you* on the Intake page.")
+        pct_needed = f"{MATCH_THRESHOLD:.0%}"
+        groups = {"likely": [], "possible": [], "no": []}
+        unscreened = []
         for t in trials:
-            by_cond.setdefault(t["condition"], []).append(t)
-        tabs = st.tabs([f"{c} ({len(v)})" for c, v in by_cond.items()])
-        for tab, (cond, items) in zip(tabs, by_cond.items()):
-            with tab:
-                order = {2: 0, 1: 2, 0: 3}
-                items = sorted(items, key=lambda t: (order.get(t["decision"]["label"], 4) if t.get("decision") else 1,
-                                                     -(t["decision"]["met_fraction"] if t.get("decision") else 0)))
-                checked = [t for t in items if t.get("decision")]
-                unchecked = [t for t in items if not t.get("decision")]
-                for t in checked:
+            if t.get("decision"):
+                t["_match"] = ui_common.trial_match(t)
+                groups[t["_match"]["tier"]].append(t)
+            else:
+                unscreened.append(t)
+        for g in groups.values():
+            g.sort(key=lambda t: (-t["_match"]["score"], t["_match"]["blockers"]))
+
+        tl, tp, tn = st.tabs([f"✅ Likely match ({len(groups['likely'])})",
+                              f"❔ Possible, needs more info ({len(groups['possible'])})",
+                              f"❌ Not eligible ({len(groups['no'])})"])
+        with tl:
+            st.caption(f"Suggested trials: at least {pct_needed} of the inclusion criteria are met by what you told us, "
+                       "and nothing you told us rules you out. The study team still makes the final call.")
+            if not groups["likely"]:
+                st.info(f"No screened trial reached the {pct_needed} threshold. Check the *Possible* tab: those trials "
+                        "had no blockers but need details you didn't mention.")
+            for t in groups["likely"]:
+                ui_common.render_trial(t)
+        with tp:
+            st.caption(f"Nothing rules you out, but fewer than {pct_needed} of the inclusion criteria could be confirmed "
+                       "from your description. Not suggested; worth asking the study team about.")
+            if not groups["possible"]:
+                st.caption("None.")
+            for t in groups["possible"]:
+                ui_common.render_trial(t)
+        with tn:
+            st.caption("At least one inclusion criterion isn't met, an exclusion applies to you, or the study isn't "
+                       "about your conditions. The ❌ / ⛔ lines in each checklist show why.")
+            if not groups["no"]:
+                st.caption("None.")
+            for t in groups["no"]:
+                ui_common.render_trial(t)
+        if unscreened:
+            with st.expander(f"{len(unscreened)} more trials found but not screened"):
+                for t in unscreened:
                     ui_common.render_trial(t)
-                if unchecked:
-                    with st.expander(f"{len(unchecked)} more trials (not screened)"):
-                        for t in unchecked:
-                            ui_common.render_trial(t)
 
 with tab_i:
     st.markdown("**Your description (personal details removed)**")
     ui_common.render_redaction(intake["redaction"])
+    st.markdown("**Profile used for trial matching**")
+    ui_common.render_profile(intake.get("symptoms", {}))
     st.markdown("**Symptom groups**")
     ui_common.render_groups(intake["symptoms"])
     answered = render_answers(results.get("answers", {}))
@@ -100,5 +136,4 @@ export = {"intake": intake, "answers": results.get("answers", {}), "results": re
 c1.download_button("Download results (JSON)", json.dumps(export, indent=2), file_name="intake_results.json",
                    mime="application/json", use_container_width=True)
 if c2.button("Start a new intake", use_container_width=True):
-    ui_common.reset_intake()
-    st.switch_page("pages/1_Intake.py")
+    ui_common.new_intake_dialog()

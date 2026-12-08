@@ -37,7 +37,12 @@
     "E_201": true,
     "E_173": true,
     "E_70": true
-   }
+   },
+   "known_conditions": [],
+   "ethnicity": [],
+   "history": [],
+   "denied": [],
+   "medications": []
   },
   "questions": [
    {
@@ -960,6 +965,7 @@
   "trials": [
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT04255693",
     "title": "Real-life Study of Changes of Gastroesophageal Reflux Disease Manifestations Due to Behavioural and Diet Adherence",
     "summary": "This study is aimed to investigate the role of long-term diet adherence on manifestations of gastroesophageal reflux disease",
@@ -987,49 +993,57 @@
        "kind": "inclusion",
        "text": "willingness to participate (based on the signed informed consent form);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "presence of gastroesophageal reflux disease, based on the following: a) typical symptoms, like heartburn and/or regurgitation (for primary selection, symptoms should be present at least weekly, be actual for at least 3 months prior to the enrolment, and the patient should report the history of symptoms which lasts for at least 6 months); b) previous response to the intake of proton pump inhibitors; c) data of 24-hours oesophageal pH-impedance monitoring with detected pathological gastroesophageal reflux according to the Lyon consensus definitions;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "pregnant or breast-feeding females;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "abdominal or chest surgery (except appendectomy or cholecystectomy in case they are not followed by adhesive disease of the abdominal organs);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "constant use of non-steroidal anti-inflammatory agents (NSAIDs), sporadic use of NSAIDs will be allowed in case the course of treatment was discontinued at least 2 weeks prior to the enrolment, in case that constant use of NSAIDs happen to be necessary after the enrolment, the patients may continue in the study but doses, frequency and duration of treatment should be carefully documented;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "history or current evidence of cancer of any aetiology and location besides skin cancer in situ successfully treated before the enrolment;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "severe patient's conditions which may lead to misinterpretation of data, or in case of patient's enrolment may put him at risk of exacerbation of co-morbid conditions, or in cases when on discretion of the investigator patient's condition would not allow him to complete the course of the observation. These conditions include, but not limited to: heart failure (class III-IV by NYHA), uncontrolled hypertension, severe neurological disorders, decompensated liver cirrhosis (Child-Pugh B or C), severe depression or other psychological disorders;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "the patient may stop his participation in the study at any time by informing the site personal about his/her decision to withdraw the consent.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
@@ -1037,11 +1051,21 @@
       "not_met": 0,
       "unknown": 8
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT07894939",
     "title": "Post-Marketing Surveillance to Evaluate the Safety and Effectiveness of Zastaprazan Citrate",
     "summary": "This post-marketing surveillance aims to evaluate the safety and effectiveness of zastaprazan citrate administered in Korean patients receiving the drug in accordance with the approved prescribing information.",
@@ -1067,37 +1091,43 @@
        "kind": "inclusion",
        "text": "Patients who receive their first prescription for zastaprazan citrate in accordance with the approved prescribing information after execution of the study agreement",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients who have received an explanation of the study and voluntarily signed the informed consent form.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients with hypersensitivity or a history of hypersensitivity to zastaprazan citrate or any component of the product.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "atients currently receiving products containing atazanavir, nelfinavir, or rilpivirine.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients who are pregnant or breastfeeding.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Patients with hereditary disorders such as galactose intolerance, Lapp lactase deficiency, or glucose-galactose malabsorption. This exclusion criterion does not apply to the orally disintegrating tablet formulation.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -1105,11 +1135,21 @@
       "not_met": 0,
       "unknown": 6
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT06613438",
     "title": "Safety and Effectiveness of eGERD Device to Reduce Gastroesophageal Reflux Disease (GERD) Symptoms",
     "summary": "The purpose of this research is to evaluate the safety and effectiveness of the eGERD device, which is a novel device for treating Gastroesophageal Reflux Disease (GERD).\n\nThe main questions this research aims to answer are:\n\n1. Does the eGERD device reduce acidity in the esophagus?\n2. Does the eGERD device reduce GERD symptoms such as heartburn and regurgitation?\n3. What medical problems do participants have when using the eGERD device?\n\nTo assess the acidity in the esophagus, a wireless standard-of-care capsule called Bravo will be placed in the participants esophagus (throat) for several days.\n\nTo assess GERD symptoms, participants will be requested to report symptoms they experience using a smartphone application.\n\nResearchers will compare a real version of the eGERD device to a sham version (a look-alike device that has no therapeutic effect) to see if the eGERD device is effective in treating GERD.",
@@ -1141,199 +1181,232 @@
        "kind": "inclusion",
        "text": "Male or female, aged 22 - 75",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "inclusion",
        "text": "Has been typically suffering from at least three heartburn and/or regurgitation episodes per week during the past three months.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Undergone a wireless (Bravo) pH monitoring test during the past 24 months prior to enrollment into the current study, following a 7-day (min.) off-PPI period, with AET \u22656% (as defined in section 7.2) in at least 2 monitoring days AND when averaged over all monitoring days of the test; or, in the absence of such testing, has been determined by the Principal Investigator (PI), based on a detailed anamnesis and with written agreement from the Medical Director, to have gastroesophageal reflux disease (GERD) other than functional GERD; or Undergone a catheter-based pH monitoring test during the past 24 months prior to enrollment into the current study, following a 7-day (min.) off-PPI period, with AET \u22656% (as defined in section 7.2); or, in the absence of such testing, has been determined by the Principal Investigator (PI), based on a detailed anamnesis and with written agreement from the Medical Director, to have gastroesophageal reflux disease (GERD) other than functional GERD.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Able and willing to give informed consent for participation in the study and to comply with all study requirements, including operating the smartphone application.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Willing to allow his or her General Practitioner and consultant, if appropriate, to be notified of participation in the study.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Previously undergoing gastric or esophageal surgery",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Active peptic ulcer disease or symptomatic helicobacter",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Esophageal or gastric varices or esophageal peptic stricture",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Severe dysphagia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of suspected or confirmed esophageal or gastric cancer",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of any other malignancy in the last 2 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant women or women intending to become pregnant during the trial period",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Uncontrolled diabetes mellitus, defined as HbA1c \\&amp;gt; 7.5%",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe cardiac conditions such as cardiac arrhythmia or ischemia or cardiac pacemaker / defibrillator",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Having any implanted electrical device (e.g. sacral nerve stimulation, brain stimulator, others)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Known allergy to the device's adhesives/patches",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Severe pulmonary diseases",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of significant multisystem diseases (e.g. kidney failure, liver failure)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Known autoimmune or a connective tissue disorder (e.g. scleroderma, CREST-syndrome, Sjogren's Syndrome), requiring therapy in the preceding 2 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of Barrett's esophagus",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Para-esophageal hiatal hernia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Known history of sliding hiatal hernia \u22654 cm in the last 3 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Known history of erosive esophagitis Grade C or D (LA classification) in the past 5 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Obesity, defined as BMI\\&amp;gt;32",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of gastroparesis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of fibromyalgia, epilepsy, endometriosis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Umbilical hernia \\&amp;gt;3cm",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Past usage experience with the study device",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Those currently enrolled in any other interventional clinical study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Inability to sign the informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Inability to understand and fill the reports and questionnaires included in the study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Inability to follow the study requisites",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Other medical conditions/medications that would interfere with subject safety or data collection in the opinion of the PI",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -1341,11 +1414,21 @@
       "not_met": 0,
       "unknown": 33
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 3
+     }
     }
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT07749989",
     "title": "A Retrospective Analysis of Patients With Gastroesophageal Reflux Disease Based on a Prospective Clinical Dataset",
     "summary": "This retrospective, observational cohort study aimed to establish a comprehensive research cohort utilizing a large-scale prospective clinical registry. The primary objectives were to characterize the real-world demographic profiles, clinical features, psychological characteristics, and treatment patterns of Chinese patients with gastroesophageal reflux disease (GERD), as well as to evaluate post-treatment improvements in both GERD symptoms and psychological well-being. The study retrospectively enrolled approximately 5,000 patients with a confirmed diagnosis of GERD, with data derived from the prospective registry of the National Clinical Research Center for Digestive Diseases. Investigators systematically extracted data on baseline demographics, clinical presentations, objective diagnostic findings, preoperative psychological status, surgical complications, and longitudinal follow-up outcomes for all eligible patients. Ultimately, this study sought to provide high-quality, China-specific evidence to inform the precise phenotyping of GERD and to guide standardized, individualized clinical decision-making.",
@@ -1365,73 +1448,92 @@
      "n_locations": 1
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Aged between 18 and 90 years old.",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "52-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Patients were required to present with at least one typical symptom of gastroesophageal reflux disease (GERD)-such as heartburn, regurgitation, or non-cardiac chest pain-and to have presented to Beijing Friendship Hospital for the evaluation and management of these symptoms.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Received treatment, including pharmacological therapy and anti-reflux surgery, at Beijing Friendship Hospital.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Voluntary signing of informed consent, agreeing to the use of clinical information for future research.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Female patients who were pregnant or lactating.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Patients with significantly incomplete or missing critical clinical data.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with an equivocal or unconfirmed diagnosis of GERD.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Current neurologic or cognitive impairment, which would preclude ability to obtain informed consent.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Refusal to participate in the study.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 9
+      "unknown": 8
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.25,
+     "match": {
+      "tier": "possible",
+      "score": 0.333,
+      "inclusion_met": 1,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT07125521",
     "title": "Evaluating Medication Adherence of Patients With Gastroesophageal Reflux Disease With Support of the Smartphone Application GERDCare",
     "summary": "Adherence to GERD treatment, including medication, diet, and lifestyle, is essential for symptom control and complication prevention, yet adherence rates remain low due to various demographic and clinical factors. Digital therapeutics, particularly mobile health applications, have shown promising potential in supporting chronic disease management and improving patient outcomes.\n\nThe GERDCare mobile application was developed with direct input from gastrointestinal experts. It is designed to enhance treatment adherence and patient engagement by offering features such as educational resources, symptom tracking, medication reminders, and direct communication between patients and physicians.\n\nThe investigators are conducting a single-center, open-label, randomized controlled trial to evaluate the effectiveness of using GERDCare in improving patient adherence. Patients are followed up after four weeks of GERD treatment.",
@@ -1456,6 +1558,7 @@
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT07943611",
     "title": "Laparoscopic Fundoplication With or Without Fixation to the Diaphragm for Gastroesophageal Reflux Disease or Hiatal Hernia",
     "summary": "To compare the clinical efficacy of fixation to diaphragm or not during fundoplication in patients with GERD, and to provide high-level evidence for clinical surgical decision-making.\n\nEnrolled patients were were randomly divided into two groups, one fixed to the diaphragm or the other not fixed to the diaphragm during laparoscopic fundoplication.\n\nThe primary outcome was recurrence of GERD, assessed by endoscopy and/or 24-hour pH monitoring at 6 and 12 months after surgery. Reoperation for recurrent GERD or hiatal hernia was also recorded.",
@@ -1480,6 +1583,7 @@
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT06984484",
     "title": "Performance and Safety of Afluxin\u00ae in Patients With Gastroesophageal Reflux Disease",
     "summary": "Gastroesophageal Reflux Disease (GERD) is a chronic condition in which stomach acid flows back into the esophagus, causing irritation and inflammation. GERD is categorized into Nonerosive Reflux Disease (NERD), Erosive Esophagitis (EE), and Barrett's esophagus (BE). Common symptoms include heartburn and acid regurgitation. Lifestyle factors such as smoking, obesity, and Helicobacter pylori infection can increase the risk of developing GERD. The clinical management of GERD typically involves Proton Pump Inhibitors (PPIs) therapy, which, although effective, may not benefit all patients and can be associated with long-term risks. The American College of Gastroenterology (ACG) suggests PPIs discontinuation or on-demand therapy for uncomplicated GERD after an 8-week trial. However, evidence indicates that PPIs are used more frequently, often long-term and in high doses, and not necessarily according to recommendations. Moreover, the availability of Over-The-Counter (OTC) PPIs has led to prolonged use by patients without medical guidance. Concerns have been raised due to potential side effects of long-term PPIs use, including enteric, respiratory, and urinary tract infections, as well as an increased risk of vitamin and mineral deficiencies and osteoporosis.\n\nAlternatives to PPIs include Histamine-2 Receptor Antagonists (H2RAs), antacids and alginate-based formulations. Among OTC treatments, medical devices formulated with natural components are also gaining attention for their potential performance and tolerability in managing mild to moderate GERD symptoms. These alternatives could address the unmet needs of NERD patients, especially those with a low response to PPIs treatment and provide an option without the potential side effects of prolonged PPIs use. Afluxin\u00ae is a class III medical device, containing functional substances (tamarind seed polysaccharide, pea protein and polyacrylic acid), formulated for the treatment of mild to moderate GERD. Preclinical data have shown that Afluxin\u00ae is able to create a protective barrier over the gastroesophageal epithelium, preventing reflux damage. In vitro studies suggest that Afluxin\u00ae effectively binds to the esophageal and gastric mucosa, reducing abnormal permeability caused by acid reflux. Moreover, in vivo evidence shows that Afluxin\u00ae can increase gastric pH, reduce epigastric pain, esophageal damage, and inflammatory markers associated with GERD. Given the encouraging results obtained in preclinical investigations, this study is designed to provide clinical evidence to support the performance and safety of Afluxin\u00ae in reducing gastrointestinal symptoms of patients with mild to moderate GERD in a multicenter, randomized, double-blind, parallel-group, Afluxin\u00ae stick pack vs. inactive control clinical investigation.",
@@ -1508,6 +1612,7 @@
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT07643779",
     "title": "Symptom Severity, Posture, Pain, and Physical Activity in Gastroesophageal Reflux Disease",
     "summary": "This study is a cross-sectional research designed to investigate symptom severity, posture, musculoskeletal pain, and physical activity levels in individuals with gastroesophageal reflux disease (GERD).",
@@ -1530,6 +1635,7 @@
    },
    {
     "condition": "GERD",
+    "known_condition": false,
     "nct_id": "NCT07809620",
     "title": "Preoperative Predictors of Symptom Improvement After Laparoscopic Fundoplication",
     "summary": "Laparoscopic fundoplication is the standard operation for gastroesophageal reflux disease (GERD) that does not respond adequately to medication, and it relieves reflux symptoms in most patients who are carefully selected for it. Even so, published studies consistently report that between 10% and 30% of patients continue to have symptoms afterwards, develop troublesome side effects such as difficulty swallowing or bloating, or are dissatisfied with the result. Much of this disappointment reflects who was chosen for surgery rather than any technical fault in the operation: patients whose symptoms are not actually caused by acid reflux predictably gain little benefit from a well-constructed wrap.\n\nIndividual factors measured before surgery, such as the amount of acid in the esophagus, the link between symptoms and reflux episodes, the type of symptoms, and how well the patient responded to acid-suppressing tablets, have each been linked to the outcome. However, most of that evidence comes from retrospective studies that used different definitions of success, so it is still unclear which factors matter independently once they are considered together.\n\nThis study will follow adults with objectively confirmed GERD who are scheduled for elective laparoscopic fundoplication at Minia University Hospitals. Before surgery, every participant undergoes the same standardized assessment: upper endoscopy, 24-hour pH-impedance monitoring off acid-suppressing medication, high-resolution manometry, measurement of height and weight, and questionnaires covering reflux symptoms, anxiety, depression and physical symptom burden. Participants then complete validated symptom questionnaires again at 1, 3, 6 and 12 months after the operation.\n\nThe main measure of success is \"responder status\" at 12 months, meaning at least a 50% improvement in the total GERD-HRQL symptom score compared with before surgery, supported by the patient's own rating of satisfaction. The investigators will analyze ten factors recorded before surgery to determine which of them independently predict this outcome, and will use the results to build and test a prediction tool that surgeons can apply during preoperative counseling.\n\nThe study does not assign any treatment. The type of wrap performed, either a complete (Nissen) or a partial posterior (Toupet) fundoplication, is chosen by the treating surgeon according to a prespecified rule based on esophageal motility, exactly as in routine practice. Taking part involves completing questionnaires and attending the usual follow-up appointments, and adds no additional procedural risk.",
@@ -1552,6 +1658,7 @@
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT07483983",
     "title": "Study Investigating ASP3082 in Patients With Metastatic/Locally Advanced Non-small-cell Lung Cancer (NSCLC) and Pancreatic Ductal Adenocarcinoma (PDAC), With Biomarker Analysis to Characterize Response/Resistance",
     "summary": "UNLOCK ASP3082 is an open label, single arm, multicenter, phase 2 platform study that aims to evaluate the mechanisms of action and resistance to ASP3082 in metastatic/locally advanced Non-Samll-Cell Lung Cancer (NSCLC) and Pancreatic Ductal Adenocarcinoma (PDAC) with the presence of KRAS G12D mutation. The two cohorts of patients are the following : i. cohort NSCLC : patients with NSCLC with KRAS G12D mutation. ii. cohort PDAC : patients with PDAC with KRAS G12D mutation. Patients enrolled in the both cohorts will receive treatment with ASP3082 at the dose of 600 mg QW thereafter in a 21-day cycle. ASP3082 will be administred in intravenous route until disease progression, unacceptable toxicity, or consent withdrawal. Tumor and blood samples will be collected at baseline, on-treatment and at the end of treatment visit only from patients who develop acquired resistance (acquired resistance is defined as a best response of CR, PR, or SD lasting more than 6 months, followed by PD).",
@@ -1582,368 +1689,437 @@
       {
        "kind": "inclusion",
        "text": "Age \u226518 years",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "52-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Patients with histologically confirmed diagnosis of locally advanced (unresectable) or metastatic NSCLC (cohort 1) or PDAC (cohort 2) and documented KRAS G12D mutation on the most recent tumor biopsy or circulating tumor DNA (ctDNA) analysis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "For patients with NSCLC :",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients with no known targetable genomic alterations, or an alteration for which no targeted therapy is approved (or accessible), must have been treated with at least 1 line of prior therapy, including a platinum-based regimen and a PD-(L) 1 blocker, combined or sequenced, and they must have experienced progression",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients who have known actionable genomic alterations (EGFR, BRAF, and MET mutations or ALK, ROS1, RET, NTRK fusions) must have exhausted the available targeted therapy and have experienced disease progression after a platinum-based regimen",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Patients with PDAC must have received only one prior line of chemotherapy for a minimum duration of 5 months and have experienced disease progression",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients must have an ECOG performance status \u22641 at the time of screening",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients must have a minimum life expectancy of 3 months",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients must have at least one radiologically measurable lesion according to response evaluation criteria in solid tumors (RECIST) v1.1 criteria",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Patients must have a tumor site easily accessible to biopsy, avoiding bone biopsy when possible. Patient must have accepted to perform pre-treatment, on-treatment, and end-of-treatment tumor and blood biopsies",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Patients must have adequate bone marrow reserve and organ function, based on local laboratory data within 21 days prior to cycle 1, day 1 defined as :",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Platelet count \u2265100 000/mm3 or \u2265100 \u00d7 109/L (platelet transfusions are not allowed up to 14 days prior to cycle 1 Day 1 to meet eligibility)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Hemoglobin (Hgb) \u22659.0 g/dL (transfusion and/or growth factor support is allowed)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Absolute neutrophil count (ANC) \u22651500/mm3 or \u22651.5 \u00d7 109/L (use of growth factors is not allowed in the 14 days prior cycle 1)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Creatinine clearance (CrCl) : Creatinine clearance (CrCl) \u226560 mL/min as calculated using the Cockcroft-Gault equation or measured CrCl; confirmation of CrCl is only required when SCr is \\>1.5 \u00d7 ULN",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Aspartate aminotransferase (AST)/alanine aminotransferase (ALT) and alkaline phosphatase (ALP) \\<3 x ULN (or \\<5 x ULN for patients with liver metastases)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Total bilirubin (TBL) \\<1.5 x ULN (\\<3 x ULN in the presence of documented Gilbert's Syndrome \\[unconjugated hyperbilirubinemia\\]) or \\<2 X ULN for patients with liver metastases",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Serum albumin \u2265 3.0 g/dL",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Prothrombin time (PT) or Prothrombin time- international normalized ratio (PT-INR) and activated partial thromboplastin time (aPTT)/partial thromboplastin time (PTT) \u22641.5 \u00d7 (ULN), except for patients on coumarin-derivative anticoagulants or other similar anticoagulant therapy, who must have PT-INR within therapeutic range as deemed appropriate by the Investigator",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients must have baseline oxygen saturation \\> 93% on room air",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Females of reproductive/childbearing potential must have a negative serum or urine pregnancy test at screening and must agree to use a highly effective form of contraception or avoid intercourse during and upon completion of the study and for at least 6 months for females after the last dose of study drug.",
-       "status": "unknown",
-       "evidence": ""
+       "status": "not_met",
+       "evidence": "male",
+       "basis": "sex"
       },
       {
        "kind": "inclusion",
        "text": "Female patients must not donate, or retrieve for their own use, ova from the time of screening and throughout the study treatment period, and for at least 6 months after the final study drug administration",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "inclusion",
        "text": "Male patients must be surgically sterile or must withhold heterosexual intercourse or must be willing to use a highly effective birth control upon enrollment, during the treatment period, and for at least 3 months following the last dose of study drug",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Male patients must not freeze or donate sperm starting at screening and throughout the study period, and at least 3 months after the final study drug administration",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "inclusion",
        "text": "Patients must understand, sign and date the written informed consent form prior to any protocol-specific procedures performed. Patients should be able and willing to comply with study visits and procedures as per protocol",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Patients must be affiliated to a Social Security System or beneficiary of the same.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients unwilling to participate in the biological investigations and to perform blood and tissue sample collection as required in the protocol",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients with NSCLC or PDAC amenable for treatment with curative intent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with a history of severe hypersensitivity reactions to either the drug substances or any components of the formulation used",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Inadequate washout period prior to cycle 1 day 1, defined as:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Whole brain radiation therapy or stereotactic brain radiation therapy \\<14 days",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Radiotherapy treatment to more than 30% of the bone marrow or with a wide field of radiation \\<28 days or palliative radiation therapy \\<7 days. Participant must have recovered from all radiation-related toxicities and not have active radiation pneumonitis.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Any investigational agents or other anticancer drug(s), including immunotherapy, from a previous cancer treatment regimen or clinical study \\<21 days or \\<5 half-lives, whichever is shorter, prior to first dose of ASP3082",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Major surgery (excluding placement of vascular access) \\< 28 days",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Live virus and live-attenuated vaccination \\<28 days",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Systemic steroid therapy or other immunosuppressive therapy \\< 7 days.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Prior treatment with a specific KRAS G12D inhibitor/degrader or pan-RAS inhibitor/degrader targeting KRAS G12D",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Evidence of spinal cord compression or brain metastases, defined as being clinically active (symptomatic), or requiring therapy with corticosteroids or anticonvulsants to control associated symptoms or untreated. Patients with treated brain metastases and clinically inactive (asymptomatic) (i.e., without neurologic signs or symptoms and do not require treatment with corticosteroids or anticonvulsants) may be included in the study. Patients must have a stable neurologic status for at least 28 days prior to cycle 1 day 1.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with evidence of any leptomeningeal disease",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with unresolved toxicities from previous anticancer therapy, defined as toxicities (other than alopecia) not yet resolved to grade 1 or baseline according to the NCI-CTCAE v5.0",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Any evidence of primary malignancy other than metastatic/locally advanced NSCLC or PDAC within 2 years prior to cycle 1 day 1, except adequately resected non-melanoma skin cancer, curatively treated in-situ disease, or other solid tumors curatively treated",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Any evidence of severe or uncontrolled systemic diseases including active bleeding diatheses, active infection, psychiatric illness/social situations, geographical factors, substance abuse, or other factors which in the Investigator's opinion makes it undesirable for the patient to participate in the study or which would jeopardize compliance with the protocol. Screening for chronic conditions is not required",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients have an active infection requiring intravenous antibiotic within 14 days prior cycle 1 day 1",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with clinically significant pleural effusion will be excluded and ascites requiring medical treatment within 30 days prior to ICF signature.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Uncontrolled or significant cardiovascular disease prior to cycle 1 day 1, including:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Corrected QT interval \\>470 ms for females and \\>450 ms for males according to Fridericia's formula (QTcF) assessed by ECG",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "LVEF \\<50% by either echocardiogram (ECHO) or multigated acquisition (MUGA) scan",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Myocardial infarction or unstable angina within 6 months",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "NYHA \\> class II within 6 months",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Clinically significant pericardial effusion as determined by an ECHO or MUGA scan",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Symptomatic congestive heart failure, clinically significant cardiac disease",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Participant with active hepatitis B (including acute HBV or chronic HBV) or HCV (RNA detected by qualitative assay). HCV RNA testing is not required in participants with negative HCV antibody testing.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Patient with diagnosis of human immunodeficiency virus (HIV). Patients with HIV infection on antiviral therapy and undetectable viral load are allowed with a requirement for regular monitoring for reactivation for the duration of treatment on study per local or institutional guidelines",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Female patients who are pregnant or breastfeeding or intend to become pregnant during the study and for 6 months after study intervention administration",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Patients with any psychological, familial, sociological, or geographical condition potentially hampering compliance with the study protocol and follow-up schedule; those conditions should be discussed with the patient before registration in the trial",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients under guardianship, curatorship, judicial protection, family habilitation or deprived of his/her liberty by a judicial or administrative decision or incapable of giving his/her consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients require treatment with concomitant drugs that are strong inhibitors or inducers of CYP3A or CYP2D6",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Participant requires treatment with concomitant drugs that are sensitive substrates of CYP2C8",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Participation in another clinical trial (\\<30 days or \\<5 half-lives, whichever is longer) evaluating an experimental drug (except non-interventional research) and while on study treatment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
-      "met": 0,
-      "not_met": 0,
-      "unknown": 59
+      "met": 1,
+      "not_met": 1,
+      "unknown": 57
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.038,
+     "match": {
+      "tier": "no",
+      "score": 0.043,
+      "inclusion_met": 1,
+      "inclusion_total": 23,
+      "blockers": 1,
+      "relevant": false,
+      "administrative": 7
+     }
     }
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT07325214",
     "title": "Chemotherapy With or Without IMD10 (Focused Ultrasound) in the Treatment of Borderline Resectable or Locally Advanced Pancreatic Cancer",
     "summary": "The purpose of this Interventional clinical trial is to evaluate safety and efficacy of 'IMD10 (focused ultrasound)' in the treatment of borderline resectable pancreatic cancer or locally advanced pancreatic cancer.",
@@ -1975,223 +2151,260 @@
        "kind": "inclusion",
        "text": "An individual must meet all the following criteria:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "1. Willing and able to understand and sign an ICF and to comply with all aspects of the protocol",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "2\\. Aged between 18 and 85 years, inclusive",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "3\\. Histologically or cytologically, pathologically confirmed diagnosis of PDAC.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "4\\. Classification as BRPC or LAPC according to the NCCN Guidelines (The latest Edition) by radiologic test (CT or MRI), eligible for chemotherapy regimen within 4 weeks of the screening visit",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "5\\. Must have at least 1 measurable lesion per RECIST 1.1 criteria at the screening visit.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "6\\. The ECOG performance status 0 or 1",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "7\\. Trial participant having laboratory values defined as:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "\\-- Neutrophil count \u2265 1.5 x 109/L",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Platelet count \u2265 100 x 109/L",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "AST and ALT \u2264 2.5 x ULN",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Serum creatinine \u2264 1.5 x ULN",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "8\\. Life expectancy is more than 12 weeks",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "9\\. A female is eligible to trial participate if not pregnant, not breast feeding -and either a woman not of childbearing potential or, if a woman of childbearing potential agrees to use highly effective methods of contraception from screening to EOS",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "inclusion",
        "text": "10\\. A male trial participant with female partner(s) of childbearing potential agrees to use highly effective methods of contraception from screening to EOS",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "An individual who meets any of the following criteria will be excluded from participating in this clinical trial:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "1\\. The presence of a cystic lesion within tumor to be treated, or at the pancreas adjacent to the treated tumor.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "2\\. Extensive scars or surgical clips observed in the region through which the ultrasound beam will pass",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "3\\. Targeted tumor(s) is not clearly visible with IMD10.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "4\\. Tumor is not treatable by the working range of IMD10",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "5\\. Patient has difficulty in lying in supine position.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "6\\. Known history of severe hypersensitivity to ultrasound gel or to chemotherapies (irinotecan hydrochloride, oxaliplatin, fluorouracil (5-FU) and leucovorin) used in this clinical trial",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "7\\. Known, or ongoing receipt at the time of screening, of anti-tumor therapy for pancreatic cancer including chemotherapy, radiation, and/or surgery",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "8\\. A cardiovascular condition at the time of the screening visit that deems trial participation inappropriate due to one or more of the following:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Class III or IV heart failure according to New York Heart Association (NYHA) classification",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Acute coronary syndrome (unstable angina or myocardial infarction) within the last 24 weeks --\u2462 Uncontrolled heart arrhythmia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Other clinically significant cardiovascular abnormalities as determined by the investigator",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "9\\. Known history at the time of the screening visit that deems trial participation inappropriate due to one or more of the following:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Other uncontrolled chronic infectious diseases",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Active autoimmune disease (e.g., rheumatoid arthritis, systemic lupus erythematosus, ulcerative colitis, Crohn's disease, multiple sclerosis, ankylosing spondylitis, etc.)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Congenital or acquired immunodeficiency diseases, such as cellular immunodeficiency, hypogammaglobulinemia, and hypergammaglobulinemia.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Clinically significant mental illness",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "10\\. Known history of malignancies other than pancreatic cancer within the last 2 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "11\\. Known history of major surgery within 4 weeks of the cycle 1 day 1 (C1D1)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "12\\. Pregnant and breastfeeding women",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "13\\. Participating in another drug/device clinical trial or have participated in another drug/device clinical trial within 4 weeks of C1D1",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "14\\. Trial participation in the clinical trial is deemed inappropriate at the investigator's discretion, either for ethical reasons or due to potential impact on the clinical trial's outcome",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
@@ -2199,11 +2412,21 @@
       "not_met": 0,
       "unknown": 37
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 14,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT06071507",
     "title": "Management of Malignant Gastric Outlet Obstruction Between Surgery and Endoscopy",
     "summary": "The aim of this observational study is to compare the outcomes of three different procedures performed for the management of malignant Gastric Outlet Obstruction due to Pancreatic Cancer.\n\nPatients who undergo:\n\n* Surgical gastroenterostomy\n* Endoscopic placement of a self-expanding metallic stent\n* EUS-guided gastroenterostomy in accordance with standard clinical practice, will be enrolled to evaluate potential differences between the procedures in terms of clinical success, eating experience, chemotherapy tolerance, and nutritional status during follow-up.\n\nParticipants will be asked to complete a quality of life questionnaire at baseline and during follow-up; however, no additional procedures will be conducted as a result of participation in the study.",
@@ -2233,91 +2456,114 @@
        "kind": "inclusion",
        "text": "cyto-/histo-logically confirmed pancreatic cancer",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "a maximum of 6 months from pancreatic cancer diagnosis and candidate to active treatment",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "stenosis causing gastric outlet obstruction (GOO) due to neoplastic invasion/compression confirmed by radiology or endoscopy extending from the distal one third of the stomach or the duodenum",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "patients candidate to either ES or EUS-GE or s-GE",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "age \\< 18 years",
-       "status": "unknown",
-       "evidence": ""
+       "status": "not_met",
+       "evidence": "52-year-old",
+       "basis": "age"
       },
       {
        "kind": "exclusion",
        "text": "patients with benign or indeterminate gastrointestinal stenosis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "patients with malignant GOO (mGOO) from neoplasia other than pancreatic cancer",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "candidates to upfront surgical resection or who already received curative pancreatic resection",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "patients who already received a treatment for mGOO",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "patients receiving an additional procedure for biliary drainage which might increase the risk of adverse events or hamper the assessment of quality of life; biliary drainage will be allowed if performed uneventfully (without adverse events) at least one day (endoscopic drainage) or one month (surgical hepaticojejunostomy) before mGOO treatment;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "patients carrying any percutaneous drainage (such as percutaneous transhepatic biliary drainage or ascites drainage).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "inability or unwillingness to sign the informed consent form (ICF)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "contraindications to any active palliation of the mGOO, or indication to palliation through venting gastrostomy or nasogastric tube placement alone",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
       "met": 0,
-      "not_met": 0,
-      "unknown": 13
+      "not_met": 1,
+      "unknown": 12
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT06731998",
     "title": "Optimal Perioperative Pain Control in Minimally Invasive Abdominal Cancer Surgery",
     "summary": "This is a research study to evaluate the effectiveness of 3 different types of routine pain management regimens used during clinically indicated, minimally invasive oncologic (cancer) surgery. This project is considered \"Research\" and participation is voluntary. Upon enrollment in this study, the research team will collect data from the patient's medical records. The patient will undergo all of the normal testing and procedures required pre-operatively (standard of care). The study team will then randomly assign the patient (like a flip of a coin) to one of three different study arms for pain management during surgery:\n\n1. Laparoscopic Transversus Abdominis Plane Block (LapTAP) with Local Anesthetic (LA)\n2. Laparoscopic Transversus Abdominis Plane Block (LapTAP) only\n3. Local Anesthetic (LA) only The patient will receive standard pre- and post-operative care according to clinical guidelines (routine care). The study team will collect information from the patient's medical record for the first 24 hours after their surgery and upon discharge. This information will include pain scores, amount of medication required, any side effects the patient may have experienced, and satisfaction with pain control. Participation in the study will end upon discharge from the hospital.",
@@ -2344,110 +2590,136 @@
       {
        "kind": "inclusion",
        "text": "Male and female patients age \u2265 18 - 89",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "52-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Patients scheduled for elective (clinically indicated) hepatic, gastric, biliary, pancreatic, gynecologic, colorectal, other GI Minimally invasive oncologic surgery.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients who have provided informed consent to participate in the study.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Patients with an American Society of Anesthesiologists (ASA) physical status classification of I, II, or III.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients undergoing procedures anticipated to last more than 1 hour but less than 8 hours.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients able to understand and self-report pain using the designated pain Visual Analog Scale",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients age less than 18 or \u2265 90",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Pre-existing hepatic dysfunction, cirrhosis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Patients with an ASA classification of IV or higher.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with chronic pain disorders or on long-term opioid or analgesic therapy.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with known contraindications to the study drugs or procedures (e.g., allergy to LA or contraindications to LapTAP).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with cognitive impairments or psychiatric conditions that could interfere with pain assessment or understanding of informed consent.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients unable to understand the language in which consent and study-related information are provided (The study and the study-related information will be in the English Language)..",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patients who have undergone major surgery within the last 6 months.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Female patients who are pregnant.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Patients currently enrolled in another clinical trial that might interfere with the outcome measures of this study.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 16
+      "unknown": 15
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.167,
+     "match": {
+      "tier": "no",
+      "score": 0.25,
+      "inclusion_met": 1,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 4
+     }
     }
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT04075305",
     "title": "The MOMENTUM Study: The Multiple Outcome Evaluation of Radiation Therapy Using the MR-Linac Study",
     "summary": "The Multi-OutcoMe EvaluatioN of radiation Therapy Using the Unity MR-Linac Study (MOMENTUM) is a multi-institutional, international registry facilitating evidenced based implementation of the Unity MR-Linac technology and further technical development of the MR-Linac system with the ultimate purpose to improve patients' survival, local, and regional tumor control and quality of life.",
@@ -2474,6 +2746,7 @@
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT06803771",
     "title": "Surveillance of Pancreatic Health After Diabetes Diagnosis",
     "summary": "The goal of this interventional study is to evaluate if the novel diagnostic blood test, called Avantect can early detect pancreatic cancer in patients diagnosed with type 2 diabetes or with elevated sugar levels within the last 200 days.\n\nParticipants will:\n\n* attend 3 study visits over 12 months time\n* provide a blood sample at each study visit\n* complete an anxiety questionnaire at each visit.",
@@ -2502,6 +2775,7 @@
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT05877599",
     "title": "A Study of NT-175 in Adult Participants With Advanced Malignancies That Are Positive for HLA-A*02:01 and the TP53 R175H Mutation",
     "summary": "Phase I Study of NT-175, an autologous T cell therapy product genetically engineered to express an HLA-A\\*02:01-restricted T cell receptor (TCR), targeting TP53 R175H mutant malignancies",
@@ -2530,6 +2804,7 @@
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT07895498",
     "title": "A Study of Standard of Care Drugs With or Without Ivermectin for Daraxonrasib-Induced Skin Toxicity in People With Pancreatic Cancer",
     "summary": "The researchers are doing this study to find out whether the combination of ivermectin and standard of care prophylaxis (SOCP; drugs given to prevent the development of a disease or condition) is an effective treatment approach for people with skin side effects caused by daraxonrasib treatment (daraxonrasib-induced skin toxicity). The researchers will compare the combination of ivermectin and SOCP with SOCP alone to see which treatment approach is more effective. The researchers will also look at how the study treatments impact participants' quality of life. The researchers will measure quality of life by having participants complete questionnaires.",
@@ -2558,6 +2833,7 @@
    },
    {
     "condition": "Pancreatic neoplasm",
+    "known_condition": false,
     "nct_id": "NCT07822399",
     "title": "A Study of MGC030 in Participants With Advanced Solid Tumors",
     "summary": "The study is designed to characterize safety, tolerability, pharmacokinetics (PK), immunogenicity, and preliminary anti-tumor activity of MGC030. Participants with relapsed or refractory, unresectable, locally advanced or metastatic solid tumors of select types.\n\nThe main question the study aims to answer is:\n\n* What types of side effects will participants experience when receiving MGC030?\n* Can MGC030 cause cancer to shrink, remain stable, or able to control disease progression of participants with advanced solid tumors? Participants will\n* Undergo screening procedures to determine eligibility\n* Receive study treatments initially every 3 weeks.\n* Have blood samples taken for routine and research tests\n* Have other examinations to check heart and lung function, and general health status\n* Be asked about any side effects that may be happening or other medications you are taking. The study doctor will provide treatment for side effects, if necessary.\n* Have the study doctor assess your tumor status at regular intervals to determine how you are responding to treatment.",
@@ -2582,6 +2858,7 @@
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT06102733",
     "title": "Chronic Pelvic Pain in Females and Males",
     "summary": "Pelvic pain is under-reported in healthy adults. Many patients with pelvic pain under-estimate the problem. Chronic pelvic pain can be managed properly, if diagnosed promptly.\n\nThis is a quantitative analysis of prospective clinical data. It evaluates the management of pelvic pain in a cohort population, and analyzes the treatment outcome.",
@@ -2607,43 +2884,50 @@
        "kind": "inclusion",
        "text": "Patients with chronic pelvic pain",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients with sacroiliac pain",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients with inguinal pain",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients with coccygeal pain",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients with piriformis pain",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with spinal pain",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients who had spine surgery",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -2651,11 +2935,21 @@
       "not_met": 0,
       "unknown": 7
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 5,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 0
+     }
     }
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT07787871",
     "title": "Effect of Acupressure on Postoperative Pain After Laparoscopic Totally Extraperitoneal Inguinal Hernia Repair",
     "summary": "This randomized, sham-controlled clinical trial aims to evaluate the effect of acupressure on postoperative pain following laparoscopic totally extraperitoneal (TEP) inguinal hernia repair.\n\nA total of 90 participants will be randomly assigned to one of three groups: standard postoperative care alone (control group), true acupressure plus standard care, or sham acupressure plus standard care. Acupressure will be applied at postoperative hours 1, 4, and 8 using the bilateral P6 (Neiguan), LI4 (Hegu), ST36 (Zusanli), and SP6 (Sanyinjiao) acupoints. The sham group will receive pressure at non-acupuncture points.\n\nThe primary outcome is postoperative pain intensity measured using the Visual Analog Scale (VAS). Secondary outcomes include analgesic consumption, postoperative nausea and vomiting, time to mobilization, patient satisfaction, and postoperative complications.",
@@ -2677,109 +2971,134 @@
      "n_locations": 1
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Adults aged 18 to 75 years",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "52-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Diagnosis of a unilateral primary inguinal hernia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Scheduled to undergo elective laparoscopic total extraperitoneal (TEP) inguinal hernia repair",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "American Society of Anesthesiologists (ASA) physical status I to III without an anticipated need for postoperative intensive care",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Ability to understand the study procedures and provide written informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Bilateral inguinal hernia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Recurrent inguinal hernia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Strangulated inguinal hernia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of open lower abdominal surgery",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Skin infection, wound, or surgical scar at any of the acupressure application sites",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "ASA physical status III with an anticipated need for postoperative intensive care",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "ASA physical status IV",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Participation in another clinical study within the previous 4 weeks",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Receipt of acupressure or a similar complementary treatment within the previous 4 weeks",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Refusal or inability to provide written informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 15
+      "unknown": 14
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.2,
+     "match": {
+      "tier": "possible",
+      "score": 0.25,
+      "inclusion_met": 1,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 3
+     }
     }
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT06934564",
     "title": "De-Implementation of Low-value Testing in Patients Undergoing Low-Risk Surgery",
     "summary": "This trial aims to evaluate the effectiveness of a multi-level, multi-component de-implementation strategy to reduce unnecessary preoperative testing. Sixteen Michigan Value Collaborative (MVC)/Michigan Surgical Quality Collaborative (MSQC) sites in Michigan will implement several tools that have been proven to reduce unnecessary testing at a single site, including clinician education, a decision aid, audit and feedback on performance, and a pay-for-performance incentive. The researchers believe that, through the use of these strategies, there will be a significant reduction in unnecessary preoperative testing during the intervention.",
@@ -2807,25 +3126,29 @@
        "kind": "inclusion",
        "text": "Site",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Over 30% of testing rates on at least one of the three index procedures (breast lumpectomy, laparoscopic cholecystectomy, and inguinal hernia repair)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "none",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Surgical participants must be over 18 years old.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "age"
       }
      ],
      "counts": {
@@ -2833,11 +3156,21 @@
       "not_met": 0,
       "unknown": 4
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 0
+     }
     }
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT07461558",
     "title": "Watchful Waiting Versus Immediate Repair for Occult Contralateral Inguinal Hernias.",
     "summary": "This study will compare two ways of managing a small, hidden hernia that can sometimes be found during minimally invasive surgery to repair a hernia on one side of the groin. Occasionally while fixing the known hernia, the surgeon discovers a small hernia on the other side that has not caused any symptoms. Surgeons do not agree on the best way to handle these hernias. Some believe it should be repaired right away during the same operation to prevent it from getting bigger or from causing symptoms later, which could require another surgery. Others believe it is better to leave it alone since it is not causing problems and groin hernia surgery carries risks including long-term pain.\n\nThis study will randomly assign patients, if a hidden hernia is found during surgery, to either having it repaired immediately or to have it monitored over time. Patients will be followed up at 30 days, 1 year and 2 years following surgery. The researchers will compare recovery and quality of life between the two groups. For those in the monitoring group, the study will also track whether the hidden hernia causes symptoms or eventually needs surgery. The goal is to determine whether repairing the hidden hernia right away is as safe and effective as watching and waiting, so doctors and patients can make more informed decisions in the future.",
@@ -2864,74 +3197,94 @@
       {
        "kind": "inclusion",
        "text": "Male or female patients \u226518 years old",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "52-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Symptomatic unilateral inguinal hernia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Occult contralateral hernia identified intraoperatively",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Ability to provide informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Prior contralateral inguinal hernia repair",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Symptomatic, bilateral inguinal hernias confirmed on physical exam",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Contraindications to general anesthesia or surgery",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Urgent or emergent presentations",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Adults unable to consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant patients",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 10
+      "unknown": 9
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.25,
+     "match": {
+      "tier": "no",
+      "score": 0.333,
+      "inclusion_met": 1,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT06595628",
     "title": "Modified Guarnieri-Desarda Technique Versus Lichtenstein Technique in Inguinal Hernia Repair",
     "summary": "The aim of this study is to compare the surgical outcome of both Lichnichtien tension free mesh hernioplasty of inguinal hernia and the combined modified Guarnieri Desarda technique in terms of postoperative pain, post operative complications (seroma, hematoma, wound infection), chronic inguinodenia, early recurrence and assessment of testicular vascularity and size by application of a testicular duplex and ultrasound.",
@@ -2956,6 +3309,7 @@
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT07755696",
     "title": "Robotic Single Port Combined Umbilical and Inguinal Hernia Repair",
     "summary": "Evaluation of the perioperative and patient reported outcomes of a new surgical technique: robotic inguinal hernia repair using the Da Vinci SP system.",
@@ -2980,6 +3334,7 @@
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT07883122",
     "title": "Permanent Versus Slowly Dissolving Stitches for Non-Mesh (Shouldice) Groin Hernia Repair",
     "summary": "The goal of this clinical trial is to learn whether slowly dissolving stitches work as well as permanent stitches for repairing a groin (inguinal) hernia in adults using the Shouldice technique, a hernia repair that does not use mesh. Researchers think dissolving stitches may cause less long-term groin discomfort without making the hernia more likely to come back. The main questions it aims to answer are:\n\nIs the chance of the hernia coming back within 1 year different with dissolving stitches (PDS) compared with permanent stitches (Prolene)?\n\nDo the two types of stitches differ in complications, groin pain, quality of life, or the feeling of something foreign in the groin?\n\nIs a larger future study of this question possible? This includes whether enough people join, whether the study plan is followed, and whether participants complete follow-up.\n\nResearchers will compare slowly dissolving polydioxanone (PDS) stitches with permanent polypropylene (Prolene) stitches to see if the hernia comes back at similar rates and if patients have less long-term discomfort.\n\nParticipants will:\n\nHave their planned open Shouldice hernia repair. The type of stitch will be chosen at random, like flipping a coin, during surgery.\n\nNot be told which stitch they received until 1 year after surgery, or sooner if the hernia comes back or another operation is needed.\n\nComplete questionnaires about pain, activity, and quality of life before surgery and about 30 days, 6 months, and 1 year after surgery.\n\nSee their surgeon for routine visits about 30 days and 1 year after surgery.\n\nReceive one research phone call about 6 months after surgery.\n\nAnswer whether they feel something foreign in their groin and which type of stitch they think they received.",
@@ -3004,6 +3359,7 @@
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT06885788",
     "title": "Uterine Round Ligament Preservation vs Resection in Laparoscopic Inguinal Hernia Repair in Women\uff1aA Multicenter,Stratified Randomized Controlled Trial",
     "summary": "This study aims to compare the clinical effects of uterine round ligament preservation versus resection in laparoscopic inguinal hernia repair in women.The primary outcomes included Time required for patient surgery.The secondary outcomes included Inguinal hernia recurrence,quality of life assessment,Indicators of postoperative recovery,, et al.",
@@ -3028,6 +3384,7 @@
    },
    {
     "condition": "Inguinal hernia",
+    "known_condition": false,
     "nct_id": "NCT07608653",
     "title": "Outcomes of Laparoscopic Keyhole Surgery (TAPP) for Recurrent Inguinal Hernia",
     "summary": "The goal of this clinical trial is to learn if a laparoscopic surgery called Transabdominal Preperitoneal (TAPP) repair is safe and works well for adults with a recurrent inguinal hernia (a groin hernia that has returned after a previous operation).\n\nThe main questions it aims to answer are:\n\nDoes the TAPP technique lower the number of complications after surgery? How well do participants recover during the early postoperative period and long-term follow-up? Fixing a hernia that has returned is hard because of old scar tissue. In this study, researchers will use the TAPP technique to work through a different layer of tissue to provide a stronger repair.\n\nParticipants will:\n\nUndergo the TAPP laparoscopic surgery for their recurrent hernia. Visit the clinic for close health monitoring shortly after surgery. Complete regular follow-up checkups to track their long-term recovery.",
@@ -3057,6 +3414,6 @@
    "input_tokens": 0,
    "output_tokens": 0
   },
-  "seconds": 0.2
+  "seconds": 0.3
  }
 }

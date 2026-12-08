@@ -51,7 +51,6 @@ PATTERNS: list[tuple[str, re.Pattern]] = [
         rf"|\b{_MONTHS}\.?\s+\d{{1,2}}(?:st|nd|rd|th)?(?:,?\s+\d{{4}})?\b"
         rf"|\b\d{{1,2}}(?:st|nd|rd|th)?\s+(?:of\s+)?{_MONTHS}(?:,?\s+\d{{4}})?\b",
         re.I)),
-    # Street names must be capitalised, so "3 weeks and Dr" is not an address
     ("ADDRESS", re.compile(rf"\b\d{{1,5}}\s+(?:[A-Z][a-z]+\s+){{1,3}}(?i:{_STREET})\b\.?(?:,?\s+(?i:apt|unit|suite|#)\s*\w+)?")),
     ("ZIP", re.compile(r"\b(?:zip(?: code)?:?\s*)\d{5}(?:-\d{4})?\b", re.I)),
     # Name fallbacks for when Presidio is not available

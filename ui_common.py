@@ -42,7 +42,12 @@ CSS = """
 .ctm-blue {background:#e8f0fe; color:#1e40af; border-color:#c7d7fb;}
 .ctm-redacted {font-family: ui-monospace, Menlo, monospace; font-size:0.9rem; line-height:1.6;
                background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:14px 16px;}
-.ctm-pii {background:#1e293b; color:#f8fafc; padding:1px 6px; border-radius:5px; font-size:0.8rem;}
+.ctm-redacted {color:#1d4ed8;}  /* text the AI reads: blue */
+.ctm-pii {background:#ede9fe; color:#6d28d9; border:1px solid #c4b5fd; padding:1px 6px; border-radius:5px;
+          font-size:0.8rem; font-weight:600;}  /* removed details: purple */
+.ctm-purple {background:#ede9fe; color:#6d28d9; border-color:#c4b5fd;}
+.ctm-legend {font-size:0.8rem; color:#64748b; margin:0 0 6px 0;}
+.ctm-legend .sw {display:inline-block; width:10px; height:10px; border-radius:3px; margin:0 4px 0 10px; vertical-align:middle;}
 .ctm-steps {display:flex; gap:8px; margin: 0 0 1.2rem 0; flex-wrap:wrap;}
 .ctm-step {flex:1; min-width:120px; padding:8px 12px; border-radius:10px; background:#f1f5f9; color:#64748b;
            font-size:0.85rem; font-weight:600; border:1px solid #e2e8f0;}
@@ -52,7 +57,8 @@ CSS = """
 .ctm-bar > div {height:100%; background:#2563eb; border-radius:99px;}
 .ctm-quote {border-left:3px solid #cbd5e1; padding-left:10px; color:#475569; font-size:0.88rem; margin:2px 0 6px 0;}
 @media (prefers-color-scheme: dark) {
-  .ctm-redacted {background:#0f172a; border-color:#334155;}
+  .ctm-redacted {background:#0f172a; border-color:#334155; color:#93c5fd;}
+  .ctm-pii, .ctm-purple {background:#3b0764; color:#e9d5ff; border-color:#7e22ce;}
   .ctm-step {background:#1e293b; border-color:#334155; color:#94a3b8;}
 }
 </style>
@@ -103,12 +109,37 @@ def count_live_run() -> None:
 
 
 def reset_intake() -> None:
-    for k in ("intake", "answers", "results", "draft", "demo_case", "round", "free_finish"):
-        st.session_state.pop(k, None)
+    for k in list(st.session_state.keys()):
+        if k in ("intake", "answers", "results", "draft", "demo_case", "round", "pending_draft", "input_method",
+                 "free_finish") or str(k).startswith("about_"):
+            st.session_state.pop(k, None)
+
+
+START_DEMO, START_NEW = "🧪 Walk through a demo", "✍️ New intake"
+
+
+@st.dialog("Start a new intake")
+def new_intake_dialog() -> None:
+    st.markdown("How would you like to start?")
+    a, b = st.columns(2)
+    with a.container(border=True):
+        st.markdown("#### 🧪 Demo intake")
+        st.caption("Pick a scripted synthetic patient (e.g. multiple sclerosis) and walk through every step. "
+                   "Precomputed, so it's free and instant.")
+        demo = st.button("Walk through a demo", use_container_width=True, type="primary")
+    with b.container(border=True):
+        st.markdown("#### ✍️ New intake")
+        st.caption("Describe your own symptoms by typing or speaking, with optional details that improve "
+                   "trial matching.")
+        new = st.button("Create a new intake", use_container_width=True)
+    if demo or new:
+        reset_intake()
+        st.session_state["start_mode"] = START_DEMO if demo else START_NEW
+        st.switch_page("pages/1_Intake.py")
 
 
 def sidebar() -> None:
-    from ctm.config import CHECKER_MODEL, MAX_LIVE_RUNS_PER_SESSION, SYMPTOM_MODEL
+    from ctm.config import CHECKER_MODEL, DDX_MODEL, MAX_LIVE_RUNS_PER_SESSION, SYMPTOM_MODEL
     from ctm.intake import transcribe
 
     with st.sidebar:
@@ -126,8 +157,7 @@ def sidebar() -> None:
         st.caption("Voice input: " + ("on" if transcribe.available() else "off (no `OPENAI_API_KEY`)"))
         st.divider()
         if st.button("Start a new intake", use_container_width=True):
-            reset_intake()
-            st.switch_page("pages/1_Intake.py")
+            new_intake_dialog()
         st.caption(DISCLAIMER)
 
 
@@ -140,12 +170,15 @@ def redacted_html(text: str) -> str:
 
 def render_redaction(red: dict) -> None:
     ents = red.get("entities", [])
+    st.markdown('<div class="ctm-legend"><span class="sw" style="background:#2563eb;margin-left:0"></span>Text the AI reads'
+                '<span class="sw" style="background:#7c3aed"></span>Personal details removed</div>',
+                unsafe_allow_html=True)
     st.markdown(f'<div class="ctm-redacted">{redacted_html(red["text"])}</div>', unsafe_allow_html=True)
     if ents:
         counts: dict[str, int] = {}
         for e in ents:
             counts[e["type"]] = counts.get(e["type"], 0) + 1
-        chips = "".join(badge(f"{k} × {v}", "grey") for k, v in counts.items())
+        chips = "".join(badge(f"{k} × {v}", "purple") for k, v in counts.items())
         st.markdown(f"<div style='margin-top:8px'>Removed before anything reached the AI: {chips}</div>",
                     unsafe_allow_html=True)
         st.caption(f"Engine: {red.get('engine', 'regex')}")
@@ -198,8 +231,62 @@ def render_red_flags(flags: list[dict]) -> None:
     st.caption("This tool stops here on purpose: these warning signs need a person, not a website.")
 
 
-LABELS = {2: ("No blockers found", "green"), 1: ("Likely excluded", "red"), 0: ("Not a match", "grey")}
+TIERS = {"likely": ("Likely match", "green"), "possible": ("Possible: needs more info", "amber"),
+         "no": ("Not eligible", "red")}
 STATUS_ICON = {"met": "✅", "not_met": "❌", "unknown": "❔"}
+
+
+def trial_match(t: dict) -> dict:
+    """Match tier for a screened trial (recomputed if the cached result predates tiers)."""
+    from ctm.trials.checker import match_summary
+    d = t["decision"]
+    return d.get("match") or match_summary(d["criteria"], d["label"])
+
+
+def render_profile(symptoms: dict) -> None:
+    """The patient facts trials are matched against."""
+    def chips(vals, color):
+        return " ".join(badge(v, color) for v in vals) if vals else '<span style="color:#94a3b8">not given</span>'
+    rows = [("Age", chips([f"{symptoms['age']} years"] if symptoms.get("age") else [], "blue")),
+            ("Sex", chips([symptoms["sex"]] if symptoms.get("sex") else [], "blue")),
+            ("Ethnicity", chips(symptoms.get("ethnicity"), "blue")),
+            ("Diagnosis", chips([k[:1].upper() + k[1:] for k in symptoms.get("known_conditions") or []], "purple")),
+            ("Pre-existing conditions", chips(symptoms.get("history"), "amber")),
+            ("Says they don't have", chips(symptoms.get("denied"), "grey")),
+            ("Medications", chips(symptoms.get("medications"), "grey"))]
+    st.markdown("".join(f"<div style='margin:3px 0'><b style='display:inline-block;min-width:190px'>{k}</b>{v}</div>"
+                        for k, v in rows), unsafe_allow_html=True)
+
+
+PROFILE_CHECKS = [("age", "Age"), ("sex", "Sex"), ("ethnicity", "Ethnicity"), ("diagnosis", "Diagnosis"),
+                  ("condition", "Conditions"), ("pregnancy", "Pregnancy"), ("medication", "Medications")]
+BASIS_LABEL = dict(PROFILE_CHECKS) | {"lab": "Test result", "administrative": "Study team", "other": ""}
+
+
+def _favourable(r: dict) -> bool | None:
+    """True = good for the patient, False = rules them out, None = unknown."""
+    if r["status"] == "unknown":
+        return None
+    return (r["status"] == "met") == (r["kind"] == "inclusion")
+
+
+def profile_checks(criteria: list[dict]) -> str:
+    """One line: Age ✅ · Sex ✅ · Ethnicity ❔ · Conditions ❌ (only for aspects the trial has criteria about)."""
+    out = []
+    for basis, label in PROFILE_CHECKS:
+        rs = [r for r in criteria if r.get("basis") == basis]
+        if not rs:
+            continue
+        fav = [_favourable(r) for r in rs]
+        icon = "❌" if False in fav else ("❔" if None in fav else "✅")
+        out.append(f"{label} {icon}")
+    return " · ".join(out)
+
+
+def _criterion_icon(r: dict) -> str:
+    if r["kind"] == "exclusion":  # exclusion "met" means it applies: bad for the patient
+        return {"met": "⛔", "not_met": "✅", "unknown": "❔"}.get(r["status"], "❔")
+    return STATUS_ICON.get(r["status"], "❔")
 
 
 def render_trial(t: dict) -> None:
@@ -208,10 +295,12 @@ def render_trial(t: dict) -> None:
         st.markdown(f"**[{t['title']}]({m['url']})**")
         chips = [badge(m["nct_id"], "blue")]
         if d:
-            label, color = LABELS[d["label"]]
+            label, color = TIERS[trial_match(t)["tier"]]
             chips.insert(0, badge(label, color))
         else:
             chips.insert(0, badge("Not screened", "grey"))
+        chips.append(badge(("Your diagnosis: " if t.get("known_condition") else "Possible condition: ") + t["condition"],
+                           "purple" if t.get("known_condition") else "grey"))
         if m.get("phases"):
             chips.append(badge(", ".join(p.replace("PHASE", "Phase ").replace("NA", "N/A") for p in m["phases"]), "grey"))
         ages = " – ".join(x for x in (m.get("min_age"), m.get("max_age")) if x)
@@ -222,9 +311,16 @@ def render_trial(t: dict) -> None:
             more = f" + {m['n_locations'] - len(m['locations'])} more" if m["n_locations"] > len(m["locations"]) else ""
             st.caption("📍 " + " · ".join(m["locations"][:3]) + more)
         if d:
-            c = d["counts"]
-            st.markdown(f"{STATUS_ICON['met']} {c['met']} met · {STATUS_ICON['not_met']} {c['not_met']} not met · "
-                        f"{STATUS_ICON['unknown']} {c['unknown']} to confirm with the study team")
+            mt = trial_match(t)
+            st.markdown(f"**Inclusion criteria met: {mt['inclusion_met']} of {mt['inclusion_total']} "
+                        f"({mt['score']:.0%})**" + (f" · {mt['blockers']} blocker(s)" if mt["blockers"] else ""))
+            st.markdown(bar(mt["score"]), unsafe_allow_html=True)
+            checks = profile_checks(d["criteria"])
+            if checks:
+                st.markdown(f"<div style='font-size:0.9rem'>{checks}</div>", unsafe_allow_html=True)
+            unknown = sum(r["status"] == "unknown" for r in d["criteria"])
+            if unknown:
+                st.caption(f"❔ {unknown} criteria to confirm with the study team")
             with st.expander("Criterion-by-criterion checklist"):
                 for kind in ("inclusion", "exclusion"):
                     items = [r for r in d["criteria"] if r["kind"] == kind]
@@ -232,9 +328,11 @@ def render_trial(t: dict) -> None:
                         continue
                     st.markdown(f"**{kind.capitalize()} criteria**")
                     if kind == "exclusion":
-                        st.caption("For exclusions, ✅ means the exclusion applies to you.")
+                        st.caption("⛔ the exclusion applies to you · ✅ it doesn't · ❔ not mentioned")
                     for r in items:
-                        st.markdown(f"{STATUS_ICON.get(r['status'], '❔')} {r['text']}")
+                        tag = BASIS_LABEL.get(r.get("basis") or "", "")
+                        tag_html = f" {badge(tag, 'grey')}" if tag else ""
+                        st.markdown(f"{_criterion_icon(r)} {html.escape(r['text'])}{tag_html}", unsafe_allow_html=True)
                         if r.get("evidence"):
                             st.markdown(f'<div class="ctm-quote">“{html.escape(r["evidence"])}”</div>',
                                         unsafe_allow_html=True)

@@ -48,7 +48,12 @@
     "E_89": true,
     "E_154": true,
     "E_82": true
-   }
+   },
+   "known_conditions": [],
+   "ethnicity": [],
+   "history": [],
+   "denied": [],
+   "medications": []
   },
   "questions": [
    {
@@ -955,6 +960,7 @@
   "trials": [
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT07549698",
     "title": "Safety and Preliminary Efficacy of CTX112 in Adult Participants With Relapsed/Refractory Hematologic Autoimmune Disease",
     "summary": "This is a single-arm, open-label, multicenter, ascending dose Phase 1/2 trial evaluating the safety and preliminary efficacy of CTX112 or Zugocabtagene geleucel (zugo-cel) in adult participants with relapsed/refractory primary Immune Thrombocytopenia (ITP) and relapsed/refractory primary Warm Autoimmune Hemolytic Anemia (wAIHA).",
@@ -986,116 +992,143 @@
       {
        "kind": "inclusion",
        "text": "Age \u226518 years.",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Participants must voluntarily sign a written informed consent and be willing and able to comply with all trial requirements.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Adequate hematologic, renal, liver, cardiac and pulmonary function.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Participants must agree to use acceptable methods of contraception.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Willing and able to comply with scheduled visits, treatment plan, laboratory tests, contraceptive guidelines, and other trial procedures.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Diagnosis of relapsed/refractory primary Immune Thrombocytopenic Purpura (ITP) or Warm Autoimmune Hemolytic Anemia (WAIHA)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Prior treatment with anti-CD19 therapy or any gene therapy or genetically modified cell therapy.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Prior solid organ (e.g., heart, liver, kidney, lung) transplant or hematopoietic cell transplant.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe active or history of central nervous (CNS) involvement.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Presence of other active autoimmune disease or other conditions that are likely to pose increased safety risks and/or confound disease assessments, or pose significant risk to those receiving CAR T cell therapy.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of primary or secondary immunodeficiency.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Presence or history of certain bacterial, viral or fungal infection",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Malignancy in the last 5 years (with the exception of cancers deemed to be low likelihood for recurrence).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Diagnosis of a genetic disorder associated with bone marrow failure or myelodysplastic syndrome.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History or current diagnosis that requires uninterrupted, ongoing anticoagulation.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant or lactating.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Presence or history of disease requiring treatment that is not compatible with the study protocol; presence or history of other conditions that are not compatible with the study protocol.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 17
+      "unknown": 16
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.167,
+     "match": {
+      "tier": "no",
+      "score": 0.25,
+      "inclusion_met": 1,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT07714512",
     "title": "Phase I/II Study of Anti-CD38 Monoclonal Antibody in Refractory Severe Aplastic Anemia",
     "summary": "This is a phase I/II clinical study in adult patients with refractory severe aplastic anemia (SAA). Eligible patients must meet the criteria for refractory SAA and have a platelet count (PLT) \\<30 \u00d7 10\\^9/L and/or hemoglobin (HGB) \\<90 g/L at enrollment. If the phase I results demonstrate an acceptable safety profile and allow determination of the maximum tolerated dose (MTD), the phase II part will be initiated directly to evaluate the efficacy of isatuximab.",
@@ -1124,145 +1157,177 @@
        "kind": "inclusion",
        "text": "Diagnosed with primary acquired aplastic anemia according to the 2024 British Society for Haematology guideline, Guidelines for the Diagnosis and Management of Adult Aplastic Anaemia, and the Chinese Guideline for the Diagnosis and Treatment of Aplastic Anemia (2022 edition) issued by the Hematology Branch of the Chinese Medical Association.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Previously diagnosed with severe aplastic anemia (SAA) or very severe aplastic anemia (VSAA), with no response or relapse after receiving anti-thymocyte/anti-lymphocyte globulin (ATG/ALG) in combination with standard-dose cyclosporine for at least 6 months, and standard-dose thrombopoietin receptor agonist (TPO-RA) therapy for at least 4 months.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Hemoglobin \\<90 g/L or platelet count \\<30\u00d710\\^9/L",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Unsuitable for or unwilling to undergo hematopoietic stem cell transplantation, with no better available treatment options.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Age \u226518 years, regardless of gender.",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Eastern Cooperative Oncology Group (ECOG) performance status score \u22642",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Willing and able to comply with the requirements for this study and written informed consent.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Diagnosed with congenital bone marrow failure syndromes",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Bone marrow reticulin fibrosis grade \u22652",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Subjects with a paroxysmal nocturnal hemoglobinuria (PNH) clone \u226550% or active hemolysis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Subjects with clonal cytogenetic abnormalities characteristic of myelodysplastic syndromes, except +8, del(20q), and -Y",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Active bacterial, viral, or fungal infection within 2 weeks before the first dose of the investigational drug, excluding common cold and onychomycosis, or any other serious infection. Any anti-infective treatment course for infection must have been completed at least 2 weeks before the first dose. Subjects with a history of HIV infection or positive HIV antibody during screening; positive Treponema pallidum antibody during screening; active tuberculosis, defined as chest imaging or other relevant examinations within 3 months before the first dose of the investigational drug or during screening suggesting active tuberculosis infection; or active hepatitis during screening, defined as hepatitis B surface antigen (HBsAg) positivity, or hepatitis B core antibody (HBcAb) positivity with hepatitis B virus (HBV) DNA \u226530 IU/mL, or hepatitis C virus (HCV) antibody positivity with HCV RNA positivity",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Active bleeding in the gastrointestinal tract, respiratory tract, central nervous system, or other sites",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "A history of any clinically significant disease that, in the investigator's opinion, would pose a safety risk to the subject if participating in the study, or would affect the evaluation of efficacy or safety if the disease/condition worsens during the study, including but not limited to: a. cardiovascular diseases, such as a history of acute myocardial infarction or unstable angina within the past year, severe arrhythmia such as frequent multifocal premature ventricular contractions, ventricular tachycardia, or ventricular fibrillation, congestive heart failure, arterial or venous thrombosis, or New York Heart Association (NYHA) class III-IV cardiac function; b. a history of psychiatric disorders, severe cerebrovascular disease, or cognitive sequelae",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Use of agents targeting B cells or plasma cells within 3 months before the first dose of the investigational drug or anticipated use during the clinical trial",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Treatment with anti-lymphocyte globulin or anti-thymocyte globulin within 6 months before the first dose of the investigational drug",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Treatment with tacrolimus, sirolimus, cyclophosphamide, anti-CD52 monoclonal antibody, or similar therapies within 4 weeks or 5 half-lives, whichever is shorter, before the first dose of the investigational drug",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Planned participation in another clinical trial, or prior exposure to another investigational product before the first dose, with an interval of less than 4 weeks or 5 half-lives of the drug, whichever is shorter",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Receipt of a live attenuated vaccine within 4 weeks before the first dose of the investigational drug or planned receipt during the study, or receipt of a COVID-19 vaccine within 7 days before dosing",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Prior treatment targeting CD38",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Women who are pregnant or breastfeeding, or who plan to become pregnant or breastfeed during the study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Patients considered to be ineligible for the study by the investigator for reasons other than the above",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 22
+      "unknown": 21
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.143,
+     "match": {
+      "tier": "no",
+      "score": 0.2,
+      "inclusion_met": 1,
+      "inclusion_total": 5,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 4
+     }
     }
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT06725810",
     "title": "Correction of Anemia With Enarodustat in Non-dialysis Dependent Chronic Kidney Disease",
     "summary": "The CANNON trial is a prospective, open-label, randomized, multicenter study designed to investigate rational hemoglobin target value in patients with anemia of non-dialysis chronic kidney disease treated with enarodustat. Eligible patients are randomly assigned 1:1 to the high-hemoglobin target group \uff08hemoglobin of 13 g/dl\uff09and low-hemoglobin target group \uff08hemoglobin of 11 g/dl\uff09and administered with enarodustat to achieve and maintain target hemoglobin over 96 weeks. The first primary endpoint was the difference of mean change in 36-Item Short Form Health Survey at week 24. The second primary endpoint was safety endpoints included time to major adverse cardiovascular + event (MACE+; all-cause mortality, myocardial infarction, stroke, and congestive heart failure requiring hospitalization) during 96 weeks.",
@@ -1284,175 +1349,211 @@
      "n_locations": 1
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Aged 18-75 years at the time of consent to participate;",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Body weight ranged from 45 to 100 kg;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Diagnosed with CKD stages 2-5 (10 \u2264 eGFR \\< 90 mL/min/1.73m2) and were not dialysis dependent;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Diagnosed with renal anemia:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Hemoglobin level of 6 - 10 g/dL for those who have not received ESA or HIF-PHI treatment within 6 weeks at screening; 2)Hemoglobin level of 8 - 12 g/dL for those who are currently receiving ESA (ESA dosage \u2264 10,000 IU/week) or HIF-PHI (roxadustat dosage\u2264 100 mg TIW) at screening; 5. Serum ferritin \\> 100 \u03bcg/L or transferrin saturation \\> 20% at screening; 6. Voluntary participation in the trial and signing of the informed consent form.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Uncontrolled hypertension identified as systolic blood pressure \\>160mmHg or diastolic blood pressure \\>100mmHg after 4 weeks of regular and adequate drug therapy prior to screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Uncontrolled proteinuria identified as UACR \\>3000mg/g or 24-hour urine protein \\>3.5g in non-diabetic patients and UACR of \\>5000mg/g or 24-hour urine protein \\>5.5g in diabetic patients;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Anemia due to other reasons except CKD including systemic hematological disorders (such as myelodysplastic syndrome, aplastic anemia, etc.), hemolytic anemia, hemorrhagic anemia or cancer-related anemia;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of autoimmune diseases which could result in anemia such as systemic lupus erythematosus and ANCA vasculitis;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of active bleeding within 4 weeks prior to screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of serious thrombotic event such as a myocardial infarction, cerebral infarction, pulmonary embolism, unstable angina, or PCI or cardiac surgery within 6 months prior to screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe heart failure (NYHA class IV) at screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of blood transfusion within 2 months prior to screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of usage of immunosuppressants or other immune therapies within 6 months prior to screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients who are estimated to require dialysis, kidney transplantation, or major surgery within 6 months;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe liver and biliary system complications (AST or ALT \\>3 times the upper limit of normal, total bilirubin \\>2 times the upper limit of normal) at screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "exclusion",
        "text": "Receiving ESA combined with roxadustat treatment at screening;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of proliferative retinopathy or diabetic retinopathy requiring ophthalmological treatment;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe hyperparathyroidism (iPTH \u2265 500 pg/mL);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe active infections (such as active tuberculosis, fungal infections, etc.);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Patients who are bedridden or have difficulty walking, or have a history of atrial fibrillation or deep vein thrombosis of the lower limbs;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of active tumors;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Female patients who are pregnant or breastfeeding, or non-childbearing women who do not agree to effective contraception;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Patients with a history of severe drug allergies (such as anaphylactic shock), or known allergies to any of the active ingredients or excipients of enarodostat;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients who are currently participating in any other interventional clinical trial;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Other reasons determined by the investigator not suitable for participation in the study.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 26
+      "unknown": 25
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.2,
+     "match": {
+      "tier": "possible",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT05881447",
     "title": "Prevalence, Incidence and Risk Signature of Chronic Kidney Disease in Sub-Saharan Africa",
     "summary": "Chronic kidney disease (CKD) is associated with increased cardiovascular morbidity and mortality. The prevalence of CKD is increasing worldwide and is assumed to also dramatically increase in Sub-Saharan Africa (SSA). Key shortcomings of available data on CKD in SSA are as follows: (i) Available data are based on single measurements and, therefore, cannot distinguish between harmless transient deterioration in kidney function and chronic kidney damage; (ii) Accurate information regarding renal protein loss, an important and early marker of kidney disease, is lacking; (iii) Cardiovascular risk factors for CKD, such as obesity, hypertension and diabetes, are often not searched for. Likewise non-classic potential risk factors, such as endemic infectious diseases, socioeconomic status and lifestyle have not been consistently recorded; (iv) Information to interrogate linked interaction over time between risk factors and development of CKD is unavailable. With this project, situated in a region representative of semi-rural SSA, we aim to fill this knowledge gap and (i) establish guideline conform prevalence data of CKD and its major cardiovascular risk factors, as well as (ii) prospectively define the incidence of cardiovascular- and non-classic risk factors of CKD. The data from (i) and (ii) is used to develop predictive models. A prospective cohort of 1200 individuals in a primary care facility will serve as study population. The population is representing a society in transition from rural to more urban lifestyle. In the pilot study, participants will be followed for one years and undergo the clinical and biomedical testing required to capture CKD and its classic and non-classic risk factors over time.",
@@ -1478,43 +1579,58 @@
        "kind": "inclusion",
        "text": "all adult patients (\u226518 years) attending the outpatients department of the Bagamoyo district hospital (BDH) or the associated Fukayosi and Yombo dispensary",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "\\<18 years of age",
-       "status": "unknown",
-       "evidence": ""
+       "status": "not_met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "exclusion",
        "text": "not living in the BDH catchment area",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "not of African decent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "not willing to come back for follow-up visits",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
       "met": 0,
-      "not_met": 0,
-      "unknown": 5
+      "not_met": 1,
+      "unknown": 4
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT07441525",
     "title": "UCAR-T Targeting CD19/BCMA in Subjects With Autoantibody-Mediated Autoimmune Benign Hematological Diseases",
     "summary": "This is a single-arm, open-label, investigator-initiated trial (IIT) designed to evaluate the safety, tolerability, pharmacokinetics (PK), pharmacodynamics (PD), and efficacy of RD06-05 in subjects with autoantibody-mediated autoimmune hematological diseases. The enrolled population consists of patients with active autoimmune hematological diseases, including primary immune thrombocytopenic purpura (ITP), autoimmune hemolytic anemia (AIHA), and Evans syndrome.\n\nThis study sets two dose groups: 6 \u00d7 10\u2076 CAR\u207aT cells/kg and 10 \u00d7 10\u2076 CAR\u207aT cells/kg, with the initial dose being 6 \u00d7 10\u2076 CAR\u207aT cells/kg. To reduce efficacy risks, the dose may be escalated to 10 \u00d7 10\u2076 CAR\u207aT cells/kg following evaluation and recommendation by the Safety Review Committee (SRC). The SRC's recommendation on dose escalation will be based on a comprehensive assessment of all available safety, pharmacokinetic (PK), pharmacodynamic (PD), and preliminary efficacy data.",
@@ -1539,6 +1655,7 @@
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT02828592",
     "title": "Haploidentical Bone Marrow Transplant With Post-Transplant Cyclophosphamide for Patients With Severe Aplastic Anemia",
     "summary": "Severe aplastic anemia is a rare and serious form of bone marrow failure related to an immune-mediated mechanism that results in severe pancytopenia and high risk for infections and bleeding. Patients with matched sibling donors for transplantation have a 80-90% chance of survival; however, a response rate with just immunosuppression for those patients lacking suitable HLA-matched related siblings is only 60%. With immunosuppression, only 1/3 of patients are cured, 1/3 are dependent on long term immunosuppression, and the other 1/3 relapse or develop a clonal disorder. Recent studies have shown that using a haploidentical donor for transplantation has good response rates and significantly lower rates of acute and chronic GVHD.",
@@ -1563,6 +1680,7 @@
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT07287228",
     "title": "The Safety and Efficacy of Daratumumab in Patients With Refractory Aplastic Anemia",
     "summary": "This study consists of two phases, phase Ib and phase II. The primary objective of phase Ib is to evaluate the safety and tolerability of multiple doses of daratumumab in patients with refractory aplastic anemia. The primary objective of phase II is to preliminarily assess the efficacy of multiple doses of daratumumab in patients with refractory aplastic anemia. Secondary objectives include evaluation of other efficacy endpoints, safety (phase II), and pharmacodynamic characteristics of multiple doses of daratumumab in these patients. The exploratory objective is to assess biological functional changes in peripheral blood and bone marrow before and after daratumumab treatment.",
@@ -1588,6 +1706,7 @@
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT05800600",
     "title": "Iron Replacement to Reduce Anemia During Neoadjuvant Chemotherapy",
     "summary": "This is an open-label, single institution study evaluating the efficacy of intravenous iron sucrose monotherapy in patients with thoracic, breast, GU and GI malignancies undergoing neoadjuvant chemotherapy with the goal of undergoing surgical resection.",
@@ -1612,6 +1731,7 @@
    },
    {
     "condition": "Anemia",
+    "known_condition": false,
     "nct_id": "NCT03314974",
     "title": "Myeloablative Allo HSCT With Related or Unrelated Donor for Heme Disorders",
     "summary": "This is a Phase II study of allogeneic hematopoietic stem cell transplant (HCT) using a myeloablative preparative regimen (of either total body irradiation (TBI); or, fludarabine/busulfan for patients unable to receive further radiation). followed by a post-transplant graft-versus-host disease (GVHD) prophylaxis regimen of post-transplant cyclophosphamide (PTCy), tacrolimus (Tac), and mycophenolate mofetil (MMF).",
@@ -1636,6 +1756,7 @@
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT07196176",
     "title": "Electrophysiological Registry Duesseldorf",
     "summary": "This registry at University Hospital D\u00fcsseldorf collects retrospective and prospective (from 2019 onward) data on patients undergoing electrophysiological studies (EPS), catheter ablation, and electrical cardioversion. The primary goal is to evaluate safety, efficacy, and clinical outcomes of these standard procedures in routine care. Data will be used for quality assurance and to identify prognostic patient- and procedure-related factors.",
@@ -1661,31 +1782,36 @@
        "kind": "inclusion",
        "text": "Patients who undergo an electrophysiological study (EPS) or electrical cardioversion at University Hospital D\u00fcsseldorf since 2015 (retrospective cohort)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients scheduled to undergo an EPS or electrical cardioversion at University Hospital D\u00fcsseldorf from 2019 onward (prospective cohort) \u2022- Written informed consent for participation in the registry (prospective part only)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "\\< 18 years",
        "status": "not_met",
-       "evidence": "Follow-up answers:\n- YES: Do you feel slightly dizzy or lightheaded\n- YES: Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long\n- YES: Do you have very abundant or very long menstruation periods\n- YES: Do you have a poor diet\n- YES: Have you ever had a diagnosis of anemia\n- NO: Are you experiencing shortness of breath or difficulty breathing in a significant way\n- NO: Have you recently had stools that were black (like coal)\n- NO: Have you noticed light red blood or blood clots in your stool\n- NO: Are you taking any new oral anticoagulants ((NOACs)\n- NO: Do you think you are pregnant or are you currently pregnant\n- NO: Is your BMI less than 18.5, or are you underweight\n- NO: Do you have pain somewhere, related to your reason for consulting"
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "exclusion",
        "text": "Lack of written informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Pregnancy",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       }
      ],
      "counts": {
@@ -1693,11 +1819,21 @@
       "not_met": 1,
       "unknown": 4
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT06993038",
     "title": "Adenosine vs Diltiazem for Treatment of SVT in the ED",
     "summary": "This is a small, pilot study with a primary goal of assessing patient perceptions of two medication treatments for supraventricular tachycardia in adult patients treated in the Emergency Department.",
@@ -1719,79 +1855,99 @@
      "n_locations": 1
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Adult patients (18 years and older)",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Diagnosis of acute, stable SVT in the emergency department",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Receipt of IV AV-nodal blocking agents prior to study enrollment (includes adenosine, non-dihydropyridine calcium channel blockers, beta-antagonists in pre-hospital and/or hospital setting).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Reported or confirmed personal history of Wolff-Parkinson-White (WPW) syndrome",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of heart failure with reduce ejection fraction (HFrEF) (LVEF\\</= 40%)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe bronchoconstrictive lung disease",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Prior hypersensitivity to study medication",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Previously enrolled in pilot study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant",
        "status": "not_met",
-       "evidence": "Follow-up answers:\n- YES: Do you feel slightly dizzy or lightheaded\n- YES: Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long\n- YES: Do you have very abundant or very long menstruation periods\n- YES: Do you have a poor diet\n- YES: Have you ever had a diagnosis of anemia\n- NO: Are you experiencing shortness of breath or difficulty breathing in a significant way\n- NO: Have you recently had stools that were black (like coal)\n- NO: Have you noticed light red blood or blood clots in your stool\n- NO: Are you taking any new oral anticoagulants ((NOACs)\n- NO: Do you think you are pregnant or are you currently pregnant\n- NO: Is your BMI less than 18.5, or are you underweight\n- NO: Do you have pain somewhere, related to your reason for consulting"
+       "evidence": "Follow-up answers:\n- YES: Do you feel slightly dizzy or lightheaded\n- YES: Do you feel so tired that you are unable to do your usual activities or are you stuck in your bed all day long\n- YES: Do you have very abundant or very long menstruation periods\n- YES: Do you have a poor diet\n- YES: Have you ever had a diagnosis of anemia\n- NO: Are you experiencing shortness of breath or difficulty breathing in a significant way\n- NO: Have you recently had stools that were black (like coal)\n- NO: Have you noticed light red blood or blood clots in your stool\n- NO: Are you taking any new oral anticoagulants ((NOACs)\n- NO: Do you think you are pregnant or are you currently pregnant\n- NO: Is your BMI less than 18.5, or are you underweight\n- NO: Do you have pain somewhere, related to your reason for consulting",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Incarcerated",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 1,
-      "unknown": 9
+      "unknown": 8
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.5,
+     "match": {
+      "tier": "possible",
+      "score": 0.5,
+      "inclusion_met": 1,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 0
+     }
     }
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT05521451",
     "title": "Clinical Cohort Study - TRUST",
     "summary": "The \"Long-term Outcome and Predictors for Recurrence after Medical and Interventional Treatment of Arrhythmias at the University Heart Center Hamburg\" (TRUST) study is an investor-initiated, single-center, prospective clinical cohort study including patients treated with cardiac arrhythmias or at high risk for cardiac arrhythmias. The design enables prospective, low-threshold, near complete inclusion of patients with arrhythmias treated at the UHZ. Collection of routine follow-up data, detailed procedural information and systematic biobanking will enable precise and robust phenotyping.",
@@ -1817,49 +1973,65 @@
        "kind": "inclusion",
        "text": "Cardiac arrhythmia, including congenital cardiac arrhythmia diagnosed at baseline or high risk for cardiac arrhythmia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Age \u2265 18 years",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Written informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Ability to provide written informed consent in accordance with Good Clinical Practice and local legislation",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Insufficient knowledge of the German language to understand study documents and interview without translation",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Physical or psychological incapability to cooperate in the investigation",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 6
+      "unknown": 5
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.25,
+     "match": {
+      "tier": "no",
+      "score": 0.5,
+      "inclusion_met": 1,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 3
+     }
     }
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT06717685",
     "title": "Efficacy of Adenosine as Compared to Verapamil in Paroxysmal Supraventricular Tachycardia (pSVT) Patients",
     "summary": "Supraventricular tachycardia (SVT) is a term widely used to describe tachycardial dysrhythmias, paroxysmal SVT (PSVT) is a narrow term including only AV nodal re-entrant tachycardia (AVNRT) and atrioventricular re-entrant tachycardia (AVRT), both of which can cause discomfort and, in some cases, life-threatening symptoms.\n\nUsually Carotid sinus massage is done to lower the pulse rate and after the standard time specific verapamil dose is administered. In this study after carotid sinus massage Conventional Valsalva or modified Valsalva maneuver will be randomly applied. In case, the normal sinus rhythm (NSR) is not achieved then verapamil of or adenosine dose will be administered to the patients after after taking the consent.",
@@ -1887,67 +2059,78 @@
        "kind": "inclusion",
        "text": "Stable SVT (not requiring cardioversion, fully conscious, maintaining systolic blood pressure of \\>90mmHg)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Alert enough and able to give consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Able to lie flat and non-painful legs during passive leg raising",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Unstable SVT (Semiconscious, drowsy, breathless, systolic BP \\<90mmHg)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Not able to give consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Orthopnea causing inability to lie flat",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Atrial fibrillation/atrial flutter",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Recent MI (within last 7 days)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Ongoing ischemia as indicated by chest pain or ST segment depression/elevation in ECG",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Aortic stenosis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "All trimesters of pregnancy",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       }
      ],
      "counts": {
@@ -1955,11 +2138,21 @@
       "not_met": 0,
       "unknown": 11
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT07859020",
     "title": "AI-Based Differential Diagnosis and Localization of Tachycardia Using ECG: Multicenter Registry (EP-AI ASSIST)",
     "summary": "This multicenter retrospective study aims to develop, validate, and clinically apply an artificial intelligence (AI)-powered electrocardiography (ECG) algorithm for the diagnosis and prognostic prediction of cardiovascular diseases, including coronary artery disease and heart failure. By utilizing encrypted raw 12-lead ECG text data and deep neural network models, the study evaluates the effectiveness of AI-enhanced ECG in detecting cardiac abnormalities and predicting clinical outcomes.",
@@ -1982,6 +2175,7 @@
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT07086560",
     "title": "PERceptions of Diltiazem Versus ADEnosine for Treatment of Supraventricular Tachycardia in the Emergency Department",
     "summary": "Supraventricular tachycardia (SVT) is a dysrhythmia characterized rapid heart rate, typically with rapid onset. SVT accounts for over 50,000 emergency department visits per year. Of patients with regular, narrow-complex SVT, the mainstay of therapy includes adenosine and diltiazem. Adenosine is recommend by American and European guidelines as first-line therapy, however adenosine carries unique side effects that are potentially distressing to patients, including: \"feeling of impending death or doom\", flushing, anxiety, shortness of breath, and chest discomfort. Diltiazem does not carry this side effect profile, but has typically been reserved as second-line treatment due to side effects of low blood pressure associated with this class of medications. Diltiazem and adenosine have not been well studied head-to-head to compare safety and efficacy of their treatment for SVT. The purpose of this study is to evaluate safety and efficacy of adenosine and diltiazem for SVT in the ED (as completed through chart review of specific patient-level outcomes) and capture patient and clinician perspectives of medication satisfaction (through administration of questionnaires).",
@@ -2004,6 +2198,7 @@
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT05296954",
     "title": "Localization of Anatomical Structures Involved in Nodal Tachycardias by High Density Mapping.",
     "summary": "The aim of the present work is to analyze the capacity of high resolution mapping systems to determine the precise location of the AV node and peri-nodal slow-conducting pathways, using standard recording parameters, but also off-line additional filter changes and additional techniques (conduction velocities, isochrones and dV/dt). The investigative team plan a prospective monocentric study.\n\nDetailed high resolution mapping of the Koch triangle and neighboring areas will be collected through the RHYTHMIA HDx 3D electro-anatomical mapping system and the multipolar ORION catheter. This sample will consist of 2 groups of patients: the first will include patients referred for AVNRT ablation and the second will include control patients (without AVNRT), referred for another indication requiring similar mapping system. If visualized, position of the slow pathway and AV node will be compared with the ablation areas, which will be set conventionally under fluoroscopy.",
@@ -2028,6 +2223,7 @@
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT07018648",
     "title": "Clinical Safety and Efficacy Testing of a Medical Device Kardi Ai, an ECG Telemetry Monitoring System",
     "summary": "The goal of this clinical trial is to evaluate the safety and efficacy of medical device Kardi Ai, an ECG telemetry monitoring device in adult population.\n\nThe main questions it aims to answer are:\n\n* What is the sensitivity and specificity of Kardi Ai device for all monitored heart rythm disorders (combined)\n* What is the sensitivity and specificity of Kardi Ai device for each of the monitored heart rythm disorders\n* What is the quality of the ECG recordings\n\nParticipants will receive Kardi Ai medical device. They will use it to collect ECG recordings from at least 5 different days and in total collect records of at least 10 hours duration.",
@@ -2053,6 +2249,7 @@
    },
    {
     "condition": "PSVT",
+    "known_condition": false,
     "nct_id": "NCT07617077",
     "title": "NASVAL-SVT: Nasal Swab Versus Modified Valsalva for Supraventricular Tachycardia",
     "summary": "Supraventricular tachycardia (SVT) is a common heart rhythm disorder seen in emergency departments, causing a rapid heartbeat (typically 150-250 beats per minute). The current best non-drug treatment, the modified Valsalva maneuver (mVM), successfully restores normal rhythm in about 43% of cases. When these maneuvers fail, intravenous adenosine is used, which, while effective, can cause brief but distressing side effects such as chest tightness, shortness of breath, and intense anxiety.\n\nDuring the COVID-19 pandemic, some patients briefly fainted during nasal swab collection. This happens because inserting a swab into the back of the nasal cavity (nasopharynx) stimulates the trigeminal nerve, which then activates the vagus nerve and slows the heart - a phenomenon called the trigeminocardiac (or nasocardiac) reflex. One published case report described a patient whose SVT was terminated within 10 seconds using a nasal swab.\n\nThis study compares the nasal swab technique with the modified Valsalva maneuver in patients presenting to the emergency department with SVT. Patients are randomly assigned to one of two groups. The primary outcome is whether a normal heart rhythm is restored within 1 minute of the procedure. Patient comfort and satisfaction are also measured.\n\nThe study is conducted in two phases. The first (pilot) phase (30 patients per group) will assess whether the study can be successfully conducted and collect data to finalize the required sample size. The second (main) phase will use the pilot phase's actual data to determine the final number of participants needed.",
@@ -2077,6 +2274,7 @@
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT06249347",
     "title": "Left Roof Linear, Mitral Isthmus Linear and Left Anterior Septal Linear Ablation for Non-paroxysmal AF: PROMISED Trial.",
     "summary": "The purpose of this prospective randomized study is to assess whether a new treatment strategy consisting of circumferential Pulmonary vein isolation (PVI), left ROof linear (RL), Mitral Isthmus linear (MIL), and left anterior SEptal linear (ASL) ablation and left atrial appendage (LAA) Device occlusion (PROMISED procedure) is superior to the PVI combined LAA closure in enhancing the long-term success rate of catheter ablation in non-paroxysmal atrial fibrillation (AF) patients.",
@@ -2103,98 +2301,122 @@
       {
        "kind": "inclusion",
        "text": "Age \\> 18 years;",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Persistent AF (AF duration \\> 7 days);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "CHA2DS2-VASc score \u22652;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Presence of at least one of the following conditions:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Unsuitable for long-term standardized anticoagulation therapy;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Stroke or embolism still occurred based on long-term standardized anticoagulation therapy;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "HAS-BLED score \u22653;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Unwillingness for long-term anticoagulation therapy;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Previous atrial fibrillation ablation",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Transthoracic echocardiography suggests that the anteroposterior diameter of the left atrium is greater than 60 mm;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "persistent AF that lasts \\>10 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Scheduled cardiac surgical intervention.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Documented left atrial thrombus/ left atrial appendage thrombus or another abnormality that precludes catheter/LAAC introduction",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Life expectancy less than 1 year",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 14
+      "unknown": 13
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.125,
+     "match": {
+      "tier": "no",
+      "score": 0.143,
+      "inclusion_met": 1,
+      "inclusion_total": 7,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT07360899",
     "title": "Atrial Fibrillation TRIal of Left Atrial Appendage Closure Using Seralene Hemostatic Suture",
     "summary": "Atrial fibrillation is a common heart rhythm disorder that increases the risk of stroke. In patients with atrial fibrillation, blood clots most often form in a small structure of the heart called the left atrial appendage. If a blood clot travels from the heart to the brain, it can cause a stroke.\n\nBlood-thinning medications are commonly prescribed to reduce the risk of stroke in patients with atrial fibrillation. However, some patients cannot take these medications long-term because of bleeding risk, side effects, or other medical reasons.\n\nClosing the left atrial appendage is an alternative approach to reduce the risk of stroke by preventing blood from collecting in this area. When patients undergo cardiac surgery for another indication, closure of the left atrial appendage can be performed during the same operation.\n\nThis study is designed to evaluate the safety and effectiveness of surgical closure of the left atrial appendage using a device called AtriLASH during cardiac surgery. AtriLASH is a surgical suture-based device intended to close the left atrial appendage.\n\nThe study will assess whether the left atrial appendage can be safely and effectively closed using this method in patients with atrial fibrillation undergoing cardiac surgery. The information obtained from this study may help determine whether this approach can reduce the risk of stroke and potentially decrease the need for long-term use of blood-thinning medications in selected patients.",
@@ -2222,55 +2444,64 @@
        "kind": "inclusion",
        "text": "Age 18 years or older",
        "status": "met",
-       "evidence": "38-year-old"
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Documented atrial fibrillation (any type)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "CHA\u2082DS\u2082-VASc score of 2 or greater, or equivalent stroke risk",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Scheduled to undergo cardiac surgery (including coronary artery bypass grafting, valve surgery, or other structural cardiac surgery)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Ability to understand the study and provide written informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Contraindication to left atrial appendage closure (e.g., presence of left atrial appendage thrombus or unsuitable anatomy)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Life expectancy less than 3 months, based on clinical judgment",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Current participation in another clinical study that could interfere with the outcomes of this study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Active or suspected infective endocarditis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -2278,11 +2509,21 @@
       "not_met": 0,
       "unknown": 8
      },
-     "met_fraction": 0.2
+     "met_fraction": 0.2,
+     "match": {
+      "tier": "no",
+      "score": 0.25,
+      "inclusion_met": 1,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT07217392",
     "title": "Left Bundle Branch Area Pacing (LBBAP) PMCF Study",
     "summary": "The objective of this study is to evaluate the safety and effectiveness of LBBA pacing/sensing in patients implanted with the Tendril STS 2088TC or UltiPace LPA1231 lead through 6 months post-implant.",
@@ -2314,103 +2555,120 @@
        "kind": "inclusion",
        "text": "Meets current clinical practice guidelines for implantation of Tendril STS 2088TC or UltiPace LPA1231 lead in the Left Bundle Branch Area",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Are \u2265 18 years of age or age of legal consent, whichever age is greater.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Subject is willing to comply with clinical investigation procedures and agrees to return to clinic for all required follow-up visits, tests, and exams.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Subject has been informed of the nature of the clinical investigation, agrees to its provisions and has provided a signed written informed consent, approved by the IRB/EC.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Patient meets a standard contraindication for lead implant including:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "the presence of tricuspid atresia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "patients with mechanical tricuspid valves",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "patients who are expected to be hypersensitive to a single dose of one milligram of dexamethasone sodium phosphate",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient is currently implanted with a pacemaker, ICD, or CRT-D/P device",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient has had a previous unsuccessful attempt to place a lead in the LBB area",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient has planned cardiac surgical procedures or interventional measures within 3 months after implant",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient is expected to receive a heart transplant within 6 months",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient life expectancy less than 6 months",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient has the presence of another life-threatening, underlying illness separate from their cardiac disorder",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patient is enrolled or planning to enroll in another clinical trial that might confound the results of the present study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant or nursing subjects and those who plan pregnancy during the clinical investigation follow-up period.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Presence of other anatomic or comorbid conditions, or other medical, social, or psychological conditions that, in the investigator's opinion, could limit the subject's ability to participate in the clinical investigation or to comply with follow-up requirements of the clinical investigation.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
@@ -2418,11 +2676,21 @@
       "not_met": 0,
       "unknown": 17
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 4
+     }
     }
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT05852704",
     "title": "SGLT2 Inhibitor TrEatment iN Patients Awaiting cOronary arTery bYpass Surgery to Reduce Post-opErative AF",
     "summary": "The goal of this randomized, double-blinded, controlled clinical trial is to investigate if treatment with an sodium-glucose cotransporter-2 inhibitor (SGLT2) during the unique time window before coronary artery bypass surgery (CABG), can reduce the incidence of post-operative atrial fibrillation and/or acute kidney injury in patients with chronic coronary syndrome. The main questions it aims to answer are:\n\n* Does treatment with an SGLT2 inhibitor during the waiting time and stable post-operative period, in patients with chronic coronary syndrome scheduled for CABG, reduce the risk of new onset atrial fibrillation compared to placebo?\n* Does treatment with an SGLT2 inhibitor during the waiting time and stable post-operative period, in patients with chronic coronary syndrome scheduled for CABG, reduce the risk of acute kidney injury before hospital discharge compared to placebo?\n\nParticipants will be administered dapagliflozin 10 mg once daily or placebo for a minimum of seven days while awaiting scheduled CABG and up until discharge, with a short interruption for surgery. The active arm will be compared to the placebo arm to see if dapagliflozin can reduce the incidence of post-operative atrial fibrillation and/or acute kidney injury.",
@@ -2448,175 +2716,211 @@
      "n_locations": 8
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Written informed consent.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Patients aged 18 years or older.",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "38-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Chronic coronary syndrome scheduled for elective isolated CABG surgery with extra corporeal circulation, or elective CABG surgery with extra corporeal circulation combined with aortic valve replacement, mitral valve surgery, and / or aortic root surgery.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Treatment with an SGLT2 inhibitor within 8 weeks prior to enrolment or planned treatment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Intolerance, hypersensitivity, or other contraindications of dapagliflozin.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Type 1 diabetes mellitus.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Symptomatic hypotension or systolic blood pressure \\<95 mmHg at two out of three measurements at enrolment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Current acute decompensated heart failure or hospitalization due to decompensated heart failure \\<4 weeks prior to enrolment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Heart failure due to restrictive cardiomyopathy, active myocarditis, constrictive pericarditis, or hypertrophic cardiomyopathy.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Implantation or intent to implant a cardiac resynchronization device within 12 weeks prior to enrolment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Stroke or transient ischemic attack within 12 weeks prior to enrolment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Symptomatic bradycardia or second or third-degree atrioventricular block without pacemaker treatment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Any condition such as, but not limited to, malignancy, with a life expectancy of \\<2 years based on the investigator's clinical judgement.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Hepatic impairment (aspartate transaminase or alanine transaminase \\>3 \u00d7 the upper limit of normal, or total bilirubin \\>2 \u00d7 upper limit of normal at the time of enrolment).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe (estimated glomerular filtration rate \\< 25 mL/min/1.73 m2), unstable, or rapidly progressing renal disease at the time of enrolment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "CABG surgery planned within one week.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Emergency surgery with hemodynamic instability.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Previous history of AF.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Women of childbearing potential (i.e., those who are fertile, following menarche and until becoming post-menopausal, unless permanently sterile\\*)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Who are not willing to use a highly effective method of contraception\\*\\* judged by the investigator, from the time of signing the informed consent throughout the trial and 4 weeks thereafter, OR",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Who have a positive pregnancy test at enrolment or randomization, OR",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Who are breast-feeding.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Participation or recent participation in a clinical trial with an investigational medicinal product within 30 days before randomization.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Previous randomization in the STENOTYPE trial.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Previous (within 30 days) or concomitant participation in another clinical trial with an investigational product. Registries and observational studies are allowed.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Mental inability, reluctance, or language difficulties of the subject, in the opinion of the investigator, that result in difficulty in understanding the meaning of participation in the trial.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 26
+      "unknown": 25
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.333,
+     "match": {
+      "tier": "possible",
+      "score": 0.5,
+      "inclusion_met": 1,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 4
+     }
     }
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT07759700",
     "title": "Bundle Branch Pacing to Preserve Ejection Fraction in Atrial Fibrillation Trial",
     "summary": "The goal of this clinical trial is to learn whether left bundle branch area pacing, a technique designed to activate the heart's natural electrical conduction system, is better than conventional right ventricular pacing in adults with permanent atrial fibrillation, preserved heart pumping function, and a need for a pacemaker.\n\nThe main questions it aims to answer are:\n\nDoes left bundle branch area pacing reduce the risk of death, unplanned hospitalization for heart failure, or the need to replace the initial pacing system with biventricular pacing over 2 years? Does it better preserve heart function and quality of life, without increasing pacemaker-related complications?\n\nResearchers will compare left bundle branch area pacing with conventional right ventricular pacing. A total of 642 participants will be randomly assigned to receive one of these two pacing strategies.\n\nParticipants will:\n\nHave a single-chamber pacemaker implanted using either left bundle branch area pacing or conventional right ventricular pacing Undergo electrocardiograms, echocardiograms, and pacemaker checks during 2 years of follow-up Attend follow-up visits approximately 2, 12, and 24 months after implantation Be contacted by telephone approximately 6 and 18 months after implantation Complete questionnaires about their health and quality of life at the beginning and end of the study",
@@ -2641,6 +2945,7 @@
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT07095959",
     "title": "Marshall Vein Ethanol Infusion in Addition to Pulsed Electric Field Ablation Versus Pulsed Electric Field Ablation Alone for Paroxysmal Atrial Fibrillation",
     "summary": "The Marvel-PAF trial is an investigator initiated, multi-center, open-label, randomized trial, which aims to compare the effectiveness of vein of Marshall in addition to pulmonary vein isolation using pulsed field ablation in the treatment of paroxysmal atrial fibrillation. The primary endpoint is any atrial arrhythmias lasting \u226530s without AAD during 12 months after procedure excluding the 2-months blanking period.",
@@ -2665,6 +2970,7 @@
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT06164808",
     "title": "Cardiac Arrhythmia Telemetry; Conventional vs HeartWatch",
     "summary": "Heart rhythm disorders are common and significantly impact the lives of those affected and their families. The main problems can be categorized as: a) atrial fibrillation or AF and atrial flutter, b) supra-ventricular tachycardia or SVT, c) excessively slow heart beats (i.e., bradycardia or pauses) and d) ventricular arrhythmias. These problems can be difficult to detect with currently available monitoring options as they are all worn for shorter terms or are an invasive implantable option. The HeartWatch is a longer term monitoring system that is worn on the upper arm, allows users to create a tag and pairs with an app on a smartphone allowing for correlation of symptoms.",
@@ -2689,6 +2995,7 @@
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT05976685",
     "title": "Early Closure of Left Atrial Appendage for Patients With Atrial Fibrillation and Ischemic Stroke Despite Anticoagulation Therapy",
     "summary": "Atrial fibrillation (AF) is one of the most common cardiac arrhythmias and cardioembolic stroke due to AF is its major complication. Direct oral anticoagulants (DOAC) reduce the risk of cardioembolism in patients with AF. Despite DOAC therapy, there is a significant residual stroke risk of 1-2%/year. Recent data from the Swiss Stroke Registry found 38% of patients with AF and ischemic stroke were on prior anticoagulant therapy (approximately 400 patients per year in Switzerland). The investigators found in a prior observational study, that patients with AF who have ischemic stroke despite anticoagulation are at increased risk of having another ischemic stroke (HR 1.6; 95% confidence interval, CI 1.1-2.1). Combining observational data from 11 international stroke centres, the investigators found that the majority of ischemic strokes despite anticoagulation in patients with AF is \"breakthrough\" cardioembolism (76% of patients) and only a minority of 24% is related to other causes unrelated to AF. Optimal secondary prevention strategy is unknown. The investigators have conducted two independent observational studies including together \\>4000 patients but did not identify any strategy (e.g. switch to different DOAC, additional antiplatelet therapy) that seems superior. A recent randomized controlled trial on surgical occlusion of the left atrial appendage (LAAO) found that LAAO may provide additional protection from ischaemic stroke in addition to oral anticoagulation. Triggered by this finding, the investigators performed a matched retrospective observational study and found that patients with AF and stroke despite anticoagulation who received a combined mechanical-pharmacological therapy (DOAC therapy + LAAO) had lower rates of adverse outcomes compared to those with DOAC therapy alone. Therefore, the investigators hypothesize that in patients with AF and ischemic stroke despite anticoagulant therapy, LAAO in addition to anticoagulation with a DOAC is superior to DOAC therapy alone. The investigators propose an international, multi-center randomized controlled two-arm trial to assess the effect of LAAO in patients with AF suffering from strokes despite anticoagulation therapy and without competing stroke etiology. The investigators will use the PROBE design with blinded endpoint assessment. The investigators will enrol patients with non-valvular AF and a recent ischemic stroke despite anticoagulation therapy at stroke onset. Patients will be randomized 1:1 to receive LAAO + DOAC therapy (experimental arm) or DOAC therapy alone (standard treatment arm). The primary endpoint is the first occurrence of a composite outcome of recurrent ischemic stroke, systemic embolism and cardiovascular death during follow-up. Secondary outcomes include individual components of the primary composite outcome, safety outcomes (i.e. symptomatic intracranial haemorrhage, major extracranial bleeding, serious device- or procedure-related complication), functional outcome (modified Rankin Scale) and patient-oriented outcomes. The minimum follow-up is 6 months and all patients will receive follow-ups every 6 months until end of study, the maximal follow-up will be 48 months. Based on prior observational data from the investigators' group and others (5 observational studies, \\>5000 patients), the investigators estimate the proportion of patients with the primary outcome in the standard treatment arm to be 18% in the first year and 9% in the second year (=cumulative 27% after 2 years). A relative risk reduction of 40% at 2 years would be clinically relevant. Based on these assumptions and a log-rank test, the investigators would need 98 events for a power of 80% at an alpha-level of 5%. Assuming a recruitment rate of 52, 118, 156 and 156 patients in years 1 to 4, an additional 6 months of follow-up (mean follow-up time of 2.1 years) and a uniform drop-out rate of 7.5% per year, 482 patients would need to be enrolled. How to treat patients with an ischemic stroke despite anticoagulation is a major yet unresolved clinical dilemma. This trial has the potential to answer the question whether LAAO plus DOAC therapy is superior to current standard of care for patients with AF who have ischemic stroke despite anticoagulation.",
@@ -2717,6 +3024,7 @@
    },
    {
     "condition": "Atrial fibrillation",
+    "known_condition": false,
     "nct_id": "NCT07726901",
     "title": "Empirical Anatomy-Based Ablation vs Emphasize Map-Guided Substrate Ablation in Persistent Atrial Fibrillation : (COMPASS-AF)",
     "summary": "This study is aimed to compare the clinical efficacy of two different catheter ablation strategies in patients with persistent atrial fibrillation.\n\nParticipants will be randomized 1:1 into either the Anatomy-based group or the Emphasize map-guided group\n\n* Anatomy-based group : Pulmonary vein isolation (PVI) using pulsed-field ablation (PFA) with a single-shot multielectrode catheter.\n* Emphasize map-guided group : PVI using radiofrequency (RF) ablation followed by additional EnSite X-guided pathologic substrate modification.\n\nParticipants will be followed for 1 year to compare the incidence of any atrial tachyarrhythmia and other clinical parameters between the two groups.",
@@ -2746,6 +3054,6 @@
    "input_tokens": 0,
    "output_tokens": 0
   },
-  "seconds": 0.2
+  "seconds": 0.3
  }
 }

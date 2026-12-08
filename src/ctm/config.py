@@ -26,4 +26,8 @@ CTGOV_PAGE_SIZE = int(os.getenv("CTM_CTGOV_PAGE_SIZE", "40"))
 TRIAL_CONDITIONS = int(os.getenv("CTM_TRIAL_CONDITIONS", "3"))  # top-N possible conditions to search
 TRIALS_CHECKED_PER_CONDITION = int(os.getenv("CTM_TRIALS_CHECKED", "4"))  # criterion-checked per condition
 
+# A trial is suggested ("likely match") only when nothing rules the patient out and at least this share of
+# its inclusion criteria is confirmed met. Unconfirmed criteria are left for the study team.
+MATCH_THRESHOLD = float(os.getenv("CTM_MATCH_THRESHOLD", "0.8"))
+
 MAX_LIVE_RUNS_PER_SESSION = int(os.getenv("MAX_LIVE_RUNS_PER_SESSION", "3"))

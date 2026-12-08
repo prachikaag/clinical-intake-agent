@@ -70,7 +70,12 @@
     "E_89": true,
     "E_129": true,
     "E_79": false
-   }
+   },
+   "known_conditions": [],
+   "ethnicity": [],
+   "history": [],
+   "denied": [],
+   "medications": []
   },
   "questions": [
    {
@@ -878,7 +883,7 @@
     "help": ""
    }
   ],
-  "seconds": 10.0
+  "seconds": 0.0
  },
  "answers": {
   "E_66": true,
@@ -994,6 +999,7 @@
   "trials": [
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT06145841",
     "title": "Metagenomic Next-Generation Sequencing Guides Anti-Infection Strategies",
     "summary": "This study aims to observe the effectiveness of clinical application in guiding anti-infection treatments in AIDS patients with severe pneumonia and/or sepsis using Metagenomic Next-Generation Sequencing-based technology in the real world",
@@ -1019,85 +1025,107 @@
        "kind": "inclusion",
        "text": "Confirmed HIV infection;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Progression to AIDS stage: CD4+ count \\<200 cells/ul and/or occurrence of AIDS opportunistic infections;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Age between 18 and 65 years;",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "34-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Meeting the diagnosis of severe pneumonia or septic shock:",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "The criteria for severe pneumonia diagnosis refer to the 2021 ATS (American Thoracic Society) and IDSA (Infectious Diseases Society of America) guidelines for the treatment of community-acquired pneumonia;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "The criteria for septic shock refer to the Chinese Society of Critical Care Medicine's \"Chinese Guidelines for the Emergency Treatment of Sepsis/Septic Shock (2018).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Coexisting central nervous system lesions, severe liver disease, or cirrhosis;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Concurrent AIDS-related or unrelated tumors;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Women who are pregnant or breastfeeding;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "sex"
       },
       {
        "kind": "exclusion",
        "text": "Severe underlying diseases of the heart, lungs, liver, kidneys, etc.;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Alcohol abuse or drug use;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "The researcher believes that the overall condition of the subject affects the evaluation and completion of the trial.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 12
+      "unknown": 11
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.167,
+     "match": {
+      "tier": "no",
+      "score": 0.167,
+      "inclusion_met": 1,
+      "inclusion_total": 6,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 0
+     }
     }
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT07895290",
     "title": "A Multicenter Randomized Trial of CT-Based AI Decision Support for Early Pneumonia Care",
     "summary": "Adults hospitalized with pneumonia who need new or increased oxygen support or have defined immunocompromise will be assigned to usual care with or without access to a CT-based AI report. The report summarizes likely pathogen classes, lung involvement, and short-term deterioration risk. Clinicians review the report alongside images and clinical evidence and retain responsibility for testing and treatment. The trial asks whether AI-assisted care reduces death or new invasive respiratory or circulatory support within 28 days. Patients are followed after discharge through day 90.",
@@ -1125,67 +1153,78 @@
        "kind": "inclusion",
        "text": "Hospitalized with suspected or confirmed pneumonia and new or progressive infection-compatible chest CT abnormalities.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "At increased clinical risk: new or increased oxygen requirement above the stable pre-illness baseline attributable to the current pneumonia, OR protocol-defined immunocompromise.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "A clinically indicated CT meeting the frozen input-quality criteria is available. Randomize within 24 hours after that CT and within 48 hours of documented recognition of the current pneumonia episode.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "No primary qualifying organ support earlier in the current episode, at baseline, or already clinically indicated before allocation.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Written informed consent from the participant or an authorized representative before randomization.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "No interpretable CT suitable for the locked model; a noninfectious diagnosis fully explains the findings without suspected concomitant pneumonia.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Qualifying invasive respiratory or circulatory support in the current episode, including support already clinically indicated even if not yet delivered.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Previous randomization in this trial; a concurrent interventional study that conflicts with the AI care strategy.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Known pregnancy, outside the initial intended-use population; breastfeeding alone is not an exclusion.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Exclusive comfort-focused care or a pre-existing ceiling of care that rules out both invasive ventilation and vasopressor support.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Consent cannot be obtained under the approved arrangements.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
@@ -1193,11 +1232,21 @@
       "not_met": 0,
       "unknown": 11
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 2
+     }
     }
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT07894835",
     "title": "The Effects of Wintergreen Essential Oil Inhalation on Alleviating Dyspnea Among Patients With Pneumonia",
     "summary": "Pneumonia is a major public health concern globally and domestically. Dyspnea experienced by hospitalized pneumonia patients often induces anxiety and psychological distress. Wintergreen essential oil, primarily composed of methyl salicylate, is commonly used for comfort care and respiratory relief. This study aims to evaluate the effects of wintergreen essential oil inhalation on dyspnea, physiological parameters, laboratory data, pulmonary function, and subjective comfort in hospitalized pneumonia patients.",
@@ -1219,97 +1268,120 @@
      "n_locations": 1
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Primary diagnosis of pneumonia with dyspnea symptoms.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Admitted with ICD-10 diagnosis codes: Influenza and viral pneumonia (J10-J12), Bacterial pneumonia (J13-J15), Other infectious agents (J16-J17), or Unspecified organism pneumonia (J18.9).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Aged 18 to 90 years.",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "34-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Clear consciousness (Glasgow Coma Scale: 15) with normal mental and behavioral capacity.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Able to communicate verbally or non-verbally and comprehend Mandarin or Taiwanese.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Dementia (including Alzheimer's disease, Parkinson's disease, etc.).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Acute psychiatric symptoms precluding communication.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Known allergy or hypersensitivity to salicylates, aspirin, or nonsteroidal anti-inflammatory drugs (NSAIDs).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Anosmia or severe nasal diseases.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant or lactating women.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Currently receiving non-invasive positive pressure ventilation (NIPPV, BiPAP), high-flow nasal cannula (HFNC), or oxygen masks (such as Simple mask, Non-rebreathing mask).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of asthma.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "History of very severe chronic obstructive pulmonary disease (COPD): GOLD stage 4 (FEV1 \\< 30% predicted).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 13
+      "unknown": 12
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.2,
+     "match": {
+      "tier": "possible",
+      "score": 0.2,
+      "inclusion_met": 1,
+      "inclusion_total": 5,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 0
+     }
     }
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT07311343",
     "title": "Oral Hygiene and Prophylactic Antibiotics to Prevent Intracerebral Hemorrhage Associated Pneumonia",
     "summary": "Project Name:\n\nRandomized Controlled Clinical Study on oral hygiene and prophylactic antibiotics to prevent Intracerebral Hemorrhage associated pneumonia\n\nResearch Objectives:\n\nTo evaluate the effectiveness, safety and health economics value of enhanced oral hygiene combined with antibiotics in preventing post-cerebral hemorrhage pneumonia.\n\n1. To clarify the effectiveness of enhanced oral hygiene combined with antibiotics in preventing post-cerebral hemorrhage pneumonia.\n2. To clarify the safety of enhanced oral hygiene combined with antibiotics in preventing post-cerebral hemorrhage pneumonia.\n3. To clarify the health economics value of low-intensity enhanced oral hygiene combined with antibiotics in preventing post-cerebral hemorrhage pneumonia.\n\nResearch Design:\n\nResearch Type: Multicenter, Randomized, Controlled, Open Label, Blinded Endpoint Research Design Research Hypothesis: Intensive oral hygiene combined with antibiotic treatment is beneficial in reducing the incidence of pulmonary infections related to cerebral hemorrhage.",
@@ -1336,134 +1408,164 @@
       {
        "kind": "inclusion",
        "text": "Age 18-80 years old;",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "34-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Spontaneous intracerebral hemorrhage;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Supratentorial intracerebral hemorrhage (ICH);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Hematoma volume \\< 30 ml (calculated by ABC/2 method);",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Glasgow Coma Scale score \u2265 9 at randomization;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Time from onset to randomization \u2264 72 hours;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Spontaneous intracerebral hemorrhage-associated pneumonia score (ICH-APS) \u2265 8;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "inclusion",
        "text": "Informed consent from the patient and/or their family.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Secondary intracerebral hemorrhage, such as that resulting from cerebral aneurysms, cerebral arteriovenous malformations, brain tumors, cerebral venous system thrombosis, antithrombotic therapy (antiplatelet, anticoagulant therapy, etc.), hemorrhagic transformation after cerebral infarction, hematological diseases, etc.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "The patient's clinical symptoms and signs suggest signs of brain herniation, such as progressive decline in consciousness level, weakened or absent pupillary light reflex.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "exclusion",
        "text": "Obvious signs of pneumonia already exist, such as fever, persistent cough or yellow purulent sputum, and imaging examinations (chest X-ray or chest CT) suggest signs of pneumonia; two consecutive measurements of body temperature \u2265 37.5\u2103, or one measurement of body temperature \u2265 38.0\u2103.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "A history of severe cardiovascular disease, meeting any of the following: 1) Heart failure (New York Heart Association functional class \u2265 III); 2) Unstable angina within 3 months; 3) Any supraventricular or ventricular arrhythmia requiring treatment; 4) Prolonged QTc interval considered clinically significant by the investigator (reference range: \\> 450ms for men, \\> 470ms for women) (Note: QTc interval must be calculated according to Fridericia's formula); 5) Complete atrioventricular block and left or right bundle branch block requiring treatment; 6) Acute myocardial infarction or interventional treatment within 1 month; high-risk patients with chronic arrhythmia, such as sick sinus syndrome, second or third-degree atrioventricular block, bradycardia-related syncope without pacemaker installation, etc.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Diagnosed with severe active liver disease, such as acute hepatitis, chronic active hepatitis, liver cirrhosis, etc.; or ALT or AST \\> 3 times the upper limit of normal.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Severe renal insufficiency: such as patients undergoing dialysis, or diagnosed with severe active kidney disease, etc., or creatinine clearance rate \\< 50 mL/min.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Other severe diseases that lead to an expected lifespan of less than 1 year.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients scheduled for surgical intervention before the first administration, including but not limited to hematoma evacuation (including minimally invasive and conventional surgery), decompressive craniectomy, hematoma aspiration, and external ventricular drainage.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients unable to understand the research procedures and/or complete follow-up due to mental illness, cognitive impairment, emotional disorders, etc.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Pregnant or lactating women.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "Participation in other clinical studies within 3 months or currently participating in other clinical studies.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Known allergy to cephalosporins, penicillins, or chlorhexidine compound mouthwash.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 20
+      "unknown": 19
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.125,
+     "match": {
+      "tier": "no",
+      "score": 0.143,
+      "inclusion_met": 1,
+      "inclusion_total": 7,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 3
+     }
     }
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT02735707",
     "title": "Randomized, Embedded, Multifactorial Adaptive Platform Trial for Community- Acquired Pneumonia",
     "summary": "REMAP-CAP is a randomised, embedded, multifactorial, adaptive platform trial for community-acquired pneumonia.\n\nThe purpose of this study is to evaluate the effect of a range of interventions to improve outcome of hospitalised patients admitted to intensive care with respiratory tract infections.\n\nIn addition, REMAP-CAP provides and adaptive research platform for evaluation of multiple treatment modalities in the event of a respiratory pandemic such as COVID-19.\n\nREMAP-COVID is a sub-platform of REMAP-CAP that evaluates treatments specific to COVID-19 in the United States of America.",
@@ -1492,6 +1594,7 @@
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT06169514",
     "title": "Health Systems and Policy Contexts of Medical Oxygen",
     "summary": "This is a mixed-methods program evaluation from a health systems and policy perspective, involving (i) stakeholder analysis, (ii) policy-implementation gap analysis, and (iii) comparative country case studies. This study aims to understand how national oxygen strategies achieve impact at national, and subnational level, across country contexts, at what cost.\n\nThe the investigators seek to:\n\n1. Involve policymakers, implementers (including private sector), and medical oxygen users in identifying challenges and understanding potential solutions to medical oxygen access\u037e\n2. Generate new data on how medical oxygen systems work and can be improved from multiple perspectives\u037e\n3. Draw lessons on medical oxygen that can directly inform national and global practice and policy.\n\nThis study will be conducted in 6 of the 9 countries participating in the Clinton Health Access Initiative (CHAI) led Medical Oxygen Implementation (MOXY) program (Uganda, Nigeria, Rwanda, Liberia, Lao PDR, Cambodia).\n\nKey informants will be selected representing government, non-governmental agencies, professional associations, private sector, and civil society. This study will be completed over 4 years, with timelines varying between country study sites.",
@@ -1518,6 +1621,7 @@
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT07536035",
     "title": "Potential of Interface Care Models to Deliver More Appropriate Care to Patients With Acute Medical Illness",
     "summary": "Every country in the world is experiencing growth in both the size and the proportion of older persons. As a result of the changes, the profile and needs of people with medical illnesses have evolved. How care is delivered to patients has to keep pace with these changes, or patients will experience poor care at high cost and not have their needs met. A new model of care has emerged to meet these challenges: Acute Medical Unit. Despite considerable investment and popularity of this model, questions remain: (i) Who benefits most from this care model? (ii) How may these models be most effectively implemented for the best results? (iii) How effective are these models? Singapore is well-placed to answer these questions with its national healthcare system and excellent research institutions. The investigators plan to study how effective the model is by comparing patients with similar profiles exposed to both these care models compared to how hospital care is usually provided, looking for four differences: (i) how long patients stay in hospital, (ii) how often they use the emergency department (iii) quality of health (iv) cost. Additionally, the investigators seek to characterise patterns of health needs for this group of patients.",
@@ -1540,6 +1644,7 @@
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT06666049",
     "title": "Gastric POCUS for Airway Management in Patients Using Glucagon-like Peptide-1 Receptor Agonist (Multicentric)",
     "summary": "1\\. Introduction\n\nScheduled surgery requires patients to undergo a preoperative fasting period of at least 6 hours to reduce the risk of perioperative pulmonary aspiration. However, certain medications and conditions may delay gastric emptying, potentially increasing aspiration risk. These include diabetic gastroparesis and the use of glucagon-like peptide-1 (GLP-1) receptor agonists for the treatment of diabetes and obesity.\n\nGLP-1 receptor agonists are widely used due to their beneficial effects on glycemic control and weight reduction. However, one of their known effects is delayed gastric emptying, which may result in increased residual gastric content despite adherence to standard fasting guidelines. Recent reports have described cases of pulmonary aspiration during anesthesia in patients receiving GLP-1 receptor agonists, even after appropriate fasting.\n\nGiven the increasing use of these medications, there is a need for objective assessment tools to evaluate gastric content in the perioperative setting. Gastric ultrasonography has emerged as a non-invasive bedside technique that may help identify patients at increased risk of aspiration and guide airway management strategies.",
@@ -1563,6 +1668,7 @@
    },
    {
     "condition": "Pneumonia",
+    "known_condition": false,
     "nct_id": "NCT06593717",
     "title": "Hemodynamic Monitoring and Fluid Responsiveness in Venovenous Extracorporeal Membrane Oxygenation (VV ECMO) - \"HemodynamECMOnitoring-VV Study\"",
     "summary": "In extracorporeal membrane oxygenation (ECMO), blood is drawn out of the body via tubes, oxygenated in an artificial lung; and then pumped back into the blood vessels. This allows the supply of oxygen-rich blood to the organs (brain, heart, lungs, kidneys, liver, intestines, etc.) to be maintained.\n\nContinuous monitoring of cardiac function and circulatory status (blood pressure, blood flow to organs) is very important in intensive care medicine in order to control the administration of circulation-supporting medication and infusions. Various devices are routinely used for this task. However, in the specific situation of ECMO treatment, the measurements of these devices could be affected due to the artificial circulation; outside the body.\n\nThe purpose of this study is therefore to test the accuracy of different methods of circulation monitoring during ECMO treatment.",
@@ -1587,6 +1693,7 @@
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT02803242",
     "title": "COPD Patient-Powered Research Network",
     "summary": "The COPD Patient-Powered Research Network (COPD PPRN) is a patient research registry with the goal of enrolling 75,000 or more COPD patients and those at risk who are willing to share their heath information over several years and participate in research. The COPD PPRN has built an online platform to allow volunteers to enroll electronically, complete surveys, be contacted about studies they qualify for and become connected to COPD resources. The goal of the registry is to speed research to find better treatments for COPD and ultimately a cure.",
@@ -1606,55 +1713,71 @@
      "n_locations": 1
     },
     "decision": {
-     "label": 0,
+     "label": 1,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "18 years or older that says yes to one of the following:",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "34-year-old",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "COPD diagnosis",
        "status": "not_met",
-       "evidence": "Follow-up answers:\n- YES: Are you experiencing shortness of breath or difficulty breathing in a significant way\n- YES: How intense is the pain: 6/10\n- YES: Do you have pain somewhere, related to your reason for consulting\n- YES: Do you feel pain somewhere: side of the chest(R)\n- YES: Characterize your pain:: sharp\n- NO: Have you recently had a loss of appetite or do you get full more quickly then usually\n- NO: Do you have nasal congestion or a clear runny nose\n- NO: Do you have diffuse (widespread) muscle pain\n- NO: Are your symptoms more prominent at night\n- NO: Have you been coughing up blood\n- NO: Are your vaccinations up to date\n- NO: Do you have a chronic obstructive pulmonary disease (COPD)\n- NO: Do you drink alcohol excessively or do you have an addiction to alcohol\n- NO: Have you had surgery within the last month\n- NO: Have you ever had a stroke"
+       "evidence": "Follow-up answers:\n- YES: Are you experiencing shortness of breath or difficulty breathing in a significant way\n- YES: How intense is the pain: 6/10\n- YES: Do you have pain somewhere, related to your reason for consulting\n- YES: Do you feel pain somewhere: side of the chest(R)\n- YES: Characterize your pain:: sharp\n- NO: Have you recently had a loss of appetite or do you get full more quickly then usually\n- NO: Do you have nasal congestion or a clear runny nose\n- NO: Do you have diffuse (widespread) muscle pain\n- NO: Are your symptoms more prominent at night\n- NO: Have you been coughing up blood\n- NO: Are your vaccinations up to date\n- NO: Do you have a chronic obstructive pulmonary disease (COPD)\n- NO: Do you drink alcohol excessively or do you have an addiction to alcohol\n- NO: Have you had surgery within the last month\n- NO: Have you ever had a stroke",
+       "basis": "condition"
       },
       {
        "kind": "inclusion",
        "text": "Current or former smoker",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Family history of respiratory disease",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Symptomatic of respiratory disease",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Non-English speaking",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 1,
-      "unknown": 5
+      "unknown": 4
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.2,
+     "match": {
+      "tier": "no",
+      "score": 0.2,
+      "inclusion_met": 1,
+      "inclusion_total": 5,
+      "blockers": 1,
+      "relevant": true,
+      "administrative": 0
+     }
     }
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT07131293",
     "title": "European Registry Study on Lymphatic Interventions",
     "summary": "This European multicentre observational registry describes the use, timing and outcomes of lymphatic interventions in patients with central lymphatic disorders related to congenital heart disease or primary lymphatic disease. The primary outcome is duration of remission after the first lymphatic intervention, defined by disorder-specific criteria for protein-losing enteropathy, plastic bronchitis and chylothorax. Secondary outcomes include initial response, changes in symptoms and biomarkers, repeat interventions, complications, readmissions, transplant-free survival and functional status, as well as the types and timing of diagnostic imaging and interventions used across centres. Data are collected retrospectively and prospectively from participating centres and will be used to characterize the distribution of lymphatic disorders, explore factors associated with remission and inform standardized diagnostic and treatment pathways across Europe.",
@@ -1680,43 +1803,50 @@
        "kind": "inclusion",
        "text": "Patients of any age with a confirmed central lymphatic disorder, either in the context of CHD or as a primary lymphatic disorder, verified through lymphatic diagnostics (e.g. lymphatic imaging or relevant biomarkers).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients who have undergone, or are undergoing, diagnostic lymphatic imaging and/or interventional procedures for their lymphatic disorder.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Patients who are receiving, or have received, conservative (non-interventional) management for their lymphatic disorder.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with isolated peripheral lymphatic disorders not involving the central lymphatic system.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with acute postoperative iatrogenic chylothorax (\\<3-4 weeks duration and not requiring intervention).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients without sufficient clinical documentation to confirm diagnosis, treatment, or follow-up.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients who decline, or whose legal guardians decline, to provide informed consent (for prospective inclusion).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
@@ -1724,11 +1854,21 @@
       "not_met": 0,
       "unknown": 7
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT05164744",
     "title": "Cardiac Magnetic Resonance Tissue Characterization in COVID-19 Survivors",
     "summary": "The purpose of this study is to test if visualizing the heart with cardiac MRI/echo will be important in the understanding cardiac function and prediction of cardiopulmonary symptoms, physical effort tolerance, and outcomes in COVID-19 survivors. If successful, the research will allow us to identify the causes of lasting cardiopulmonary symptoms and begin developing cardiac and lung directed therapies accordingly.",
@@ -1755,37 +1895,43 @@
        "kind": "inclusion",
        "text": "Emergency room presentation and/or hospitalization with COVID-19 infection defined in accordance with established criteria as follows: SAR-CoV2 RT-PCR+ (severe acute respiratory syndrome coronavirus 2 reverse transcription polymerase chain reaction) and at least one of the following symptoms: dyspnea, cough, dysphagia, rhinorrhea, diarrhea, nausea/vomiting, myalgias, fever, syncope/presyncope.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Contraindication to CMR (i.e. non-compatible pacemaker/defibrillator) or gadolinium (known hypersensitivity, eGFR (estimated globular filtration rate) \\<30 ml/min/1.73m2).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "lab"
       },
       {
        "kind": "exclusion",
        "text": "Inability to provide informed consent (e.g. cognitive impairment).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Unrelated condition (e.g. neoplasm) with life expectancy \\<12 months prohibiting follow-up.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Patients with contraindications to gadolinium (known or suspected hypersensitivity, glomerular filtration rate \\< 30 ml/min/1.73m2) will undergo non-contrast MRI but will not be excluded from this study.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Patients with known or suspected pregnancy based on Weill Cornell Radiology intake surveys (reviewed by a clinical RN (registered nurse), as well as research personnel) will be excluded from the protocol.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       }
      ],
      "counts": {
@@ -1793,11 +1939,21 @@
       "not_met": 0,
       "unknown": 6
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT07774494",
     "title": "Effect of AI-Assisted Discharge Education on Parents of Children With Bronchitis/Bronchiolitis",
     "summary": "This randomized controlled trial aims to evaluate the effects of artificial intelligence-assisted discharge education on mothers of children hospitalized with bronchitis/bronchiolitis. A total of 162 mothers will be randomly assigned to one of three groups: AI-assisted written discharge education, AI-assisted video discharge education, or routine discharge education. The primary outcome will be mothers' knowledge of home care after discharge. Secondary outcomes will include anxiety, readiness for hospital discharge, and satisfaction with discharge education. The study hypothesizes that AI-assisted written and video discharge education will improve mothers' knowledge and readiness for discharge, reduce anxiety, and increase satisfaction compared with routine discharge education.",
@@ -1825,55 +1981,64 @@
        "kind": "inclusion",
        "text": "Mother of a child hospitalized with a diagnosis of bronchitis/bronchiolitis",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Child hospitalized for at least 3 days",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Willing to participate and provide informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Able to read and understand Turkish and communicate sufficiently to complete the study forms",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Owns a smartphone",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Unable to read/view the educational materials or complete the study forms",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Child requiring intensive care, experiencing severe clinical deterioration, or having a condition preventing completion of the study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Child with an additional chronic disease or special care needs",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Mother who is a healthcare professional",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -1881,11 +2046,21 @@
       "not_met": 0,
       "unknown": 9
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 4
+     }
     }
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT00307281",
     "title": "Emphysema Research Registry and Biosample Repository",
     "summary": "The Comprehensive Lung Center (CLC) at the University of Pittsburgh Medical Center (UPMC Health System) provides patients with any type of breathing or lung disorder a full range of diagnostic and therapeutic services. The Emphysema/COPD Research Center (ECRC) is a specialty clinic, within this center, that attempts to advance the understanding of emphysema and to evaluate new therapies for patients with emphysema. The Emphysema Research Registry will enable pulmonary research physicians to: 1) gather information and create a research registry of people who have been diagnosed with emphysema; 2) utilize this research registry with the purpose of conducting research that attempts to advance the understanding of emphysema and to evaluate new therapies; and, 3) use the research registry to identify potential candidates for future research programs. These aims will be achieved by the collection of DNA (genetic material)for analysis and storage in addition to pulmonary function tests and other medical information.",
@@ -1908,6 +2083,7 @@
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT07359287",
     "title": "Impact of a Multimodal Intervention on Antibiotic Prescribing for Respiratory Infections in Primary Care",
     "summary": "Antimicrobial resistance (AMR), considered one of the greatest global threats by the WHO, justifies the development of initiatives to promote appropriate antibiotic use-especially in primary care, where most antibiotics in France are prescribed and where misuse remains common.\n\nWe are proposing a cluster-randomized controlled trial to evaluate the effectiveness of a bimodal intervention combining: (1) improved communication about the circulation of respiratory viruses, and (2) strengthened collaborative practices between general practitioners and pharmacists through a multidisciplinary protocol aimed at verifying that prescribed treatment durations comply with guidelines.\n\nThe study will include six primary care practices (24 physicians), with three practices in each study arm.\n\nThe aim of this project is to assess whether the bimodal intervention can reduce the duration of antibiotic treatments for upper and lower respiratory tract infections. The first component (a \"viral infection prescription\" tool) focuses on reducing unnecessary treatment initiation, while the second (pharmacist-led review) aims to shorten excessive prescription durations.",
@@ -1932,6 +2108,7 @@
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT06646991",
     "title": "Comparison of Several Oxygenation Targets With Different Oxygen Interfaces - Impact on Oxygen Flow Rates",
     "summary": "Oxygen therapy is at the heart of the healthcare system. Oxygen flow rates depend on a number of confounding factors confounding factors (target used, skin pigmentation, pulse oximeter used, etc.) The investigators have recently have recently demonstrated that the combination of these factors (different peripheral oxygen saturation (SpO2) targets and different oximeters) can have a significant impact on oxygen flows rates. The effect on oxygen flow was not simply additive .\n\nThe aim of this study is to evaluate the impact of the interface used on oxygen flow rates in different patient populations (main objective). The investigatoers also evaluate the impact of the interface on carbon dioxide (PaCO2), in particular with closed oxygen masks, with which rebreathing is theoretically possible (secondary objective).\n\nsecondary objective).",
@@ -1956,6 +2133,7 @@
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT07650227",
     "title": "Clinical Trial of the Efficacy and Safety of Raphamin in the Treatment of Acute Bronchitis in Adult Patients",
     "summary": "The goal of this clinical trial is to learn if Raphamin works to treat acute bronchitis in adults. It will also learn about the efficacy and the safety of Raphamin. The main questions it aims to answer are:\n\nWill treatment with Rafamine contribute to a faster resolution of acute bronchitis symptoms, reduce the severity of the disease, and prevent the development of complications requiring antibacterial therapy compared to placebo therapy? Investigators will compare Raphamin to a placebo (a look-alike substance that contains no drug) to see if Raphamin works to treat acute bronchitis.\n\nParticipants will:\n\nTake Raphamin or a placebo for 5 days. On the first day of treatment 8 tablets of Raphamin or a placebo should be taken using the following regimen: 1 tablet every 30 minutes for the first 2 hours (5 tablets in total for 2 hours), then 1 more tablet 3 times at equal intervals during the same day. On day 2 and onwards, 1 tablet should be taken 3 times a day.\n\nFace-to-face visits are planned in the trial: Visit 1 (Day 1), Visit 2 (Day 4\u00b11), Visit 3 (Day 7\u00b11), and a phone Visit 4 (day 14\u00b11). The study uses an electronic patient diary (EPD) in which symptoms of acute bronchitis (cough, sputum, chest pain during coughing) are assessed daily.",
@@ -1984,6 +2162,7 @@
    },
    {
     "condition": "Bronchitis",
+    "known_condition": false,
     "nct_id": "NCT06752720",
     "title": "Intracerebral Autologous Stem Cell Therapy for Chronic Stroke Patients",
     "summary": "The goal of this clinical trial is to evaluate if autologous mesenchymal stem cell (HUNS001-01) transplantation therapy can provide neurological recovery in patients with chronic stage of stroke resulting in moderate to severe neurological sequelae. The main questions it aims to answer are:\n\nCan HUNS001-01 intracerebral transplantation demonstrate improvement in the mRS of disability for 1 year after intervention? Can HUNS001-01 intracerebral transplantation can be performed without any adverse events for 1 year after intervention?\n\nParticipants will receive the below interventions.\n\n* Screening for the eligibility to enroll the clinical trial (interview, blood test, imaging)\n* Harvest of platelet concentrates (PC)\n* Harvest of bone marrows (BM)\n* Receive intracerebral transplantation surgery of HUNS001-01\n* Post-operative rehabilitation\n* Follow-up studies (until 1 year or termination of the trial)",
@@ -2008,6 +2187,7 @@
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT07838298",
     "title": "Influenza Vaccine Immunogenicity in Repeatedly Vaccinated Older Adults",
     "summary": "The goal of this clinical trial is to compare immune responses to different influenza vaccine formulations in older adults and to understand how immune aging and repeated annual influenza vaccination affect these responses.\n\nThe main questions it aims to answer are:\n\n* Do standard dose, MF59 adjuvanted, and high dose influenza vaccines produce different immune responses in adults aged 65 years or older?\n* How does immune aging affect responses to different influenza vaccine formulations?\n* How do immune responses change with repeated annual influenza vaccination, and do these changes differ among vaccine formulations?\n\nResearchers will compare older adults who receive a standard dose, MF59 adjuvanted, or high dose influenza vaccine. Younger adults aged 19-49 years who receive a standard dose influenza vaccine will also be included as a reference group to help evaluate age related differences in immune responses.\n\nParticipants will:\n\n* Receive an influenza vaccine.\n* Provide blood samples before and after vaccination to measure antibody and other immune responses.\n* Some participants will provide additional blood or nasal samples for more detailed evaluation of immune responses.",
@@ -2035,49 +2215,57 @@
        "kind": "inclusion",
        "text": "Older adult group: aged 65 years or older",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Younger reference group: aged 19 to 49 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Able to receive influenza vaccination and complete the scheduled follow up",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Receipt of an influenza vaccine or any other vaccine within 4 weeks prior to enrollment",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Immunocompromised status, including ongoing chemotherapy or immunosuppressive therapy, high dose corticosteroid therapy, history of solid organ or hematopoietic stem cell transplantation, active malignancy, HIV infection, or other clinically significant immunocompromising conditions",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "condition"
       },
       {
        "kind": "exclusion",
        "text": "Moderate or severe acute infection",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "History of allergic reaction to an influenza vaccine or any of its components, or any other condition that precludes influenza vaccination",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Inability, as determined by the investigator, to understand the purpose and procedures of the study and provide voluntary informed consent",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
@@ -2085,11 +2273,21 @@
       "not_met": 0,
       "unknown": 8
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT05045612",
     "title": "Antibiotic Therapy in Viral Airway Infections",
     "summary": "Antimicrobial resistance is one of the most urgent health threats of our time, and Norwegian hospitals were required to reduce the use of broad-spectrum antibiotics with 30% by the end of 2020. In the current proposal, the investigators aim to assess the efficacy and safety of early discontinuation of antibiotic therapy in adult patients infected with respiratory viruses.\n\nA general recommendation to treat all instances of community acquired pneumonia (CAP) patients with antibiotics leads to significant antibiotic overtreatment. In 2008, the US Food and Drug Administration approved the first multiplex polymerase chain reaction assay for the detection of multiple respiratory virus nucleic acids simultaneously. The wide availability of such nucleic acid amplification tests (NAAT) for rapid viral detection together with chest radiographs has the potential to define patients who can be managed without antibiotics.\n\nAkershus University Hospital is one of the largest hospitals in Norway, with a catchment area of more than 550,000 people. In 2012 to 2013, the majority of patients admitted to Akershus University Hospital with suspected CAP and a positive viral NAAT were treated with antibiotics, a prescription pattern representing antibiotic overtreatment. The investigators accordingly hypothesize that discontinuation of antibiotic therapy in patients with moderately severe disease and airway sample positive for respiratory viruses is safe and non-inferior to continuation of antibiotic therapy.",
@@ -2121,97 +2319,113 @@
        "kind": "inclusion",
        "text": "Hospitalized",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Adults 18 year or older",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "age"
       },
       {
        "kind": "inclusion",
        "text": "Moderately severe disease (CRB65 \u2264 2 at time of inclusion)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Nasopharyngeal swab positive for influenza virus, parainfluenza virus, respiratory syncytial virus (RSV) or human metapneumovirus (hMPV)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "On antibiotic therapy as instituted by the receiving physician from the emergency department",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Signed informed consent must be obtained and documented according to ICH GCP, and national/local regulations.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Requiring ICU admission at screening",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Requiring high-flow oxygen therapy or non-invasive ventilation at screening",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Signs of severe pneumonia (abscesses, massive pleural effusion, a well-defined lobar infiltrate on chest X-ray strongly suggestive of bacterial etiology)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Not immunocompetent (i.e. on active chemotherapy, corticosteroid therapy equaling \u2265 20 mg prednisolone daily for \u2265 4 weeks, chronic immunosuppression due to solid organ transplant)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "SARS-CoV-2 positive",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Bacteremia",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Urine antigen test positive for legionella",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Any other infection necessitating antibiotic treatment",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Antibiotic use for assumed airway infection within the last 24 hours before admission to hospital",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Time from initiation of antibiotic therapy to screening \\>48 hours",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -2219,11 +2433,21 @@
       "not_met": 0,
       "unknown": 16
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 5,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT06850298",
     "title": "H5N1 Milk Detection Study",
     "summary": "The purpose of this study is to determine whether drinking pasteurized milk (milk heated to kill harmful germs) that contains inactive particles of a flu virus called A(H5) could lead to the detection of the virus in the nose or throat. Inactive particles are not capable of causing disease. The results will help the Centers for Disease Control and Prevention (CDC) better understand how milk consumption could affect flu surveillance. Investigators also want to see if the body produces antibodies in response to this milk consumption.",
@@ -2251,79 +2475,92 @@
        "kind": "inclusion",
        "text": "Individuals aged 18-64 years",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "BMI \u2264 35 kg/m2",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Able to understand and give informed consent (American English) and comply with study visits and procedures.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "In good general health based on medical history and the investigator's clinical judgment.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Symptoms of acute respiratory illness or conjunctivitis within 7 days",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Febrile illness in the previous 72 hours",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Recent influenza antiviral use (within 14 days)",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Immunosuppression due to illness or medications",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Current pregnancy or breastfeeding",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "exclusion",
        "text": "History of allergy or intolerance to milk or milk alternatives",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Consumption of raw (unpasteurized) milk within the previous 14 days",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Recent work (within 14 days) on a farm with animals known to be infected with A(H5) virus",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Previous receipt of A(H5) vaccine at any time",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       }
      ],
      "counts": {
@@ -2331,11 +2568,21 @@
       "not_met": 0,
       "unknown": 13
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "no",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": false,
+      "administrative": 1
+     }
     }
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT06168019",
     "title": "Influenza & COVID-19 Obstetric and Perinatal Epidemiology Study in India",
     "summary": "This study will be conducted as a prospective cohort study, enrolling all eligible women in their first trimester of pregnancy during a baseline visit during week 6-13 of pregnancy at Government Medical College Hospital, Nagpur. The Hospital provides primary, secondary, and tertiary care and the obstetric department delivers about 10,000 babies a year. The hypothesis is that co-infection of other respiratory viruses (ORV), particularly COVID-19 and Influenza increases the risk of adverse pregnancy outcomes in mothers and babies and could address the current standard of care in India to not vaccinate pregnant women during pregnancy, by either encouraging vaccination against both viruses before planning a pregnancy or during pregnancy based on global data supporting the safety of this strategy.",
@@ -2356,91 +2603,113 @@
      "n_locations": 2
     },
     "decision": {
-     "label": 0,
+     "label": 2,
      "criteria": [
       {
        "kind": "inclusion",
        "text": "Women aged 18 to 50 years registering for antenatal care (ANC) at Government Medical College Hospital (GMC) Nagpur, India",
-       "status": "unknown",
-       "evidence": ""
+       "status": "met",
+       "evidence": "female",
+       "basis": "sex"
       },
       {
        "kind": "inclusion",
        "text": "Estimated Gestational Age at registration \\<14 weeks based on ultrasound report at the baseline study visit;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "inclusion",
        "text": "Intends to receive pregnancy, labor and delivery and neonatal care at GMC;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "inclusion",
        "text": "Plans to live within the city limits of Nagpur throughout their pregnancy and labor and delivery to facilitate access to GMC for evaluation of ILI and COVID-19 symptoms;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "pregnancy"
       },
       {
        "kind": "inclusion",
        "text": "Willing to be contacted two times per week by call or text for ILI/ COVID-19 symptom screening and return to GMC for evaluation and an NP swab/evaluation if symptoms are reported;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Willing to take temperature with the provided digital thermometer, and maintain a symptom diary after training;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Willing to provide information on pregnancy and neonatal outcomes if care occurs outside GMC;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Willing to permit venous blood draws on at least 4 timepoints --1) Baseline study visit, 2)28-34 weeks, 3) 37 weeks - prior to delivery and 4) after delivery;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Willing to permit blood draws if hospitalized at GMC for COVID-19 infection;",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "inclusion",
        "text": "Willing to consent to participate in the study",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       },
       {
        "kind": "exclusion",
        "text": "Anyone who is deemed to have limited decision-making capacity as defined by Boston University IRB i.e. Substantial impairment of cognitive functions (e.g. attention, comprehension, memory, and intellect), or conditions that might affect their cognitive functions.",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "other"
       },
       {
        "kind": "exclusion",
        "text": "Anyone who is deemed to have limited capacity to consent as defined by Boston University Institutional Review Board (IRB) i.e. The ability to provide legally effective consent to enroll in a research study (AAHRPP definition).",
        "status": "unknown",
-       "evidence": ""
+       "evidence": "",
+       "basis": "administrative"
       }
      ],
      "counts": {
-      "met": 0,
+      "met": 1,
       "not_met": 0,
-      "unknown": 12
+      "unknown": 11
      },
-     "met_fraction": 0.0
+     "met_fraction": 0.1,
+     "match": {
+      "tier": "possible",
+      "score": 0.25,
+      "inclusion_met": 1,
+      "inclusion_total": 4,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 7
+     }
     }
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT06753474",
     "title": "A/Texas Flu Challenge",
     "summary": "This study is designed to help us better understand how the immune system responds to the flu and how flu is transmitted in the environment. The ultimate goal is to develop better vaccines and drugs to protect against or fight the flu.\n\nThis study will describe how the body's immune system responds to the flu virus during and after infection and how the flu virus is transmitted in the environment. The study will use a flu virus called A/Texas/71/2017 (H3N2), clade 3C3a produced specifically for clinical research in controlled conditions. The study will also assess the safety of the H3N2 influenza challenge in healthy participants. Mild to moderate symptoms are expected based on previous studies with this strain of influenza.\n\nStudy volunteers will be recruited and screened from the general population of metro Atlanta through advertisements or identified from a database of research participants who have previously agreed to be contacted for future research studies. Participants will provide written consent before study participation.\n\nUp to 200 healthy adults, 18-49 years old, will be screened for participation. Eligible participants will take part in the study over 5 months. Enrolled participants will be admitted to Emory University Hospital during which time they will receive the influenza virus in the form of a spray in the nose or exposure to infected participants followed by an 8-12 day inpatient stay for observation. Follow-up outpatient visits will take place at the Hope Clinic of the Emory Vaccine Center. Participants will receive compensation (pro-rated for all visits completed) for their time and effort. There will be no costs to participants as a result of being in the study.",
@@ -2465,6 +2734,7 @@
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT06599658",
     "title": "COVID-19 Booster and IIV Schedule in Immunocompromised Hosts",
     "summary": "The goal of this pragmatic embedded open-label, 2 x 2 factorial phase II randomized controlled trial is to evaluate strategies to improve COVID-19 booster and influenza vaccine immunogenicity in people living with immunocompromising conditions (PLIC).\n\nThe main questions it aims to answer are:\n\n1. Is co-administration of seasonal inactivated influenza vaccine (IIV) with the most up-to-date recommended COVID-19 booster dose non-inferior in inducing a 1-month peak protective humoral response against COVID-19, compared to a strategy of sequential administration of COVID-19 booster dose followed by seasonal IIV given one month later?\n2. Is the administration of the most up-to-date recommended COVID-19 booster doses at 3-month intervals superior at maintaining a longer term protective humoral immune response, compared to booster doses administered at 6-month intervals?\n\nResearchers will compare (1) COVID-19 and Influenza vaccines administered at Day 0 + COVID-19 Booster at a 3-month interval, (2) COVID-19 vaccine administered at Day 0 and Influenza vaccine administered at Day 28 + COVID-19 Booster at a 3-month interval, (3) COVID-19 and Influenza vaccines administered at Day 0 + COVID-19 Booster at a 6-month interval, and (4) COVID-19 vaccine administered at Day 0 and Influenza vaccine administered at Day 28 + COVID-19 Booster at a 6-month interval to see if median neutralization capacity of patient sera is non-inferior in the co- vs. sequential administration arms at 1-month after the initial COVID-19 booster and superior in the 3-month interval arms vs. the 6-month interval arms at 12 months after the initial COVID-19 booster. These outcomes will also be compared at 2-months for question 1 and 6-months for question 2.\n\nPeople living with immunocompromising conditions who take part in the trial will have blood samples drawn to verify immune response, be monitored for changes in clinical events and therapies, and complete questionnaires to verify adverse effects, quality of life and economic impact.",
@@ -2489,6 +2759,7 @@
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT07192458",
     "title": "High vs. Standard Dose Influenza Vaccines in Lung Transplant (Repeater)",
     "summary": "This will be a follow-up study to the \"Comparison of High Dose vs. Standard Dose Influenza Vaccine in Lung Allograft Recipient\" study (DMID Protocol Number 22-0014) at Vanderbilt University Medical Center.\n\nLung transplantation is a life-saving therapy for patients with advanced lung disease, and is also associated with an improvement in quality of life. However, due to the need for life-long immunosuppression to prevent acute cellular rejection and chronic lung allograft dysfunction (\"chronic rejection\"), lung transplant recipients are at risk for developing major infections. In fact, one-year survival is 85%, with infection being the leading cause of death within the first year post-transplant. We will conduct a follow-up phase II, randomized, double-blind trial to assess the impact of subsequent administration of two doses of HD-IIV compared to two doses of SD-IIV among lung recipients during the early post-transplant period. Demonstration of improved immunogenicity from two doses of HD-IIV over consecutive influenza seasons would provide potential broad benefit in reducing influenza disease and its associated complications in lung transplant recipients. Moreover, studying vaccine immunogenicity and safety in the same participants over consecutive years can provide insight into the influence of immunosuppression levels and allograft aging on vaccine-mediated immune modulation. This proposed study design will contribute significantly to influenza vaccination guidance and policy for the highly vulnerable lung transplant population. This proposed study is designed to address several key knowledge gaps in vaccine-mediated protection of lung transplant recipients against influenza:\n\n* Is there increased immunogenicity with administration of one or two doses of HD-IIV or SD-IIV in the subsequent season compared to two doses of HD-IIV or SD-IIV in the first season?\n* What is the durability of the humoral and cellular immune response between influenza seasons and does two doses of HD-IIV or SD-IIV sustain higher HAI titers compared to two doses of HD-IIV or SD-IIV in the first season?\n* What is the impact of maintenance immunosuppression levels on influenza vaccine immunogenicity within the same participant?\n* Will the optimal immunogenic vaccination strategy be associated with an acceptable long-term safety profile over successive influenza seasons, including injection-site and systemic reactions, allosensitization, and organ rejection?",
@@ -2513,6 +2784,7 @@
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT07111078",
     "title": "Quadrivalent Influenza HA Stem Vaccine VRC-FLUMOS0122-00-VP (SteMos1) With and Without ALFQ Adjuvant in Healthy Adults",
     "summary": "Background:\n\nInfluenza (flu) is a contagious respiratory illness caused by viruses. Flu symptoms can range from mild to severe, and the illness can be fatal. Vaccines help the body learn to prevent or fight infections such as flu. Some vaccines are combined with adjuvants. Adjuvants are special salts or fats that help vaccines work better. Researchers are looking for ways to make flu vaccines more effective.\n\nObjective:\n\nTo test a new flu vaccine with and without a new adjuvant.\n\nEligibility:\n\nHealthy adults aged 18 to 50. They must have had at least 1 flu vaccine since 2020.\n\nDesign:\n\nParticipants will have 12 clinic visits over 15 months.\n\nThe vaccine is given as an injection into the muscle of the upper arm. Participants will be vaccinated during 2 visits spaced 4 months apart. Half will receive just the vaccine; half will receive the vaccine plus the adjuvant. They will be monitored for at least 30 minutes after each shot.\n\nParticipants will keep a diary for 7 days after each shot. They check their temperature every day and record any symptoms.\n\nParticipants will have 10 follow-up clinic visits plus 4 phone calls. They will have 4 to 10 tablespoons of blood drawn at each clinic visit. Fluid samples will be collected from their nose and mouth. They will be checked for any health changes.\n\nParticipants may opt to undergo apheresis: Blood will be taken from the body through a needle inserted into a vein. The blood will pass through a machine that separates out the white blood cells. The remaining blood will be returned to the body through a different needle.",
@@ -2537,6 +2809,7 @@
    },
    {
     "condition": "Influenza",
+    "known_condition": false,
     "nct_id": "NCT05108818",
     "title": "Characterization of Humoral and Cellular Immune Responses Elicited by Influenza Vaccination in Healthy Adults",
     "summary": "Cellular and humoral immune responses before and after seasonal influenza vaccination will be assessed. Each year, up to 100 participants will be enrolled. To study age-specific differences in immune responses, participants with various years of birth will be enrolled. The investigators hypothesize that humans with different birth years will mount antibody and cellular responses of different specificities following seasonal influenza vaccination.",

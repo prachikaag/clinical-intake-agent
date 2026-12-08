@@ -1,27 +1,84 @@
 [
   {
+    "id": "multiple_sclerosis",
+    "title": "Multiple sclerosis: known diagnosis, new relapse symptoms (trial matching)",
+    "text": "I'm Maria Gonzalez, a 32-year-old Hispanic woman. I was diagnosed with relapsing-remitting multiple sclerosis 4 years ago; the diagnosis was confirmed by MRI and meets the McDonald criteria. My last EDSS score was 2.5. I've had 2 relapses in the past 12 months. For the last 2 weeks I've had numbness and tingling in both legs, blurred vision in my right eye and I feel exhausted most days. I also have high blood pressure. I take ocrelizumab infusions and lisinopril. I'm not pregnant and not breastfeeding, and I use contraception. I have no history of cancer, hepatitis or HIV. Email: maria.g@example.com",
+    "truth": [
+      "E_177",
+      "E_89"
+    ]
+  },
+  {
     "id": "chest_infection",
     "title": "Cough, fever and pain on breathing (with personal details to redact)",
     "text": "Hi, I'm Sarah Lee, a 34-year-old woman. You can reach me at (415) 555-0199. For the past 5 days I've had a cough with yellow phlegm, a fever and chills, and I feel exhausted. It hurts on the right side of my chest when I take a deep breath, maybe 6/10. I also noticed an itchy rash on my arm. I don't smoke.",
-    "truth": ["E_201", "E_77", "E_91", "E_94", "E_89", "E_220", "E_53", "E_55_@_V_55", "E_56_@_6", "E_54_@_V_192", "E_66", "E_88", "E_175"]
+    "truth": [
+      "E_201",
+      "E_77",
+      "E_91",
+      "E_94",
+      "E_89",
+      "E_220",
+      "E_53",
+      "E_55_@_V_55",
+      "E_56_@_6",
+      "E_54_@_V_192",
+      "E_66",
+      "E_88",
+      "E_175"
+    ]
   },
   {
     "id": "heartburn",
     "title": "Burning after meals, worse lying down",
     "text": "52-year-old man here. For about 3 months I get a burning feeling that rises from my stomach into my throat, mostly after big meals and when I lie down at night. Sometimes a sour taste in my mouth and a dry cough at night. I'm overweight and drink a lot of coffee.",
-    "truth": ["E_173", "E_215", "E_217", "E_201", "E_70", "E_35", "E_53", "E_55_@_V_197", "E_56_@_4", "E_54_@_V_181", "E_98", "E_219"]
+    "truth": [
+      "E_173",
+      "E_215",
+      "E_217",
+      "E_201",
+      "E_70",
+      "E_35",
+      "E_53",
+      "E_55_@_V_197",
+      "E_56_@_4",
+      "E_54_@_V_181",
+      "E_98",
+      "E_219"
+    ]
   },
   {
     "id": "wheeze",
     "title": "Wheezing and breathlessness at night",
     "text": "I'm a 27-year-old woman with hay fever. Over the last 2 weeks I've been wheezing and short of breath, especially at night and after climbing stairs. My chest feels tight and I have a dry cough. I used an inhaler as a child.",
-    "truth": ["E_214", "E_66", "E_201", "E_219", "E_124", "E_226", "E_86", "E_87", "E_64", "E_112"]
+    "truth": [
+      "E_214",
+      "E_66",
+      "E_201",
+      "E_219",
+      "E_124",
+      "E_226",
+      "E_86",
+      "E_87",
+      "E_64",
+      "E_112"
+    ]
   },
   {
     "id": "fatigue",
     "title": "Tired, pale and dizzy",
     "text": "I'm a 38-year-old woman and I've felt exhausted for 2 months. Friends say I look pale, I get dizzy when I stand up, and I'm out of breath with minimal effort. My periods have been very heavy lately.",
-    "truth": ["E_89", "E_154", "E_82", "E_76", "E_64", "E_145", "E_88", "E_7", "E_24"]
+    "truth": [
+      "E_89",
+      "E_154",
+      "E_82",
+      "E_76",
+      "E_64",
+      "E_145",
+      "E_88",
+      "E_7",
+      "E_24"
+    ]
   },
   {
     "id": "red_flag",

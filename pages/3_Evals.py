@@ -21,7 +21,7 @@ def load(name: str) -> dict | None:
     return json.loads(p.read_text()) if p.exists() else None
 
 
-def pct(df: pd.DataFrame, cols: list[str]):
+def pct(df: pd.DataFrame, cols: list[str]) -> pd.DataFrame:
     return df.style.format({c: "{:.1%}" for c in cols})
 
 

@@ -1,0 +1,3292 @@
+{
+ "case": "multiple_sclerosis",
+ "intake": {
+  "mode": "offline",
+  "redaction": {
+   "text": "I'm <PERSON>, a 32-year-old Hispanic woman. I was diagnosed with relapsing-remitting multiple sclerosis 4 years ago; the diagnosis was confirmed by MRI and meets the McDonald criteria. My last EDSS score was 2.5. I've had 2 relapses in the past 12 months. For the last 2 weeks I've had numbness and tingling in both legs, blurred vision in my right eye and I feel exhausted most days. I also have high blood pressure. I take ocrelizumab infusions and lisinopril. I'm not pregnant and not breastfeeding, and I use contraception. I have no history of cancer, hepatitis or HIV. Email: <EMAIL>",
+   "engine": "presidio+regex",
+   "entities": [
+    {
+     "type": "PERSON",
+     "text": "Maria Gonzalez",
+     "start": 4,
+     "end": 18,
+     "source": "regex"
+    },
+    {
+     "type": "EMAIL",
+     "text": "maria.g@example.com",
+     "start": 588,
+     "end": 607,
+     "source": "regex"
+    }
+   ]
+  },
+  "stage": "questions",
+  "red_flags": [],
+  "symptoms": {
+   "age": 32,
+   "sex": "female",
+   "chief_complaint": "I'm <PERSON>, a 32-year-old Hispanic woman.",
+   "groups": [
+    {
+     "system": "psychological",
+     "symptoms": [
+      "anxiety"
+     ],
+     "severity": null,
+     "duration": "12 months",
+     "outlier": false
+    },
+    {
+     "system": "neurological",
+     "symptoms": [
+      "numbness or tingling"
+     ],
+     "severity": null,
+     "duration": "2 weeks",
+     "outlier": false
+    },
+    {
+     "system": "general",
+     "symptoms": [
+      "fatigue"
+     ],
+     "severity": null,
+     "duration": "2 weeks",
+     "outlier": false
+    }
+   ],
+   "evidence": {
+    "E_89": true,
+    "E_177": true,
+    "E_16": true,
+    "E_104": true,
+    "E_167": false,
+    "E_2": true
+   },
+   "known_conditions": [
+    "relapsing-remitting multiple sclerosis"
+   ],
+   "ethnicity": [
+    "Hispanic or Latino"
+   ],
+   "history": [
+    "hypertension",
+    "multiple sclerosis"
+   ],
+   "denied": [
+    "cancer",
+    "hepatitis",
+    "HIV",
+    "pregnancy"
+   ],
+   "medications": [
+    "ocrelizumab",
+    "lisinopril"
+   ]
+  },
+  "questions": [
+   {
+    "id": "symptoms",
+    "kind": "multi",
+    "prompt": "Do you also have any of these? Select all that apply.",
+    "options": [
+     [
+      "E_148",
+      "Are you feeling nauseous or do you feel like vomiting?"
+     ],
+     [
+      "E_50",
+      "Have you had significantly increased sweating?"
+     ],
+     [
+      "E_66",
+      "Are you experiencing shortness of breath or difficulty breathing in a significant way?"
+     ],
+     [
+      "E_218",
+      "Do you have symptoms that are increased with physical exertion but alleviated with rest?"
+     ],
+     [
+      "E_161",
+      "Have you recently had a loss of appetite or do you get full more quickly then usually?"
+     ],
+     [
+      "E_155",
+      "Do you feel your heart is beating fast (racing), irregularly (missing a beat) or do you feel palpitations?"
+     ]
+    ],
+    "code": "",
+    "help": "Leave unticked anything you don't have."
+   },
+   {
+    "id": "history",
+    "kind": "multi",
+    "prompt": "Do any of these apply to you or your history? Select all that apply.",
+    "options": [
+     [
+      "E_79",
+      "Do you smoke cigarettes?"
+     ],
+     [
+      "E_105",
+      "Have you ever had a heart attack or do you have angina (chest pain)?"
+     ],
+     [
+      "E_71",
+      "Do you have high cholesterol or do you take medications to treat high cholesterol?"
+     ],
+     [
+      "E_69",
+      "Do you have diabetes?"
+     ],
+     [
+      "E_70",
+      "Are you significantly overweight compared to people of the same height as you?"
+     ]
+    ],
+    "code": "",
+    "help": ""
+   },
+   {
+    "id": "pain_intensity",
+    "kind": "scale",
+    "prompt": "How intense is the pain right now? (0 = none, 10 = worst imaginable)",
+    "options": [],
+    "code": "E_56",
+    "help": ""
+   },
+   {
+    "id": "pain_location",
+    "kind": "values",
+    "prompt": "Where is the pain? Select all that apply.",
+    "options": [
+     [
+      "V_101",
+      "upper chest"
+     ],
+     [
+      "V_29",
+      "lower chest"
+     ],
+     [
+      "V_56",
+      "side of the chest(L)"
+     ],
+     [
+      "V_55",
+      "side of the chest(R)"
+     ],
+     [
+      "V_197",
+      "epigastric"
+     ],
+     [
+      "V_187",
+      "belly"
+     ],
+     [
+      "V_89",
+      "forehead"
+     ],
+     [
+      "V_62",
+      "top of the head"
+     ],
+     [
+      "V_124",
+      "occiput"
+     ],
+     [
+      "V_166",
+      "temple(R)"
+     ],
+     [
+      "V_167",
+      "temple(L)"
+     ],
+     [
+      "V_148",
+      "pharynx"
+     ],
+     [
+      "V_26",
+      "back of the neck"
+     ],
+     [
+      "V_40",
+      "lumbar spine"
+     ],
+     [
+      "V_127",
+      "scapula(R)"
+     ],
+     [
+      "V_128",
+      "scapula(L)"
+     ],
+     [
+      "V_103",
+      "hypochondrium(R)"
+     ],
+     [
+      "V_104",
+      "hypochondrium(L)"
+     ],
+     [
+      "V_87",
+      "iliac fossa(R)"
+     ],
+     [
+      "V_88",
+      "iliac fossa(L)"
+     ],
+     [
+      "V_61",
+      "above the tongue"
+     ],
+     [
+      "V_35",
+      "ankle(L)"
+     ],
+     [
+      "V_34",
+      "ankle(R)"
+     ],
+     [
+      "V_22",
+      "anus"
+     ],
+     [
+      "V_19",
+      "axilla(L)"
+     ],
+     [
+      "V_18",
+      "axilla(R)"
+     ],
+     [
+      "V_25",
+      "back of head"
+     ],
+     [
+      "V_31",
+      "biceps(L)"
+     ],
+     [
+      "V_30",
+      "biceps(R)"
+     ],
+     [
+      "V_98",
+      "big toe(L)"
+     ],
+     [
+      "V_97",
+      "big toe(R)"
+     ],
+     [
+      "V_116",
+      "bottom lip(R)"
+     ],
+     [
+      "V_160",
+      "breast(L)"
+     ],
+     [
+      "V_159",
+      "breast(R)"
+     ],
+     [
+      "V_83",
+      "buttock(L)"
+     ],
+     [
+      "V_82",
+      "buttock(R)"
+     ],
+     [
+      "V_120",
+      "calf(L)"
+     ],
+     [
+      "V_119",
+      "calf(R)"
+     ],
+     [
+      "V_38",
+      "cervical spine"
+     ],
+     [
+      "V_109",
+      "cheek(L)"
+     ],
+     [
+      "V_108",
+      "cheek(R)"
+     ],
+     [
+      "V_118",
+      "chin"
+     ],
+     [
+      "V_36",
+      "clitoris"
+     ],
+     [
+      "V_37",
+      "coccyx"
+     ],
+     [
+      "V_42",
+      "commissure(L)"
+     ],
+     [
+      "V_41",
+      "commissure(R)"
+     ],
+     [
+      "V_73",
+      "dorsal aspect of the foot(L)"
+     ],
+     [
+      "V_72",
+      "dorsal aspect of the foot(R)"
+     ],
+     [
+      "V_77",
+      "dorsal aspect of the hand(L)"
+     ],
+     [
+      "V_76",
+      "dorsal aspect of the hand(R)"
+     ],
+     [
+      "V_75",
+      "dorsal aspect of the wrist(L)"
+     ],
+     [
+      "V_74",
+      "dorsal aspect of the wrist(R)"
+     ],
+     [
+      "V_130",
+      "ear(L)"
+     ],
+     [
+      "V_129",
+      "ear(R)"
+     ],
+     [
+      "V_46",
+      "elbow(L)"
+     ],
+     [
+      "V_45",
+      "elbow(R)"
+     ],
+     [
+      "V_126",
+      "eye(L)"
+     ],
+     [
+      "V_125",
+      "eye(R)"
+     ],
+     [
+      "V_68",
+      "finger (index)(L)"
+     ],
+     [
+      "V_67",
+      "finger (index)(R)"
+     ],
+     [
+      "V_66",
+      "finger (little finger)(L)"
+     ],
+     [
+      "V_65",
+      "finger (little finger)(R)"
+     ],
+     [
+      "V_70",
+      "finger (middle)(L)"
+     ],
+     [
+      "V_69",
+      "finger (middle)(R)"
+     ],
+     [
+      "V_64",
+      "finger (ring finger)(L)"
+     ],
+     [
+      "V_63",
+      "finger (ring finger)(R)"
+     ],
+     [
+      "V_85",
+      "flank(L)"
+     ],
+     [
+      "V_84",
+      "flank(R)"
+     ],
+     [
+      "V_28",
+      "forearm(L)"
+     ],
+     [
+      "V_27",
+      "forearm(R)"
+     ],
+     [
+      "V_94",
+      "glans"
+     ],
+     [
+      "V_17",
+      "groin(L)"
+     ],
+     [
+      "V_16",
+      "groin(R)"
+     ],
+     [
+      "V_106",
+      "hamstring(L)"
+     ],
+     [
+      "V_105",
+      "hamstring(R)"
+     ],
+     [
+      "V_165",
+      "heel(L)"
+     ],
+     [
+      "V_164",
+      "heel(R)"
+     ],
+     [
+      "V_100",
+      "hip(L)"
+     ],
+     [
+      "V_99",
+      "hip(R)"
+     ],
+     [
+      "V_102",
+      "hymen"
+     ],
+     [
+      "V_50",
+      "iliac crest(L)"
+     ],
+     [
+      "V_49",
+      "iliac crest(R)"
+     ],
+     [
+      "V_15",
+      "iliac wing(L)"
+     ],
+     [
+      "V_14",
+      "iliac wing(R)"
+     ],
+     [
+      "V_111",
+      "internal cheek(L)"
+     ],
+     [
+      "V_110",
+      "internal cheek(R)"
+     ],
+     [
+      "V_121",
+      "jaw"
+     ],
+     [
+      "V_93",
+      "knee(L)"
+     ],
+     [
+      "V_92",
+      "knee(R)"
+     ],
+     [
+      "V_96",
+      "labia majora(L)"
+     ],
+     [
+      "V_95",
+      "labia majora(R)"
+     ],
+     [
+      "V_147",
+      "labia minora(L)"
+     ],
+     [
+      "V_146",
+      "labia minora(R)"
+     ],
+     [
+      "V_44",
+      "lateral side of the foot(L)"
+     ],
+     [
+      "V_43",
+      "lateral side of the foot(R)"
+     ],
+     [
+      "V_145",
+      "little toe (4)(L)"
+     ],
+     [
+      "V_144",
+      "little toe (4)(R)"
+     ],
+     [
+      "V_90",
+      "lower gum"
+     ],
+     [
+      "V_58",
+      "lower teeth(L)"
+     ],
+     [
+      "V_57",
+      "lower teeth(R)"
+     ],
+     [
+      "V_32",
+      "mouth"
+     ],
+     [
+      "V_122",
+      "nose"
+     ],
+     [
+      "V_137",
+      "palate"
+     ],
+     [
+      "V_143",
+      "palm(L)"
+     ],
+     [
+      "V_142",
+      "palm(R)"
+     ],
+     [
+      "V_81",
+      "palmar face of the wrist(L)"
+     ],
+     [
+      "V_80",
+      "palmar face of the wrist(R)"
+     ],
+     [
+      "V_79",
+      "palmar side of the forearm(L)"
+     ],
+     [
+      "V_78",
+      "palmar side of the forearm(R)"
+     ],
+     [
+      "V_155",
+      "penis"
+     ],
+     [
+      "V_48",
+      "popliteal fossa(L)"
+     ],
+     [
+      "V_47",
+      "popliteal fossa(R)"
+     ],
+     [
+      "V_24",
+      "posterior aspect of the ankle(L)"
+     ],
+     [
+      "V_23",
+      "posterior aspect of the ankle(R)"
+     ],
+     [
+      "V_171",
+      "posterior chest wall(L)"
+     ],
+     [
+      "V_170",
+      "posterior chest wall(R)"
+     ],
+     [
+      "V_153",
+      "pubis"
+     ],
+     [
+      "V_114",
+      "renal fossa(L)"
+     ],
+     [
+      "V_113",
+      "renal fossa(R)"
+     ],
+     [
+      "V_158",
+      "scrotum"
+     ],
+     [
+      "V_195",
+      "shoulder(L)"
+     ],
+     [
+      "V_194",
+      "shoulder(R)"
+     ],
+     [
+      "V_54",
+      "side of the neck(L)"
+     ],
+     [
+      "V_53",
+      "side of the neck(R)"
+     ],
+     [
+      "V_150",
+      "sole(L)"
+     ],
+     [
+      "V_149",
+      "sole(R)"
+     ],
+     [
+      "V_169",
+      "testicle(L)"
+     ],
+     [
+      "V_168",
+      "testicle(R)"
+     ],
+     [
+      "V_52",
+      "thigh(L)"
+     ],
+     [
+      "V_51",
+      "thigh(R)"
+     ],
+     [
+      "V_39",
+      "thoracic spine"
+     ],
+     [
+      "V_152",
+      "thumb(L)"
+     ],
+     [
+      "V_151",
+      "thumb(R)"
+     ],
+     [
+      "V_33",
+      "thyroid cartilage"
+     ],
+     [
+      "V_173",
+      "tibia(L)"
+     ],
+     [
+      "V_172",
+      "tibia(R)"
+     ],
+     [
+      "V_132",
+      "toe (1)(L)"
+     ],
+     [
+      "V_131",
+      "toe (1)(R)"
+     ],
+     [
+      "V_134",
+      "toe (2)(L)"
+     ],
+     [
+      "V_133",
+      "toe (2)(R)"
+     ],
+     [
+      "V_136",
+      "toe (3)(L)"
+     ],
+     [
+      "V_135",
+      "toe (3)(R)"
+     ],
+     [
+      "V_21",
+      "tonsil(L)"
+     ],
+     [
+      "V_20",
+      "tonsil(R)"
+     ],
+     [
+      "V_174",
+      "trachea"
+     ],
+     [
+      "V_176",
+      "trapezius(L)"
+     ],
+     [
+      "V_175",
+      "trapezius(R)"
+     ],
+     [
+      "V_178",
+      "triceps(L)"
+     ],
+     [
+      "V_177",
+      "triceps(R)"
+     ],
+     [
+      "V_163",
+      "under the jaw"
+     ],
+     [
+      "V_162",
+      "under the tongue"
+     ],
+     [
+      "V_91",
+      "upper gum"
+     ],
+     [
+      "V_117",
+      "upper lip(R)"
+     ],
+     [
+      "V_60",
+      "upper teeth(L)"
+     ],
+     [
+      "V_59",
+      "upper teeth(R)"
+     ],
+     [
+      "V_185",
+      "urethra"
+     ],
+     [
+      "V_115",
+      "uvula"
+     ],
+     [
+      "V_186",
+      "vagina"
+     ],
+     [
+      "V_139",
+      "vaginal wall"
+     ],
+     [
+      "V_141",
+      "vaginal wall(L)"
+     ],
+     [
+      "V_140",
+      "vaginal wall(R)"
+     ],
+     [
+      "V_189",
+      "vermilion(L)"
+     ],
+     [
+      "V_188",
+      "vermilion(R)"
+     ],
+     [
+      "V_190",
+      "vulval vestibule"
+     ]
+    ],
+    "code": "E_55",
+    "help": ""
+   },
+   {
+    "id": "pain_character",
+    "kind": "values",
+    "prompt": "How would you describe the pain? Select all that apply.",
+    "options": [
+     [
+      "V_71",
+      "tearing"
+     ],
+     [
+      "V_112",
+      "shooting / stabbing"
+     ],
+     [
+      "V_154",
+      "dull / nagging"
+     ],
+     [
+      "V_161",
+      "tender"
+     ],
+     [
+      "V_179",
+      "like a knife"
+     ],
+     [
+      "V_180",
+      "tugging"
+     ],
+     [
+      "V_181",
+      "burning"
+     ],
+     [
+      "V_182",
+      "a cramp"
+     ],
+     [
+      "V_183",
+      "heavy"
+     ],
+     [
+      "V_184",
+      "pulsing / throbbing"
+     ],
+     [
+      "V_191",
+      "violent"
+     ],
+     [
+      "V_192",
+      "sharp"
+     ],
+     [
+      "V_193",
+      "nauseating"
+     ],
+     [
+      "V_196",
+      "scary"
+     ],
+     [
+      "V_198",
+      "exhausting"
+     ]
+    ],
+    "code": "E_54",
+    "help": ""
+   }
+  ],
+  "seconds": 0.9
+ },
+ "answers": {
+  "E_148": false,
+  "E_50": false,
+  "E_66": false,
+  "E_218": false,
+  "E_161": false,
+  "E_155": false,
+  "E_79": false,
+  "E_105": false,
+  "E_71": false,
+  "E_69": false,
+  "E_70": false,
+  "E_56": 0,
+  "E_53": false
+ },
+ "results": {
+  "mode": "offline",
+  "answers": {
+   "E_148": false,
+   "E_50": false,
+   "E_66": false,
+   "E_218": false,
+   "E_161": false,
+   "E_155": false,
+   "E_79": false,
+   "E_105": false,
+   "E_71": false,
+   "E_69": false,
+   "E_70": false,
+   "E_56": 0,
+   "E_53": false
+  },
+  "stage": "done",
+  "red_flags": [],
+  "conditions": [
+   {
+    "condition": "Guillain-Barr\u00e9 syndrome",
+    "likelihood": 0.052,
+    "reasons": [
+     "Reported: Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body",
+     "Not reported: Are you experiencing shortness of breath or difficulty breathing in a significant way"
+    ],
+    "icd10": "G61.0",
+    "search_term": "Guillain-Barr\u00e9 syndrome",
+    "source": "bayes"
+   },
+   {
+    "condition": "Ebola",
+    "likelihood": 0.04,
+    "reasons": [
+     "Reported: Do you constantly feel fatigued or do you have non-restful sleep",
+     "Not reported: Are you feeling nauseous or do you feel like vomiting"
+    ],
+    "icd10": "a98.4",
+    "search_term": "Ebola",
+    "source": "bayes"
+   },
+   {
+    "condition": "Tuberculosis",
+    "likelihood": 0.04,
+    "reasons": [
+     "Reported: Are you infected with the human immunodeficiency virus (HIV)",
+     "Not reported: Are you experiencing shortness of breath or difficulty breathing in a significant way"
+    ],
+    "icd10": "a15",
+    "search_term": "Tuberculosis",
+    "source": "bayes"
+   },
+   {
+    "condition": "Panic attack",
+    "likelihood": 0.031,
+    "reasons": [
+     "Reported: Do you currently, or did you ever, have numbness, loss of sensitivity or tingling anywhere on your body",
+     "Reported: Do you feel anxious",
+     "Not reported: Are you feeling nauseous or do you feel like vomiting"
+    ],
+    "icd10": "f41",
+    "search_term": "Panic attack",
+    "source": "bayes"
+   },
+   {
+    "condition": "Allergic sinusitis",
+    "likelihood": 0.031,
+    "reasons": [
+     "Weak match on the answers given"
+    ],
+    "icd10": "J30",
+    "search_term": "Allergic sinusitis",
+    "source": "bayes"
+   }
+  ],
+  "trials": [
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT03910738",
+    "title": "TOTEM RRMS : TestOsterone TreatmEnt on Neuroprotection and Myelin Repair in Relapsing Remitting Multiple Sclerosis",
+    "summary": "Centra nervous system (CNF) damage in multiple sclerosis (MS), are mainly attributed to myelin destruction, axonal abnormalities and subsequent degeneration, and are responsible for serious deficiencies. Current therapies are focused on the treatment of inflammation with several types of anti-inflammatory agents. However, there is an urgent need for innovative therapies promoting neuroregeneration and particularly myelin repair.\n\nIt has been demonstrated that testosterone can act through neural androgen receptors to promote proliferation and differentiation of oligodendrocyte precursors into mature oligodendrocytes in a cuprizone-induced animal model of demyelination. The rare clinical trials on testosterone are mainly exploratory. Here, we sought to demonstrate an effect of testosterone supplementation in testosterone-deficient patients in a multicenter, randomized, parallel-group, double-blind, placebo-controlled phase 2 trial.\n\nThe main objective will be to determine the neuroprotective and remyelinating effects of testosterone using tensor diffusion imaging techniques and thalamic atrophy analyzes.\n\nAs secondary objectives, we would like to study the impact of testosterone supplementation on other conventional and unconventional MRI parameters and on clinical outcomes (cognition, fatigue, quality of life, impact on work / activity and anxiety / depression).",
+    "conditions": "Multiple Sclerosis, Relapsing-Remitting",
+    "meta": {
+     "nct_id": "NCT03910738",
+     "url": "https://clinicaltrials.gov/study/NCT03910738",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE2"
+     ],
+     "min_age": "18 Years",
+     "max_age": "55 Years",
+     "sex": "MALE",
+     "sponsor": "University Hospital, Strasbourg, France",
+     "locations": [
+      "Besan\u00e7on, France",
+      "Nancy, France",
+      "Paris, France",
+      "Rennes, France",
+      "Strasbourg, France"
+     ],
+     "n_locations": 5
+    },
+    "decision": {
+     "label": 1,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Man between 18 and 55 years",
+       "status": "not_met",
+       "evidence": "female",
+       "basis": "sex"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patient affiliated to a social health insurance plan",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patient able to understand the objectives and risks related to the research and able to comply with the requirements of the protocol throughout the duration of the study",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patient having been informed of the results of the prior medical examination",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patient having signed an informed consent",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Confirmed and documented diagnosis of MS, as defined by the revised McDonald criteria,",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patient who have been receiving one of the following disease modifying therapies for at least one year prior to randomization: natalizumab , fingolimod, ponesimod, ocrelizumab, or ofatumumab, in accordance with their prescribing information. Switching from one molecule to another during the previous year is also permitted, provided that the switch was motivated by a non-neurological reason (relapse, MRI activity). Patients receiving ocrelizumab within 6 to 9 months are eligible, provided they have received full-dose ocrelizumab for at least 2 years.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Biological hypogonadism defined by serum total testosterone levels below 20 nmol / L (checked by blood sampling during the screening visit)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "For patients under natalizumab : Negative status for JC virus or JC virus synthesis index \u2264 1.5 (checked by blood sampling at the inclusion visit)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "No relapses in the year prior to inclusion",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Disability status during the selection visit with an EDSS score of 0 to 7 (verified by questionnaire during the inclusion visit)",
+       "status": "met",
+       "evidence": "EDSS score was 2.5",
+       "basis": "lab"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Stable neurological state in the month preceding randomization",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with progressive MS (primary or secondary)",
+       "status": "not_met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with hypogonadism with clinical symptoms and treated with androgens",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with PSA (prostate specific antigen)\\> 2.5 ng / ml (for an age less than 49 years old) or \\> 3.5 ng / ml (for age \u2265 50 years) (checked by a blood test at the inclusion visit)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "age"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with a hematocrit level \\> 54% (checked by blood sampling during the inclusion visit)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients refusing or unable to undergo an MRI",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with any other disease other than MS that may contribute to neurological symptoms and signs or affect their evaluation",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with neurological signs compatible with progressive multifocal leukoencephalopathy (PML) or confirmed leukoencephalopathy",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients diagnosed with untreated sleep apnea",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with or having had cancer or tumors of the liver, heart, kidney, prostate or mammary gland",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with cardiovascular, renal, hepatic, hematological, gastrointestinal, pulmonary, uncontrolled diseases",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients wishing to procreate during the study period",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with chronic infectious disease",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with organic or psychiatric disease compromise their ability to understand the information given and to follow the protocol",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with a history of hypersensitivity to treatment or any of the excipients, or drugs of similar chemical classes",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients who used experimental drugs and / or who participated in clinical drug trials in the 6 months prior to selection",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patient in exclusion period (determined by previous study or in progress)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Impossibility of giving information to the patient (subject in emergency situation, difficulties in understanding the subject or other)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Incapacitated subject (subject to a legal protection measure: safeguard of justice, curatorship, guardianship, future protection mandate, family habilitation)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      }
+     ],
+     "counts": {
+      "met": 2,
+      "not_met": 3,
+      "unknown": 25
+     },
+     "met_fraction": 0.167,
+     "match": {
+      "tier": "no",
+      "score": 0.222,
+      "inclusion_met": 2,
+      "inclusion_total": 9,
+      "blockers": 1,
+      "relevant": true,
+      "administrative": 3
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07899502",
+    "title": "REAL-MS: Observational Database Study of AHSCT and MS Therapies",
+    "summary": "Multiple sclerosis (MS) is a condition in which the immune system damages the brain and spinal cord. Treatments called disease-modifying therapies can reduce inflammation and disease activity. For some people with highly active MS, autologous haematopoietic stem cell transplantation (AHSCT) may be used. AHSCT uses a person's own blood-forming stem cells after treatment that suppresses the immune system.\n\nREAL-MS is an observational study that will collect and analyse information from routine clinical care to compare the longer-term effectiveness and safety of AHSCT with high-efficacy disease-modifying therapies for adults with MS. High-efficacy therapies include medicines such as alemtuzumab, cladribine, natalizumab, and anti-CD20 antibody treatments, as well as other high-efficacy disease-modifying therapies that may become available during the study.",
+    "conditions": "Multiple Sclerosis, Multiple Sclerosis (MS) - Relapsing-remitting, Multiple Sclerosis (MS) Primary Progressive",
+    "meta": {
+     "nct_id": "NCT07899502",
+     "url": "https://clinicaltrials.gov/study/NCT07899502",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Imperial College London",
+     "locations": [
+      "London, United Kingdom"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Diagnosis of MS according to the appropriate diagnostic criteria at the time of diagnosis;",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Age \u2265 18 years old at the time of the inclusion in the study;",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Treatment with AHSCT or a H-E DMT at a participating centre. Eligible H-E DMTs will include anti-CD20 monoclonal antibodies, natalizumab, alemtuzumab, cladribine, and other therapies approved by the study management group during the study period;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Availability of a minimum required baseline dataset as defined in the study case report form and data dictionary;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Availability of at least one post-baseline clinical assessment, unless the patient is included in safety analyses only;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "For participation in the prospective phase of the study, capacity to provide informed consent, as judged by the investigator, and provision of written informed consent where required by applicable local regulations and ethics approvals;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Age \\<18 years at the time of study inclusion;",
+       "status": "not_met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Insufficient baseline data to confirm eligibility, treatment exposure, or key study variables;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "No post-baseline follow-up data, unless the participant is included in safety analyses only;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Concurrent participation in an interventional randomised controlled trial where inclusion in the study would conflict with the trial protocol or compromise interpretation of study outcomes;",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Lack of informed consent for prospective participation",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      }
+     ],
+     "counts": {
+      "met": 2,
+      "not_met": 1,
+      "unknown": 8
+     },
+     "met_fraction": 0.333,
+     "match": {
+      "tier": "likely",
+      "score": 1.0,
+      "inclusion_met": 2,
+      "inclusion_total": 2,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 7
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07222618",
+    "title": "\"Selfie\" Videos: A Novel, Patient-centered, Comprehensive Approach to Measuring Function in MS",
+    "summary": "The goal of this observational study is to validate a novel, cost-effective method for real-world assessment using patient-acquired \"selfie\" videos in people with multiple sclerosis. The investigators aim to prove the feasibility and validity of monitoring walking changes remotely through a truly patient-centered, low-burden, low-cost approach. The main question this study aims to answer is: do remotely collected walking and speech videos from a mobile phone match the information investigators can gather from an in person visit?\n\nParticipants will collect 5 \"selfie\" videos at baseline, 3 months, 6 months and 12 months (about 15 minutes every 3 months). They will also come in person at baseline, 6 months, and 12 months for in person data collection (about 1 hour per in person visit).",
+    "conditions": "Multiple Sclerosis, Multiple Sclerosis (MS) - Relapsing-remitting, Multiple Sclerosis (MS) Primary Progressive, MS (Multiple Sclerosis), MS, Multiple Sclerosis (MS) Secondary Progressive",
+    "meta": {
+     "nct_id": "NCT07222618",
+     "url": "https://clinicaltrials.gov/study/NCT07222618",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "University of California, San Francisco",
+     "locations": [
+      "San Francisco, California"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Any patient with MS who is above the age of 18 yrs. Participants who are unable to consent for themselves must have a surrogate decision maker or LAR.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Age \\> 18 yrs, EDSS - \\<6.5, own a video recording device (smartphone, tablet, camera etc).",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patient unwilling to participate in the study. Participants unable to consent for themselves who do not have a surrogate decision maker or LAR.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      }
+     ],
+     "counts": {
+      "met": 1,
+      "not_met": 0,
+      "unknown": 2
+     },
+     "met_fraction": 0.5,
+     "match": {
+      "tier": "possible",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 0,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 3
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07318129",
+    "title": "Indole-3-PROpionic Acid Clinical Trials - Multiple Sclerosis",
+    "summary": "This study, iPROACT-MS, is part of the iPROACT group of clinical trials aiming to investigate the effects of oral supplementation with indole-3-propionic acid (IPA) in humans. IPA is naturally produced as a gut bacterial metabolite with the amino acid tryptophan as substrate. The primary aim of iPROACT-MS is to investigate whether patients with relapsing-remitting multiple sclerosis (RRMS) can benefit from supplementation with IPA. The hypothesis is that supplementation with IPA will protect against MS-related disease activity, neurodegeneration and metabolic abnormalities. Secondary, iPROACT-MS aims at elucidating the complex relationships between lifestyle, gut microbial factors, inflammation, oxidative stress, metabolic health, MS disease severity and MS disease activity.",
+    "conditions": "Relapsing Remitting Multiple Sclerosis (RRMS)",
+    "meta": {
+     "nct_id": "NCT07318129",
+     "url": "https://clinicaltrials.gov/study/NCT07318129",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "Glostrup University Hospital, Copenhagen",
+     "locations": [
+      "Glostrup Municipality, Denmark"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Women and men \u226518 and \u226465 years of age",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Diagnosed with RRMS according to the 2017 McDonald criteria (or newer updates)",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Routinely treated and monitored for MS",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Speak and read Danish",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Deemed physically and mentally able to participate in this study",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active malignancy",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Diagnosis of Crohn's disease and ulcerative colitis",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Other comorbidities deemed to be relevant",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Haematopoietic stem cell transplantation",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current or past treatment with non-MS related treatments deemed to be relevant",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnancy or lactation",
+       "status": "not_met",
+       "evidence": "no pregnancy",
+       "basis": "pregnancy"
+      },
+      {
+       "kind": "exclusion",
+       "text": "People with MR contraindications:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Severe claustrophobia",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Incompatible implants/ foreign objects, including implanted pacemakers, heart valve prostheses, prostheses in the middle ear, implanted devices (e.g., insulin pump), metal debris, e.g., metal splinters in the eyes, miscellaneous shunts and catheters, metal clips from operations",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      }
+     ],
+     "counts": {
+      "met": 2,
+      "not_met": 2,
+      "unknown": 10
+     },
+     "met_fraction": 0.4,
+     "match": {
+      "tier": "possible",
+      "score": 0.667,
+      "inclusion_met": 2,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 2
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07225361",
+    "title": "Ublituximab (Briumvi) for Early Forms of Relapsing Multiple Sclerosis",
+    "summary": "In this prospective, open-label, single-arm, single-institution trial, the investigators will accomplish the following two aims:\n\n1. study the safety and tolerability of Ublituximab (Briumvi) twice annually in participants with early MS over a treatment observation period of \\~12 months.\n2. study the pre- and post-treatment change in plasma neurofilament light chain, tested at baseline pre-Ublituximab treatment, and q24 weeks for 96 weeks post Ublituximab treatment initiation.",
+    "conditions": "Multiple Sclerosis, Multiple Sclerosis (MS) - Relapsing-remitting",
+    "meta": {
+     "nct_id": "NCT07225361",
+     "url": "https://clinicaltrials.gov/study/NCT07225361",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE4"
+     ],
+     "min_age": "18 Years",
+     "max_age": "70 Years",
+     "sex": "ALL",
+     "sponsor": "Northwestern University",
+     "locations": [
+      "Chicago, Illinois"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 1,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Meet 2024 Criteria for Multiple Sclerosis (Montalban et al.) as confirmed by a neurologist; Includes dissemination in space in two of five topographies (with optic nerve included) and/or biomarker evidence such as positive cerebrospinal fluid oligoclonal bands, elevated kappa free light chains, at least six central vein lesions, or at least one paramagnetic rim lesion;",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Adult age 18-70 years,",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "EDSS \\<2.5,",
+       "status": "not_met",
+       "evidence": "EDSS score was 2.5",
+       "basis": "lab"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Able to provide individual informed consent,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "MRI brain available to confirm the diagnosis of MS with fewer than 10 demyelinating lesions,",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Diagnosis of MS within the past \\<5 years,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Planning to start Ublituximab for the treatment of relapsing MS,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Prior exposure to Mavenclad, Lemtrada, Cyclophosphamide, stem cell transplant or related bone marrow suppressive treatment,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Prior exposure to other B-cell depleting agent including Ocrelizumab, Rituximab, Ofatumumab, and Inebilizumab.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current clinical trial participant,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unable to speak a language for which translation can be found in the hospital system,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unclear documentation of MS diagnosis or prior or current MS treatment,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Recent major surgical procedure in the past 6 months,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of life-threatening infusion reaction on Ublituximab or prior anti-CD20 therapy",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active hepatitis B virus (HBV) confirmed by positive results for Hepatitis B surface antigen (HBsAg) and anti-HBV tests.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Receipt of any live of live-attenuated vaccines within 4 weeks prior to first drug product administration",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Moribund status,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unable to provide consent voluntarily due to reasons of capacity or other reasons (e.g. incarcerated, etc.),",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unwilling to undergo blood draws,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unable to access Ublituximab through clinical coverage throughout the full 96-week treatment study period,",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unable to complete the study activities for any reason as deemed by the study investigator.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      }
+     ],
+     "counts": {
+      "met": 3,
+      "not_met": 1,
+      "unknown": 17
+     },
+     "met_fraction": 0.429,
+     "match": {
+      "tier": "no",
+      "score": 0.5,
+      "inclusion_met": 3,
+      "inclusion_total": 6,
+      "blockers": 1,
+      "relevant": true,
+      "administrative": 4
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07827586",
+    "title": "Non-interventional Study of Subcutaneous Ocrelizumab in Persons With Relapsing-Remitting Multiple Sclerosis",
+    "summary": "The main purpose of the study is to assess patient-reported satisfaction with subcutaneous (s.c.) ocrelizumab administration in participants with relapsing-remitting multiple sclerosis (RRMS) who are treatment-naive, switching from intravenous (i.v.) ocrelizumab to s.c. ocrelizumab, or switching from a prior disease-modifying therapy (DMT) to s.c. ocrelizumab.",
+    "conditions": "Relapsing-Remitting Multiple Sclerosis",
+    "meta": {
+     "nct_id": "NCT07827586",
+     "url": "https://clinicaltrials.gov/study/NCT07827586",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "",
+     "sex": "ALL",
+     "sponsor": "Hoffmann-La Roche",
+     "locations": [
+      "Pardubice, Pardubice Region",
+      "Hradec Kr\u00e1lov\u00e9, Czechia",
+      "Prague, Czechia",
+      "Ljubljana, Slovenia"
+     ],
+     "n_locations": 4
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Diagnosis of RRMS according to the revised McDonald criteria (2017 or 2024 revisions).",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Initiation of ocrelizumab s.c in accordance with routine clinical practice and local prescribing information.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "The decision to initiate ocrelizumab s.c. has been made by the treating physician prior to and independently of study participation.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Willingness to complete the patient-reported outcome questionnaire TASQ, where applicable.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Participation in any clinical study involving disease modifying therapies for multiple sclerosis during the study period or at the time of enrollment.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Prior treatment with rituximab.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Contraindications to ocrelizumab as per the local prescribing information.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Severe psychiatric or cognitive impairment that, in the opinion of the treating physician, would preclude informed consent, reliable participation in the study, or completion of patient-reported outcomes.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any condition which, in the opinion of the treating physician, would interfere with participation in the study or the interpretation of study results.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "For participants participating in a Market Research and Patient Support Program (MAP), inclusion is permitted only when a cross-reference to the unique MAP patient identifier is available.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      }
+     ],
+     "counts": {
+      "met": 1,
+      "not_met": 0,
+      "unknown": 9
+     },
+     "met_fraction": 0.25,
+     "match": {
+      "tier": "possible",
+      "score": 0.333,
+      "inclusion_met": 1,
+      "inclusion_total": 3,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 2
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT04604041",
+    "title": "Investigation of Subclinical Markers of Multiple Sclerosis",
+    "summary": "Transcranial magnetic stimulation (TMS) studies reported consistent and substantial impairments in the central nervous system (CNS) in multiple sclerosis (MS). Studies of peripheral nervous system (PNS) function comprising electromyoneurography (EMNG) reported impairments of the PNS in MS that were less pronounced and inconsistent. Neurophysiological studies are generally small and cross-sectional and with the poor grouping of MS patients according to MS type.\n\nThe objective of the study is to investigate clinical, neurophysiological, and immunological markers in relapsing-remitting MS patients, and in patients with relapsing-remitting MS treated with immunomodulation. The results of the study may contribute to a better understanding of the pathophysiology of multiple sclerosis and can provide guidance in the diagnosis and treatment of patients with relapsing-remitting MS.",
+    "conditions": "Multiple Sclerosis, Relapsing Remitting Multiple Sclerosis",
+    "meta": {
+     "nct_id": "NCT04604041",
+     "url": "https://clinicaltrials.gov/study/NCT04604041",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "University of Split, School of Medicine",
+     "locations": [
+      "Split, Croatia"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Subjects with a documented diagnosis of relapsing-remitting MS according to the Mc Donald criteria (2005) and with EDSS achievement of 0-3.5 according to the modified Kurtzke's EDSS (Expanded disability status scale) for the assessment of neurological function and incapacity of patients with multiple sclerosis",
+       "status": "met",
+       "evidence": "EDSS score was 2.5",
+       "basis": "lab"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with metals in the body (e.g. pacemaker, dentures)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with new pregnancies (verbally confirmed)",
+       "status": "not_met",
+       "evidence": "no pregnancy",
+       "basis": "pregnancy"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients with new head trauma",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Subjects unwilling to sign a consent or follow study procedures",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      }
+     ],
+     "counts": {
+      "met": 1,
+      "not_met": 1,
+      "unknown": 3
+     },
+     "met_fraction": 1.0,
+     "match": {
+      "tier": "likely",
+      "score": 1.0,
+      "inclusion_met": 1,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 1
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT06629428",
+    "title": "Effects of Ublituximab on Motor Functions in Multiple Sclerosis",
+    "summary": "The purpose of this study is to test if ublituximab changes walking functions and fall risk in people with relapsing multiple sclerosis (RMS). Twenty-five qualified people with RMS will undergo a 48-week ublituximab treatment. Before, 24 weeks into, and after the treatment, their ambulatory function, disability status, and cognition will be assessed. Additionally, they will experience large-scale slip perturbations on a treadmill under the protection of a safety harness at the last assessment. The outcome measures will be compared across the assessments to examine the effects of ublituximab on improving their walking function, disability status, cognition, and the responses to the unexpected slip perturbation.",
+    "conditions": "Multiple Sclerosis (MS) - Relapsing-remitting",
+    "meta": {
+     "nct_id": "NCT06629428",
+     "url": "https://clinicaltrials.gov/study/NCT06629428",
+     "status": "RECRUITING",
+     "phases": [
+      "EARLY_PHASE1"
+     ],
+     "min_age": "18 Years",
+     "max_age": "55 Years",
+     "sex": "ALL",
+     "sponsor": "Georgia State University",
+     "locations": [
+      "Atlanta, Georgia"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Ability to provide written, informed consent and to be compliant with the schedule of protocol assessments.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Ages between 18 and 55 years old at screening.",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Clinically confirmed active, relapsing forms of MS based on the revised McDonald criteria.",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Can walk at least 25 feet independently with or without assistive devices at screening.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Can stand independently for at least 30 seconds.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Not pregnant at screening and throughout the study.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "pregnancy"
+      },
+      {
+       "kind": "inclusion",
+       "text": "A negative urine or serum pregnancy test must be available for premenopausal women and for women \\&amp;lt; 12 months after the onset of menopause at screening, unless they have undergone surgical sterilization.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "pregnancy"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Women of childbearing potential must agree to remain abstinent (refrain from heterosexual intercourse) or use one method of contraception with a failure rate of \\&amp;lt; 1% per year or a barrier method supplemented with spermicide. Contraception must continue for the duration of study treatment and for at least 6 months after the last dose of study treatment.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "sex"
+      },
+      {
+       "kind": "inclusion",
+       "text": "A woman is considered to be of childbearing potential if she is postmenarcheal, has not reached a postmenopausal state (\u2265 12 continuous months of amenorrhea with no identified cause other than menopause), and has not undergone surgical sterilization (removal of the ovaries and/or uterus).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Examples of contraceptive methods with a failure rate of \\&amp;lt; 1% per year include bilateral tube ligation, male sterilization, established hormonal contraceptives that inhibit ovulation, hormone-releasing intrauterine devices, and copper intrauterine devices.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "The reliability of sexual abstinence should be evaluated in relation to the duration of the clinical trial and the preferred and usual lifestyle of the patient. Periodic abstinence and withdrawal are not acceptable methods of contraception.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Examples of barrier methods supplemented with the use of spermicide include male or female condom, vaginal ring, cap, diaphragm, or sponge.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "No other neurological conditions and recent musculoskeletal injuries.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Can read and understand English.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "No significant cognitive impairment.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Basic Exclusion Criteria",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of MS types other than relapsing MS at screening (such as primary-progressive MS, inactive SPMS).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of life-threatening infusion reaction on ublituximab, any of its ingredients, or prior anti-clusters of differentiation 20 (CD20) therapy.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Hypersensitive to any of the ingredients of ublituximab.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Do not understand English.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exclusions Related to General Health",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnancy or lactation.",
+       "status": "not_met",
+       "evidence": "no pregnancy",
+       "basis": "pregnancy"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Have any other known neurological diseases which may mimic MS, including but not limited to: Neuromyelitis optica, Lyme disease, untreated vitamin B12 deficiency, neurosarcoidosis, and cerebrovascular disorders.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of clinically significant central nervous system (CNS) trauma (e.g., traumatic brain injury, cerebral contusion, spinal cord compression, etc.).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of liver disease.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active hepatitis B virus (HBV) confirmed by positive results for Hepatitis B surface antigen (HBsAg) and anti-HBV tests.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current evidence or known history of clinically significant infection.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Suffering from coexisting psychiatric disorders, neurological disorders, or severe medical illness.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Current severe depression and/or suicidal ideation.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Significant cognitive impairment (Montreal Cognitive Assessment or Montreal Cognitive Assessment (MoCA) score \\&amp;lt; 24).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "exclusion",
+       "text": "New onset, unstable orthopedic comorbid diagnoses (within 3 months and uncontrolled).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History or currently active primary or secondary immunodeficiency.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Receipt of a live vaccine within 6 weeks before baseline.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Skin is allergic to transparent double-side tapes.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any concomitant disease that may require chronic treatment with systemic corticosteroids or immunosuppressants during the course of the study.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History or currently active primary or secondary immunodeficiency.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Lack of peripheral venous access.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of severe allergic or anaphylactic reactions to humanized or murine monoclonal antibodies.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Significant or uncontrolled somatic disease or any other significant disease that may preclude a patient from participating in the study.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Congestive heart failure (NYHA III or IV functional severity).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Known active bacterial, viral, fungal, mycobacterial infection or other infection, excluding fungal infection of nail beds.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Infection requiring hospitalization or treatment with i.v. antibiotics within four weeks prior to baseline visit or oral antibiotics within two weeks prior to baseline visit.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History or known presence of recurrent or chronic infection (e.g., hepatitis B or C, HIV, syphilis, tuberculosis).",
+       "status": "not_met",
+       "evidence": "no hepatitis",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of progressive multifocal leukoencephalopathy (PML).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of malignancy, including solid tumors and hematological malignancies, except basal cell carcinoma, in situ squamous cell carcinoma of the skin, and in situ carcinoma of the cervix of the uterus that has been previously completely excised with documented clear margins.",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of alcohol or drug abuse within 24 weeks prior to baseline.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History or laboratory evidence of coagulation disorders.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exclusions Related to Medications",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Receipt of any live of live-attenuated vaccines within 4 weeks prior to first drug product administration.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Treatment with any investigational agent within 24 weeks of screening (Visit 1) or five half-lives of the investigational drug (whichever is longer).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Systemic corticosteroid therapy within 4 weeks prior to screening.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any previous treatment with alemtuzumab (Campath), anti-cluster of differentiation 4 (CD4), cladribine, mitoxantrone, daclizumab, tecfidera (BG12), teriflunomide, laquinimod, total body irradiation or bone marrow transplantation.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Treatment with cyclophosphamide, azathioprine, mycophenolate mofetil (MMF), cyclosporine, methotrexate, or natalizumab within 24 months prior to screening.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Treatment with intravenous immunoglobulin within 12 weeks prior to baseline.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Treatment with anti-CD20 or other B cell-directed treatment.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exclusions Related to Motor Function",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Cannot walk at least 25 feet and stand for at least 30 seconds independently.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Weak or blind vision may impair their ability to walk.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Exclusions Related to Musculoskeletal, Cardiovascular, and Orthopedic Conditions",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Broken bones as an adult in the past year.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Have received neurological treatment, such as Botox, in the past six months.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Heart attack, angioplasty, or coronary artery bypass graft in the past six months.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Congestive heart failure (NYHA III or IV functional severity).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Surgery on back, hip, shoulder, or total joint replacement of hip or knee joint less than two years ago.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Respiratory conditions (lung cancer, bronchitis, emphysema, asthma, shortness of breath) not under regular medical care or the patient is medically unstable.",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      }
+     ],
+     "counts": {
+      "met": 2,
+      "not_met": 4,
+      "unknown": 59
+     },
+     "met_fraction": 0.133,
+     "match": {
+      "tier": "possible",
+      "score": 0.143,
+      "inclusion_met": 2,
+      "inclusion_total": 14,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 1
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT06567197",
+    "title": "Multiple Sclerosis Treatment With Autologous Hematopoietic Stem Cell Transplantation in the Netherlands",
+    "summary": "The goal of this observational study is to study the long-term effects of autologous hematopoietic stem cell transplantation (aHSCT) in people with highly active relapsing-remitting multiple sclerosis. The study will evaluate the following items:\n\n1. Disease activity\n2. Safety and tolerability of aHSCT\n3. Changes in the immune system\n\nParticipants will be subjected to frequent visits for five years after treatment with aHSCT. During these visits, clinical testing, evaluation by questionnaires, MRI scans and blood sampling will be performed.",
+    "conditions": "Multiple Sclerosis, Relapsing-Remitting",
+    "meta": {
+     "nct_id": "NCT06567197",
+     "url": "https://clinicaltrials.gov/study/NCT06567197",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "Amsterdam UMC, location VUmc",
+     "locations": [
+      "Amsterdam, Netherlands",
+      "Nieuwegein, Netherlands"
+     ],
+     "n_locations": 2
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "All patients approved for treatment with aHSCT in the Netherlands in accordance with the Dutch criteria for aHSCT treatment for RRMS",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Contra-indications for treatment with aHSCT such as known hypersensitivity to the medication used for aHSCT",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Clinically relevant comorbidities preventing safe use of medication used for aHSCT",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Severe clinical depression",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active addiction to drugs or alcohol",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active infections such as but not limited to tuberculosis, cytomegalovirus, Epstein-Barr virus, herpes simplex, varicella zoster, viral hepatitis, toxoplasmosis, HIV or syphilis.",
+       "status": "not_met",
+       "evidence": "no hepatitis",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active malignancy or history of malignancy with the exception of local basal cell carcinoma or carcinoma in situ of the cervix",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      }
+     ],
+     "counts": {
+      "met": 0,
+      "not_met": 2,
+      "unknown": 5
+     },
+     "met_fraction": 0.0,
+     "match": {
+      "tier": "possible",
+      "score": 0.0,
+      "inclusion_met": 0,
+      "inclusion_total": 1,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 0
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT06276634",
+    "title": "Intermittent Hypoxia in Persons With Multiple Sclerosis",
+    "summary": "This study aims to understand the mechanisms of a novel intervention involving breathing short durations of low levels of oxygen for persons with multiple sclerosis (MS). This intervention with low levels of oxygen is called Acute Intermittent Hypoxia (AIH), the levels of oxygen experienced are similar to breathing the air on a tall mountain, for less than 1 minute at a time. Previous studies have shown that AIH is a safe and effective way to increase strength in persons with MS. Here the investigators aim to look at brain activation and ankle strength before and after AIH to gain a better understanding of how the AIH may improve strength in those persons with MS.",
+    "conditions": "Multiple Sclerosis, Multiple Sclerosis-Relapsing-Remitting, Multiple Sclerosis, Secondary Progressive",
+    "meta": {
+     "nct_id": "NCT06276634",
+     "url": "https://clinicaltrials.gov/study/NCT06276634",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "75 Years",
+     "sex": "ALL",
+     "sponsor": "Shirley Ryan AbilityLab",
+     "locations": [
+      "Chicago, Illinois"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Diagnoses of relapsing form of MS (including relapsing-remitting MS and secondary-progressive MS)",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Expanded Disability Status Scale (EDSS) score of at least 3 and no more than 6.5",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Motor Functional System Scale (FSS) between 2-4",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Relapse free for at least 1 year",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Age \u2265 18 years and \u2264 75 years",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Safe to be scanned based on MRI questionnaire",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Participants using dalfampridine will be eligible if taking the same daily dose for at least 2 months prior to screening",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Active contrast-enhancing MS lesions, or diffusion positive lesions suggestive of acute cerebrovascular disease on baseline MRI scan",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Uncontrolled hypertension (Systolic between 85 and 140, diastolic between 90 and 55)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of epilepsy",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Chronic obstructive pulmonary disease",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Uncontrolled Sleep apnea",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Pregnancy",
+       "status": "not_met",
+       "evidence": "no pregnancy",
+       "basis": "pregnancy"
+      }
+     ],
+     "counts": {
+      "met": 2,
+      "not_met": 1,
+      "unknown": 10
+     },
+     "met_fraction": 0.286,
+     "match": {
+      "tier": "possible",
+      "score": 0.286,
+      "inclusion_met": 2,
+      "inclusion_total": 7,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 0
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT03783416",
+    "title": "SIZOMUS Safety of Ixazomib Targeting Plasma Cells in Multiple Sclerosis",
+    "summary": "The study seeks to investigate safety and efficacy of ixazomib (NINLARO), a proteasome inhibitor, in multiple sclerosis (MS). Participants will receive either ixazomib capsules or placebo capsules for up to 24 months.",
+    "conditions": "Relapsing Remitting Multiple Sclerosis, Primary Progressive Multiple Sclerosis, Secondary Progressive Multiple Sclerosis",
+    "meta": {
+     "nct_id": "NCT03783416",
+     "url": "https://clinicaltrials.gov/study/NCT03783416",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE1"
+     ],
+     "min_age": "18 Years",
+     "max_age": "65 Years",
+     "sex": "ALL",
+     "sponsor": "Queen Mary University of London",
+     "locations": [
+      "London, Greater London"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "\\- Each participant must meet all of the following inclusion criteria to be enrolled in the study:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Male and female patients 18 to 65 years old at screening",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Must have a diagnosis of MS, and:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patients with RRMS must be on DMT",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Patients with progressive MS must not be on DMT",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Participants with RRMS must be on stable DMT (i.e. must not have had a relapse within 1 month prior to the screening visit). Patients on tecfidera, cladribine, ocrelizumab, alemtuzumab, fingolimod or natalizumab must be enrolled with caution, at Chief Investigator's (CI) discretion because of the lymphopenia caused by these drugs and the risk of thrombocytopenia in 1-2 % of people after alemtuzumab",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "OCB positive CSF either from a previous CSF analysis or from the screening CSF analysis",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Able and willing to give written informed consent and comply with protocol requirements with the understanding that consent may be withdrawn by the patient at any time without prejudice to future medical care.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Agree to the use of effective contraception as follows:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Female patients must:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "sex"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Be postmenopausal for at least 1 year before the screening visit (postmenopausal status confirmed by serum Follicle Stimulating Hormone (FSH) and oestrogen levels at screening or from a historical sample), OR",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Surgically sterile, OR",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "If they are of childbearing potential, must agree to practice two effective methods of contraception concurrently from the time of signing the informed consent form until 90 days after the last dose of study drug, OR",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Agree to practice true abstinence when this is in line with the preferred and usual lifestyle of the subject. Periodic abstinence e.g. calendar, ovulation, symptothermal, post-ovulation methods and withdrawal are not acceptable methods of contraception",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Male patients must:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "sex"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Even if surgically sterilized (post-vasectomy with documentation of azoospermia), agree to practice effective barrier contraception during the entire study treatment period and through to 90 days after the last dose of study drug, OR",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Agree to practice true abstinence when this is in line with the preferred and usual lifestyle of the subject. Periodic abstinence e.g. calendar, ovulation, symptothermal, post-ovulation methods and withdrawal are not acceptable methods of contraception",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Clinical laboratory values:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Absolute neutrophil count (ANC) \u2265 1 x 109/L",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Platelet count \u2265 100 x 109/L",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Total bilirubin \u2264 1.5 \u00d7 the upper limit of the normal range (ULN)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Alanine aminotransferase (ALT) and/or aspartate aminotransferase (AST) \u2264 3 \u00d7 ULN.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Calculated creatinine clearance \u2265 30 mL/min",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Participants meeting any of the following exclusion criteria are not to be enrolled in the study:",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "EDSS \\> 8.5 at screening",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "exclusion",
+       "text": "MS relapse within 1 month prior to screening",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Female patients who are lactating or have a positive serum pregnancy test at screening",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "sex"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Major surgery within 14 days before baseline",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any clinically relevant malignancy or infection, as per CI/PI (or delegate) decision, including a possible diagnosis of multiple myeloma: raised erythrocyte sedimentation rate (ESR) and positive urine Bence Jones protein at screening",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Infection requiring systemic (intravenous) antibiotic therapy or other serious infection within 14 days before study enrolment. Urinary tract infections (UTIs) will be treated prior to baseline and may delay baseline",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Evidence of current uncontrolled cardiovascular conditions, including uncontrolled hypertension, uncontrolled cardiac arrhythmias, symptomatic congestive heart failure, unstable angina, or myocardial infarction within 6 months of screening",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Systemic treatment, within 14 days before the first dose of ixazomib, with strong Cytochrome P450 Isoform 3A (CYP3A) inducers (rifampin, rifapentine, rifabutin, carbamazepine, phenytoin, phenobarbital), or use of St. John's Wort",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of active hepatitis B or C virus infection, or human immunodeficiency virus (HIV) positive or positive Tuberculin (TB) ELISPOT. If there is positive TB ELISPOT and the TB team decides to treat as latent TB, participants can be reassessed for inclusion after treatment",
+       "status": "not_met",
+       "evidence": "no hepatitis",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any serious medical or psychiatric illness that could, in the investigator's opinion, potentially interfere with the completion of treatment according to this protocol",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Known GI disease or GI procedure that could interfere with the oral absorption or tolerance of ixazomib including difficulty swallowing",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Diagnosed or treated for malignancy within 2 years before study enrolment or previously diagnosed with another malignancy and have any evidence of residual disease. Patients with non-melanoma skin cancer or carcinoma in situ of any type are not excluded if they have undergone complete resection",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patient has \u2265 Grade 3 peripheral neuropathy, or Grade 2 with pain on clinical examination during the screening period",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Participation in other clinical trials involving investigational (unlicensed) medicinal products, licensed medicinal products or alternative medicinal therapies, within 30 days of screening and throughout the duration of this trial. Participation in non-interventional, questionnaire or observational studies whilst enrolled in this study is permitted.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Patients that have previously been treated with ixazomib or participated in a study with ixazomib whether treated with ixazomib or placebo",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Known allergy to any of the study medications, their analogues, or excipients in the various formulations of any agent",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any pre-existing central nervous system disease or involvement other than MS",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "History of uncontrolled drug or alcohol abuse within 6 months prior to screening.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      }
+     ],
+     "counts": {
+      "met": 1,
+      "not_met": 2,
+      "unknown": 39
+     },
+     "met_fraction": 0.043,
+     "match": {
+      "tier": "possible",
+      "score": 0.048,
+      "inclusion_met": 1,
+      "inclusion_total": 21,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 4
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07376772",
+    "title": "Wearable Focal Vibration Therapy on Upper Extremity Function of People With Multiple Sclerosis: A Pilot Study",
+    "summary": "This pilot mixed-method study will evaluate the feasibility, preliminary efficacy, and user experience of a home-based wearable Focal Vibration Therapy (FVT) intervention for improving upper extremity (UEx) function in people with multiple sclerosis (MS). Fifteen adults with relapsing-remitting MS (PRMS) and self-reported UEx impairments will participate in a 4-week FVT program using MyovoltTM wearable FVT devices applied to arm muscles.",
+    "conditions": "Multiple Sclerosis (MS) - Relapsing-remitting, Upper Extremity Dysfunction",
+    "meta": {
+     "nct_id": "NCT07376772",
+     "url": "https://clinicaltrials.gov/study/NCT07376772",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "100 Years",
+     "sex": "ALL",
+     "sponsor": "University of Florida",
+     "locations": [
+      "Gainesville, Florida"
+     ],
+     "n_locations": 1
+    },
+    "decision": {
+     "label": 2,
+     "criteria": [
+      {
+       "kind": "inclusion",
+       "text": "Aged over 18 years",
+       "status": "met",
+       "evidence": "32-year-old",
+       "basis": "age"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Confirmed diagnosis of RRMS according to the McDonald criteria (33)",
+       "status": "met",
+       "evidence": "relapsing-remitting multiple sclerosis",
+       "basis": "diagnosis"
+      },
+      {
+       "kind": "inclusion",
+       "text": "No MS relapse or exacerbation within the past 6 months (ensuring stability of symptoms)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Self-report on clinical evidence of UEx impairment (including reduced arm/hand function, muscle weakness, spasticity, or pain).",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Stable on MS treatment for at least four weeks before recruitment, with no plans to initiate new treatments (participants may continue current treatments during the study)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Agree and are able to use the FVT device after training.",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Sufficient proficiency in English to participate in interviews and follow instructions",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Able to visit the laboratory for assessments",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "inclusion",
+       "text": "Able to provide written informed consent",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "administrative"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Evidence of cognitive impairment that could interfere with following instructions (Mini-Montreal Cognitive Assessment score (Mini-MoCA) \\< 12)",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "lab"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Comorbid neurological or psychiatric conditions affecting the UEx (including stroke and severe carpal tunnel syndrome) that would confound results or make FVT unsafe",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "condition"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Unstable cardiac disease or any major medical illness that would preclude participation",
+       "status": "unknown",
+       "evidence": "",
+       "basis": "other"
+      },
+      {
+       "kind": "exclusion",
+       "text": "Any known contraindications to vibration therapy (pregnancy, acute deep vein thrombosis, severe osteoporosis, chronic migraines, epilepsy, active malignancy in the target area, unstable cardiac disease, or an implanted pacemaker without clearance)",
+       "status": "not_met",
+       "evidence": "no cancer",
+       "basis": "condition"
+      }
+     ],
+     "counts": {
+      "met": 2,
+      "not_met": 1,
+      "unknown": 10
+     },
+     "met_fraction": 0.222,
+     "match": {
+      "tier": "possible",
+      "score": 0.25,
+      "inclusion_met": 2,
+      "inclusion_total": 8,
+      "blockers": 0,
+      "relevant": true,
+      "administrative": 1
+     }
+    }
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT06733922",
+    "title": "ELIOS - Investigational Biomarkers to Track Disease Modification in Active RRMS",
+    "summary": "The exploratory ELIOS study aims to assess the value of novel investigational Eye Movement Biomarkers (EMBs) in tracking disease-related changes among a real-world cohort of Canadian patients with active RRMS, within the context of disease-modifying treatment (i.e., ofatumumab). To that end, the study will use the patented investigational, Eye Tracking Neurological Assessment (ETNA-ProgMS) SaMD (v1.0.11 or later), which has not yet received Health Canada approval, to reliably and accurately track eye movements with precision.",
+    "conditions": "Relapsing Remitting Multiple Sclerosis (RRMS)",
+    "meta": {
+     "nct_id": "NCT06733922",
+     "url": "https://clinicaltrials.gov/study/NCT06733922",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE4"
+     ],
+     "min_age": "18 Years",
+     "max_age": "99 Years",
+     "sex": "ALL",
+     "sponsor": "Novartis Pharmaceuticals",
+     "locations": [
+      "Calgary, Alberta",
+      "Edmonton, Alberta",
+      "Burnaby, British Columbia",
+      "Vancouver, British Columbia",
+      "St. John's, Newfoundland and Labrador"
+     ],
+     "n_locations": 11
+    },
+    "decision": null
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT05359653",
+    "title": "Assessing Changes in Multi-parametric MRI in MS Patients Taking Clemastine Fumarate as a Myelin Repair Therapy",
+    "summary": "The clinical trial is intended to assess for clinical evidence of Clemastine Fumarate as a myelin repair therapy in patients with chronic inflammatory injury-causing demyelination as measured by multi-parametric MRI assessments.\n\nNo reparative therapies exist for the treatment of multiple sclerosis. Clemastine fumarate was identified along with a series of other antimuscarinic medications as a potential remyelinating agent using the micropillar screen (BIMA) developed at the University of California, San Francisco (UCSF). Following in vivo validation, an FDA IND exemption was granted to investigate clemastine for the treatment of multiple sclerosis in the context of chronic optic neuropathy. That pilot study was recently completed and is the first randomized control trial documenting efficacy for a putative remyelinating agent for the treatment of MS. The preselected primary efficacy endpoint (visual evoked potential) was met and a strong trend to benefit was seen for the principal secondary endpoint assessing function (low contrast visual acuity). That trial number was 13-11577.\n\nThis study seeks to follow up on that study and examine clemastine fumarate's protective and reparative effects in the context of chronic demyelinating brain lesions as imaged by multi-parametric MRI assessments. The investigators will be assessing the effects of clemastine fumarate as a remyelinating therapy and assessing its effect on MRI metrics of chronic lesions found in patients with a confirmed diagnosis of relapsing-remitting multiple sclerosis.\n\nIn addition to using conventional multi-parametric MRI assessments, this study will also evaluate a new MRI technique called Ultrashort Echo Time (UTE) MRI to assess the effects of clemastine fumarate as a remyelinating therapy of chronic lesions found in patients with a confirmed diagnosis of relapsing-remitting multiple sclerosis and compare it to the other assessments.",
+    "conditions": "Multiple Sclerosis (MS), Multiple Sclerosis, Relapsing-Remitting, Multiple Sclerosis, Primary Progressive, Multiple Sclerosis, Chronic Progressive, Multiple Sclerosis Relapse, Multiple Sclerosis Brain Lesion, Multiple Sclerosis Benign",
+    "meta": {
+     "nct_id": "NCT05359653",
+     "url": "https://clinicaltrials.gov/study/NCT05359653",
+     "status": "RECRUITING",
+     "phases": [
+      "PHASE1",
+      "PHASE2"
+     ],
+     "min_age": "18 Years",
+     "max_age": "55 Years",
+     "sex": "ALL",
+     "sponsor": "University of California, San Francisco",
+     "locations": [
+      "San Francisco, California"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT06586177",
+    "title": "Understanding the 'Durable Effect' Concept of B-cell Modulating Therapies",
+    "summary": "This prospective, observational clinical study aims to longitudinally assess peripheral immune cell profiles of patients with relapsing-remitting multiple sclerosis (RRMS) receiving anti-CD20 therapy with ofatumumab (OFA), ocrelizumab (OCR), ublituximab (UBX), and rituximab (RTX). Throughout the study, clinical data - including relapse events, patient scores, and neuropsychological parameters - will be collected, along with results from imaging techniques such as Optical Coherence Tomography (OCT) and Magnetic Resonance Imaging (MRI). This clinical data will be combined with immunological analyses, including multidimensional flow cytometry (mFC), bulk RNA sequencing (bulk-Seq), T and B cell receptor sequencing (TCR/BCR-Seq), proteomics, and immunoglobulin analysis. This approach aims to enable a detailed characterization of changes in the immune cell repertoire and their impact on the clinical disease course.",
+    "conditions": "Relapsing-remitting Multiple Sclerosis",
+    "meta": {
+     "nct_id": "NCT06586177",
+     "url": "https://clinicaltrials.gov/study/NCT06586177",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "60 Years",
+     "sex": "ALL",
+     "sponsor": "Heinrich-Heine University, Duesseldorf",
+     "locations": [
+      "D\u00fcsseldorf, Germany"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT04458688",
+    "title": "Investigating the Effect of Ocrelizumab in African Americans and Caucasians With Relapsing Multiple Sclerosis",
+    "summary": "The investigators intend to examine the effects of ocrelizumab use in African American multiple sclerosis disease course compared to Caucasian disease course utilizing imaging measures with magnetic resonance imaging (MRI) and optical coherence tomography angiography (OCT-A)..",
+    "conditions": "Multiple Sclerosis, Relapsing-Remitting",
+    "meta": {
+     "nct_id": "NCT04458688",
+     "url": "https://clinicaltrials.gov/study/NCT04458688",
+     "status": "RECRUITING",
+     "phases": [],
+     "min_age": "18 Years",
+     "max_age": "60 Years",
+     "sex": "ALL",
+     "sponsor": "Wayne State University",
+     "locations": [
+      "Detroit, Michigan"
+     ],
+     "n_locations": 1
+    },
+    "decision": null
+   },
+   {
+    "condition": "Relapsing-remitting multiple sclerosis",
+    "known_condition": true,
+    "nct_id": "NCT07292480",
+    "title": "Monthly Monitoring of Plasma NfL in Treated Relapsing-remitting Multiple Sclerosis to Detect Persistent Infraclinical Disease Activity",
+    "summary": "Reference MRI scan is recommended 6 months after treatment onset in patients with multiple sclerosis (MS), and follow-up scans at 12 months later to monitor subclinical activity. When monitoring treatment response in patients treated with disease modifying treatments (DMTs), the measurement of new or enlarging T2/FLAIR hyperintense lesions (NELs) is the preferred MRI method supplemented by contrast-enhancing lesions (CELs) for monitoring treatment response. However, some studies have suggested the deposition of gadolinium-based contrast agents in the basal ganglia and dentate nucleus of patients who underwent serial MRI acquisitions. Although significant clinical consequences of these deposits have not been demonstrated, further studies are required to better understand the potential long-term biological and clinical effects of gadolinium administration. To circumvent this potential risk, several recommendations suggested avoiding unnecessary use of gadolinium for follow-up scans. New sequences are also developed to replace gadolinium injection for the detection of active lesions. Moreover, MRI remains costly and time-consuming. In addition, systematic yearly MRI monitoring is not adapted to detect silent active lesions. This can delay identification of treatment failure and increase the risk of relapses and disability worsening, especially in the context of escalation therapy.\n\nTherefore, biological markers could allow more frequent analysis of disease activity and detect treatment failure earlier than classical clinical and MRI monitoring. Their use would greatly help clinicians to switch for high efficacy treatments (HET) and avoid potential relapses.\n\nMeasurement of a structural axonal protein, neurofilament, in serum or plasma has shown promise as a marker of neuroaxonal injury and a measure of treatment response. In MS, cerebrospinal fluid (CSF) neurofilament-light chain (NfL) is also increased and is positively associated with MRI lesion load and disability scores and is a marker of treatment response.\n\nWThe study authors hypothesize that monthly plasma neurofilament-light chain (pNfL) monitoring can sensitively highlight subclinical (radiological disease activity) RDA by performing early MRI scans to confirm EDA and lead to timely treatment escalation.\n\nThe main objective of this study is to compare the time to EDA in both arms (monthly pNfL monitoring vs. standard care with regular MRI scans), in patients with EDA.",
+    "conditions": "Multiple Sclerosis (MS) - Relapsing-remitting",
+    "meta": {
+     "nct_id": "NCT07292480",
+     "url": "https://clinicaltrials.gov/study/NCT07292480",
+     "status": "RECRUITING",
+     "phases": [
+      "NA"
+     ],
+     "min_age": "18 Years",
+     "max_age": "55 Years",
+     "sex": "ALL",
+     "sponsor": "Centre Hospitalier Universitaire de N\u012bmes",
+     "locations": [
+      "Montpellier, France",
+      "Nantes, France",
+      "Nice, France",
+      "N\u00eemes, France",
+      "Paris, France"
+     ],
+     "n_locations": 6
+    },
+    "decision": null
+   }
+  ],
+  "trial_errors": [],
+  "usage": {
+   "calls": 0,
+   "input_tokens": 0,
+   "output_tokens": 0
+  },
+  "seconds": 0.3
+ }
+}

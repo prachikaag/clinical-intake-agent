@@ -3,13 +3,16 @@
 Output contract (see ARCHITECTURE.md):
   {"age": int|None, "sex": "male"|"female"|None, "chief_complaint": str,
    "groups": [{"system": str, "symptoms": [str], "severity": 1-10|None, "duration": str|None, "outlier": bool}],
-   "evidence": {DDXPlus code: True|False}}   # what the description already tells us
+   "evidence": {DDXPlus code: True|False},   # what the description already tells us
+   "known_conditions": [str],                # diagnoses the patient says they already have
+   "ethnicity": [str], "history": [str], "denied": [str], "medications": [str]}   # see facts.py
 """
 import json
 import re
 
 from ..config import OFFLINE, SYMPTOM_MODEL
 from ..diagnosis.kb import evidences
+from .facts import ETHNICITIES, extract_facts
 from ..llm import call_json
 
 SYSTEMS = ["cardiovascular", "respiratory", "ENT", "gastrointestinal", "neurological", "musculoskeletal",
@@ -25,11 +28,17 @@ SYMPTOM_PROMPT = """You are a clinical intake assistant. Read the patient's own 
 2. Map the description to the DDXPlus evidence codes listed below. Include a code with true only when
    the patient clearly reports it, and with false only when they clearly deny it. Leave everything else out.
 3. Extract age and sex if stated, and a one-line chief complaint.
+4. List any condition the patient says a doctor has already diagnosed ("known_conditions"), in standard
+   medical wording (for example "relapsing-remitting multiple sclerosis"). Leave it empty if none.
+5. Facts trial eligibility depends on: "ethnicity" (any of {ethnicities}, only if stated), "history"
+   (pre-existing conditions the patient has), "denied" (conditions the patient says they do NOT have,
+   e.g. "no history of cancer" -> "cancer"; "not pregnant" -> "pregnancy") and "medications".
 
 Return only JSON:
 {{"age": int|null, "sex": "male"|"female"|null, "chief_complaint": "...",
   "groups": [{{"system": "...", "symptoms": ["..."], "severity": int|null, "duration": str|null, "outlier": bool}}],
-  "evidence": {{"E_91": true}}}}
+  "evidence": {{"E_91": true}}, "known_conditions": ["..."],
+  "ethnicity": [], "history": [], "denied": [], "medications": []}}
 
 DDXPlus evidence codes:
 {bank}
@@ -44,13 +53,68 @@ def _evidence_bank() -> str:
 
 def extract_symptoms(text: str) -> dict:
     if OFFLINE:
-        return rule_based_symptoms(text)
-    prompt = SYMPTOM_PROMPT.format(systems=", ".join(SYSTEMS), bank=_evidence_bank(), text=text)
+        out = rule_based_symptoms(text)
+        out["known_conditions"] = find_known_conditions(text)
+        return _with_facts(out, text)
+    prompt = SYMPTOM_PROMPT.format(systems=", ".join(SYSTEMS), bank=_evidence_bank(), text=text,
+                                   ethnicities="; ".join(ETHNICITIES))
     out = call_json(SYMPTOM_MODEL, prompt)
     ev = evidences()
     out["evidence"] = {k: bool(v) for k, v in (out.get("evidence") or {}).items() if k in ev}
     out.setdefault("groups", [])
+    out["known_conditions"] = list(dict.fromkeys(
+        [str(c) for c in out.get("known_conditions") or []] + find_known_conditions(text)))
+    return _with_facts(out, text)
+
+
+def _with_facts(out: dict, text: str) -> dict:
+    """Union the model's (or nothing's) facts with the rule-based ones."""
+    facts = extract_facts(text)
+    for k, v in facts.items():
+        out[k] = list(dict.fromkeys([str(x) for x in out.get(k) or []] + v))
+    out["history"] = [h for h in out["history"] if h not in out["denied"]]
     return out
+
+
+def apply_about(symptoms: dict, about: dict | None) -> dict:
+    """Merge the optional "About you" form. Form answers win over what was read from the text."""
+    if not about:
+        return symptoms
+    if about.get("age"):
+        symptoms["age"] = int(about["age"])
+    if about.get("sex") in ("male", "female"):
+        symptoms["sex"] = about["sex"]
+    if about.get("ethnicity"):
+        symptoms["ethnicity"] = list(about["ethnicity"])
+    for key, field in (("diagnoses", "known_conditions"), ("conditions", "history"), ("medications", "medications")):
+        items = [x.strip().lower() for x in re.split(r"[,;\n]", about.get(key) or "") if x.strip()]
+        symptoms[field] = list(dict.fromkeys((symptoms.get(field) or []) + items))
+    for d in symptoms.get("known_conditions") or []:  # a diagnosis is also part of the history
+        if d not in symptoms.setdefault("history", []):
+            symptoms["history"].append(d)
+    symptoms["about_form"] = True
+    return symptoms
+
+
+_KNOWN = re.compile(
+    r"\b(?:diagnosed with|diagnosis of|living with|known case of)\s+(?:a |an )?"
+    r"([a-z][a-z'\-]*(?:\s+[a-z'\-]+){0,5}?)"
+    r"(?=\s+(?:\d|in|about|around|since|for|over|last|years?|and|which|that|when|by|at|back)\b|[,.;()]|$)",
+    re.I)
+_NOT_DX = re.compile(r"\b(never|not|no|wasn'?t|haven'?t been)\s+(?:been\s+)?$", re.I)
+
+
+def find_known_conditions(text: str) -> list[str]:
+    """Diagnoses the patient reports ("I was diagnosed with relapsing-remitting MS ...")."""
+    found = []
+    for m in _KNOWN.finditer(text):
+        if _NOT_DX.search(text[max(0, m.start() - 25):m.start()]):
+            continue
+        name = re.sub(r"\s+", " ", m.group(1)).strip(" -").lower()
+        name = re.sub(r"\bms\b", "multiple sclerosis", name)
+        if len(name) > 3 and name not in found:
+            found.append(name)
+    return found
 
 
 # ---------- Offline rule-based extraction (wiring, tests and zero-cost demo) ----------

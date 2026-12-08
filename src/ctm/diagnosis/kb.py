@@ -1,7 +1,7 @@
 """DDXPlus knowledge base: 49 conditions, 223 evidence questions (symptoms and history).
 
 Source: DDXPlus (Fansi Tchango et al., NeurIPS 2022, CC-BY 4.0). Only the two small release JSON
-files are committed; the patient CSVs are streamed by scripts/run_ddx_eval.py.
+files are committed; the patient CSVs are downloaded by scripts/run_ddx_eval.py.
 """
 import json
 import re
@@ -78,7 +78,7 @@ def condition_names() -> list[str]:
 
 
 def short_question(code: str) -> str:
-    """Checkbox label for an evidence question."""
+    """Turn 'Do you have a fever (either felt or measured with a thermometer)?' into a checkbox label."""
     q = evidences()[code].question.strip()
     return re.sub(r"\s+", " ", q.replace("((", "(")) or code
 

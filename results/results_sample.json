@@ -22,7 +22,7 @@
   "label_accuracy": 0.9411764705882353,
   "labeled_pairs_checked": 17,
   "citation_faithfulness": 1.0,
-  "seconds_per_patient": 0.0009105682373046875,
+  "seconds_per_patient": 0.0022408008575439454,
   "llm_calls": 0,
   "input_tokens": 0,
   "output_tokens": 0,

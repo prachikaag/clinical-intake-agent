@@ -1,6 +1,6 @@
 """Precompute intake + results for the demo cases so visitors can explore at zero cost.
 
-  python scripts/build_demo_cache.py            # uses Claude if ANTHROPIC_API_KEY is set, else offline rules
+  python scripts/build_demo_cache.py [--only ID ...]   # uses Claude if ANTHROPIC_API_KEY is set, else offline rules
 Writes data/demo_cases/cache/<id>.json. Re-run after changing prompts or models.
 """
 import json
@@ -17,7 +17,13 @@ from ctm.pipeline import finish_intake, start_intake  # noqa: E402
 
 
 def main():
+    import argparse
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--only", nargs="*", help="case ids to rebuild (default: all)")
+    args = ap.parse_args()
     cases = json.loads((DEMO_DIR / "cases.json").read_text())
+    if args.only:
+        cases = [c for c in cases if c["id"] in args.only]
     out_dir = DEMO_DIR / "cache"
     out_dir.mkdir(exist_ok=True)
     for case in cases:
