@@ -5,6 +5,8 @@ asks adaptive follow-up questions, ranks **possible conditions to discuss with a
 clinical trials** on ClinicalTrials.gov. Every trial comes with a criterion-by-criterion eligibility checklist
 that quotes its evidence. Each step is benchmarked.
 
+**Live demo: https://clinical-intake-agent.streamlit.app** · Source: https://github.com/prachikaag/clinical-intake-agent
+
 > ⚕️ Research demo on synthetic data. **Not medical advice and not a diagnosis.** In an emergency, call your local emergency number.
 
 ## How it works

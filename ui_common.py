@@ -15,6 +15,9 @@ ROOT = Path(__file__).resolve().parent
 SECRET_KEYS = ["ANTHROPIC_API_KEY", "OPENAI_API_KEY", "MAX_LIVE_RUNS_PER_SESSION", "CTM_OFFLINE",
                "CTM_PROFILE_MODEL", "CTM_SYMPTOM_MODEL", "CTM_DDX_MODEL", "CTM_CHECKER_MODEL"]
 
+APP_URL = "https://clinical-intake-agent.streamlit.app"
+REPO_URL = "https://github.com/prachikaag/clinical-intake-agent"
+
 DISCLAIMER = ("Research demo on synthetic data. **Not medical advice and not a diagnosis.** "
               "Results are possible conditions to discuss with a doctor. In an emergency, call your local emergency number.")
 
@@ -159,6 +162,7 @@ def sidebar() -> None:
         if st.button("Start a new intake", use_container_width=True):
             new_intake_dialog()
         st.caption(DISCLAIMER)
+        st.caption(f"[Project on GitHub]({REPO_URL})")
 
 
 # ------------------------------------------------------------------ renderers
